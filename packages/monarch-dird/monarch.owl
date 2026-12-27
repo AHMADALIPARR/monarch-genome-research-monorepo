@@ -1,0 +1,536 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dct="http://purl.org/dc/terms/"
+   xmlns:m="https://example.org/monarch/dird#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#R24">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Report"/>
+    <rdfs:label>Quantum vacuum energy</rdfs:label>
+    <m:catalogNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">24</m:catalogNumber>
+    <m:inventoryPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">57</m:inventoryPages>
+    <m:hasTopic rdf:resource="https://example.org/monarch/dird#Quantum"/>
+    <m:catalogSource rdf:resource="https://example.org/monarch/dird#FOIA001592018"/>
+    <m:acquisition rdf:resource="https://example.org/monarch/dird#NotAcquired"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#R31">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Report"/>
+    <rdfs:label>High-speed vehicle sensing (catalog only)</rdfs:label>
+    <m:catalogNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">31</m:catalogNumber>
+    <m:inventoryPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">46</m:inventoryPages>
+    <m:hasTopic rdf:resource="https://example.org/monarch/dird#RestrictedTopic"/>
+    <m:catalogSource rdf:resource="https://example.org/monarch/dird#FOIA001592018"/>
+    <m:acquisition rdf:resource="https://example.org/monarch/dird#CatalogOnly"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#R06">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Report"/>
+    <rdfs:label>Space access</rdfs:label>
+    <m:catalogNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</m:catalogNumber>
+    <m:inventoryPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">56</m:inventoryPages>
+    <m:hasTopic rdf:resource="https://example.org/monarch/dird#SpaceScience"/>
+    <m:catalogSource rdf:resource="https://example.org/monarch/dird#FOIA001592018"/>
+    <m:acquisition rdf:resource="https://example.org/monarch/dird#NotAcquired"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#C05">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#CandidateInvariant"/>
+    <m:statement>The inventory has 37 entries and its reported page total is 1473.</m:statement>
+    <m:agdaSymbol>inventory-count; inventory-pages</m:agdaSymbol>
+    <m:evidenceStatus rdf:resource="https://example.org/monarch/dird#AnalystCandidate"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R01"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R02"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R03"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R04"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R05"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R06"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R07"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R08"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R09"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R10"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R11"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R12"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R13"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R14"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R15"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R16"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R17"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R18"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R19"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R20"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R21"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R22"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R23"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R24"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R25"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R26"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R27"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R28"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R29"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R30"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R31"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R32"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R33"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R34"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R35"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R36"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R37"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#Topic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#R28">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Report"/>
+    <rdfs:label>Advanced cockpit design</rdfs:label>
+    <m:catalogNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">28</m:catalogNumber>
+    <m:inventoryPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">57</m:inventoryPages>
+    <m:hasTopic rdf:resource="https://example.org/monarch/dird#HumanFactors"/>
+    <m:catalogSource rdf:resource="https://example.org/monarch/dird#FOIA001592018"/>
+    <m:acquisition rdf:resource="https://example.org/monarch/dird#NotAcquired"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#hasTopic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/monarch/dird#Report"/>
+    <rdfs:range rdf:resource="https://example.org/monarch/dird#Topic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#C03">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#CandidateInvariant"/>
+    <m:statement>An integer-exponent dimensional model assigns equal dimensions to energy and pressure times volume.</m:statement>
+    <m:agdaSymbol>pressure-volume</m:agdaSymbol>
+    <m:evidenceStatus rdf:resource="https://example.org/monarch/dird#AnalystCandidate"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R13"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R18"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R32"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#R29">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Report"/>
+    <rdfs:label>Negative mass propulsion</rdfs:label>
+    <m:catalogNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">29</m:catalogNumber>
+    <m:inventoryPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">43</m:inventoryPages>
+    <m:hasTopic rdf:resource="https://example.org/monarch/dird#Gravity"/>
+    <m:catalogSource rdf:resource="https://example.org/monarch/dird#FOIA001592018"/>
+    <m:acquisition rdf:resource="https://example.org/monarch/dird#NotAcquired"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#R17">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Report"/>
+    <rdfs:label>Innovation and inventors</rdfs:label>
+    <m:catalogNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">17</m:catalogNumber>
+    <m:inventoryPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">19</m:inventoryPages>
+    <m:hasTopic rdf:resource="https://example.org/monarch/dird#HumanFactors"/>
+    <m:catalogSource rdf:resource="https://example.org/monarch/dird#FOIA001592018"/>
+    <m:acquisition rdf:resource="https://example.org/monarch/dird#NotAcquired"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#R26">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Report"/>
+    <rdfs:label>Human tissue effects (catalog only)</rdfs:label>
+    <m:catalogNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">26</m:catalogNumber>
+    <m:inventoryPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">38</m:inventoryPages>
+    <m:hasTopic rdf:resource="https://example.org/monarch/dird#RestrictedTopic"/>
+    <m:catalogSource rdf:resource="https://example.org/monarch/dird#FOIA001592018"/>
+    <m:acquisition rdf:resource="https://example.org/monarch/dird#CatalogOnly"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#R13">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Report"/>
+    <rdfs:label>Warp drive and extra dimensions</rdfs:label>
+    <m:catalogNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">13</m:catalogNumber>
+    <m:inventoryPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">33</m:inventoryPages>
+    <m:hasTopic rdf:resource="https://example.org/monarch/dird#Gravity"/>
+    <m:catalogSource rdf:resource="https://example.org/monarch/dird#FOIA001592018"/>
+    <m:acquisition rdf:resource="https://example.org/monarch/dird#NotAcquired"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#R15">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Report"/>
+    <rdfs:label>Spacetime metric engineering</rdfs:label>
+    <m:catalogNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">15</m:catalogNumber>
+    <m:inventoryPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">17</m:inventoryPages>
+    <m:hasTopic rdf:resource="https://example.org/monarch/dird#Gravity"/>
+    <m:catalogSource rdf:resource="https://example.org/monarch/dird#FOIA001592018"/>
+    <m:acquisition rdf:resource="https://example.org/monarch/dird#NotAcquired"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#R33">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Report"/>
+    <rdfs:label>MHD aerospace propulsion</rdfs:label>
+    <m:catalogNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">33</m:catalogNumber>
+    <m:inventoryPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">32</m:inventoryPages>
+    <m:hasTopic rdf:resource="https://example.org/monarch/dird#SpaceScience"/>
+    <m:catalogSource rdf:resource="https://example.org/monarch/dird#FOIA001592018"/>
+    <m:acquisition rdf:resource="https://example.org/monarch/dird#NotAcquired"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#inventoryPages">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/monarch/dird#Report"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#R20">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Report"/>
+    <rdfs:label>Biosensors and BioMEMS</rdfs:label>
+    <m:catalogNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">20</m:catalogNumber>
+    <m:inventoryPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">45</m:inventoryPages>
+    <m:hasTopic rdf:resource="https://example.org/monarch/dird#Biology"/>
+    <m:catalogSource rdf:resource="https://example.org/monarch/dird#FOIA001592018"/>
+    <m:acquisition rdf:resource="https://example.org/monarch/dird#NotAcquired"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#R27">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Report"/>
+    <rdfs:label>Laser lightcraft (catalog only)</rdfs:label>
+    <m:catalogNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">27</m:catalogNumber>
+    <m:inventoryPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">77</m:inventoryPages>
+    <m:hasTopic rdf:resource="https://example.org/monarch/dird#RestrictedTopic"/>
+    <m:catalogSource rdf:resource="https://example.org/monarch/dird#FOIA001592018"/>
+    <m:acquisition rdf:resource="https://example.org/monarch/dird#CatalogOnly"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#R21">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Report"/>
+    <rdfs:label>Gravitational wave communications</rdfs:label>
+    <m:catalogNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">21</m:catalogNumber>
+    <m:inventoryPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">57</m:inventoryPages>
+    <m:hasTopic rdf:resource="https://example.org/monarch/dird#Gravity"/>
+    <m:catalogSource rdf:resource="https://example.org/monarch/dird#FOIA001592018"/>
+    <m:acquisition rdf:resource="https://example.org/monarch/dird#NotAcquired"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#FOIA001592018">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#SourceInventory"/>
+    <dct:identifier>FOIA-00159-2018</dct:identifier>
+    <dct:date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2022-03-25</dct:date>
+    <rdfs:seeAlso rdf:resource="https://www.secretmilitarytechnology.com/archive/FOIA_00159-2018"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#C02">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#CandidateInvariant"/>
+    <m:statement>Regrouping three nonnegative integer contributions preserves their sum.</m:statement>
+    <m:agdaSymbol>assoc-total</m:agdaSymbol>
+    <m:evidenceStatus rdf:resource="https://example.org/monarch/dird#AnalystCandidate"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R25"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R32"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R36"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#Materials">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Topic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#R30">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Report"/>
+    <rdfs:label>Aneutronic fusion propulsion (catalog only)</rdfs:label>
+    <m:catalogNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">30</m:catalogNumber>
+    <m:inventoryPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">50</m:inventoryPages>
+    <m:hasTopic rdf:resource="https://example.org/monarch/dird#RestrictedTopic"/>
+    <m:catalogSource rdf:resource="https://example.org/monarch/dird#FOIA001592018"/>
+    <m:acquisition rdf:resource="https://example.org/monarch/dird#CatalogOnly"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#R14">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Report"/>
+    <rdfs:label>Superconductors and gravity</rdfs:label>
+    <m:catalogNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">14</m:catalogNumber>
+    <m:inventoryPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">16</m:inventoryPages>
+    <m:hasTopic rdf:resource="https://example.org/monarch/dird#Gravity"/>
+    <m:catalogSource rdf:resource="https://example.org/monarch/dird#FOIA001592018"/>
+    <m:acquisition rdf:resource="https://example.org/monarch/dird#NotAcquired"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#R12">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Report"/>
+    <rdfs:label>Alternative human–machine interfaces</rdfs:label>
+    <m:catalogNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12</m:catalogNumber>
+    <m:inventoryPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">36</m:inventoryPages>
+    <m:hasTopic rdf:resource="https://example.org/monarch/dird#HumanFactors"/>
+    <m:catalogSource rdf:resource="https://example.org/monarch/dird#FOIA001592018"/>
+    <m:acquisition rdf:resource="https://example.org/monarch/dird#NotAcquired"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#R10">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Report"/>
+    <rdfs:label>Metallic spintronics</rdfs:label>
+    <m:catalogNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</m:catalogNumber>
+    <m:inventoryPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">27</m:inventoryPages>
+    <m:hasTopic rdf:resource="https://example.org/monarch/dird#Materials"/>
+    <m:catalogSource rdf:resource="https://example.org/monarch/dird#FOIA001592018"/>
+    <m:acquisition rdf:resource="https://example.org/monarch/dird#NotAcquired"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#R11">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Report"/>
+    <rdfs:label>Nuclear propulsion (catalog only)</rdfs:label>
+    <m:catalogNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">11</m:catalogNumber>
+    <m:inventoryPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">37</m:inventoryPages>
+    <m:hasTopic rdf:resource="https://example.org/monarch/dird#RestrictedTopic"/>
+    <m:catalogSource rdf:resource="https://example.org/monarch/dird#FOIA001592018"/>
+    <m:acquisition rdf:resource="https://example.org/monarch/dird#CatalogOnly"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#Report">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#R03">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Report"/>
+    <rdfs:label>Directed-energy study (catalog only)</rdfs:label>
+    <m:catalogNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</m:catalogNumber>
+    <m:inventoryPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">37</m:inventoryPages>
+    <m:hasTopic rdf:resource="https://example.org/monarch/dird#RestrictedTopic"/>
+    <m:catalogSource rdf:resource="https://example.org/monarch/dird#FOIA001592018"/>
+    <m:acquisition rdf:resource="https://example.org/monarch/dird#CatalogOnly"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#R18">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Report"/>
+    <rdfs:label>Traversable wormholes and negative energy</rdfs:label>
+    <m:catalogNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">18</m:catalogNumber>
+    <m:inventoryPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">42</m:inventoryPages>
+    <m:hasTopic rdf:resource="https://example.org/monarch/dird#Gravity"/>
+    <m:catalogSource rdf:resource="https://example.org/monarch/dird#FOIA001592018"/>
+    <m:acquisition rdf:resource="https://example.org/monarch/dird#NotAcquired"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#R19">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Report"/>
+    <rdfs:label>Antigravity research</rdfs:label>
+    <m:catalogNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">19</m:catalogNumber>
+    <m:inventoryPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">44</m:inventoryPages>
+    <m:hasTopic rdf:resource="https://example.org/monarch/dird#Gravity"/>
+    <m:catalogSource rdf:resource="https://example.org/monarch/dird#FOIA001592018"/>
+    <m:acquisition rdf:resource="https://example.org/monarch/dird#NotAcquired"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#C01">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#CandidateInvariant"/>
+    <m:statement>Finite weight normalization is invariant under swapping two contributions.</m:statement>
+    <m:agdaSymbol>swap-total</m:agdaSymbol>
+    <m:evidenceStatus rdf:resource="https://example.org/monarch/dird#AnalystCandidate"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R16"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R25"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R35"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R36"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#R32">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Report"/>
+    <rdfs:label>Ultracapacitor energy storage</rdfs:label>
+    <m:catalogNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">32</m:catalogNumber>
+    <m:inventoryPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">34</m:inventoryPages>
+    <m:hasTopic rdf:resource="https://example.org/monarch/dird#Energy"/>
+    <m:catalogSource rdf:resource="https://example.org/monarch/dird#FOIA001592018"/>
+    <m:acquisition rdf:resource="https://example.org/monarch/dird#NotAcquired"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#R37">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Report"/>
+    <rdfs:label>Aneutronic fusion propulsion II (catalog only)</rdfs:label>
+    <m:catalogNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">37</m:catalogNumber>
+    <m:inventoryPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">36</m:inventoryPages>
+    <m:hasTopic rdf:resource="https://example.org/monarch/dird#RestrictedTopic"/>
+    <m:catalogSource rdf:resource="https://example.org/monarch/dird#FOIA001592018"/>
+    <m:acquisition rdf:resource="https://example.org/monarch/dird#CatalogOnly"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#statement">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/monarch/dird#CandidateInvariant"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#R34">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Report"/>
+    <rdfs:label>Cognitive workload in spacecraft operations</rdfs:label>
+    <m:catalogNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">34</m:catalogNumber>
+    <m:inventoryPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">31</m:inventoryPages>
+    <m:hasTopic rdf:resource="https://example.org/monarch/dird#HumanFactors"/>
+    <m:catalogSource rdf:resource="https://example.org/monarch/dird#FOIA001592018"/>
+    <m:acquisition rdf:resource="https://example.org/monarch/dird#NotAcquired"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#R04">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Report"/>
+    <rdfs:label>Biomaterials</rdfs:label>
+    <m:catalogNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</m:catalogNumber>
+    <m:inventoryPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">32</m:inventoryPages>
+    <m:hasTopic rdf:resource="https://example.org/monarch/dird#Materials"/>
+    <m:catalogSource rdf:resource="https://example.org/monarch/dird#FOIA001592018"/>
+    <m:acquisition rdf:resource="https://example.org/monarch/dird#NotAcquired"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#NotAcquired">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#AcquisitionStatus"/>
+    <owl:differentFrom rdf:resource="https://example.org/monarch/dird#CatalogOnly"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#catalogSource">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/monarch/dird#Report"/>
+    <rdfs:range rdf:resource="https://example.org/monarch/dird#SourceInventory"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#C04">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#CandidateInvariant"/>
+    <m:statement>A verified empirical claim must carry an observation and its review witness; a catalog entry cannot supply that constructor.</m:statement>
+    <m:agdaSymbol>empirical-evidence</m:agdaSymbol>
+    <m:evidenceStatus rdf:resource="https://example.org/monarch/dird#AnalystCandidate"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R13"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R18"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R19"/>
+    <m:motivatedBy rdf:resource="https://example.org/monarch/dird#R29"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#R22">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Report"/>
+    <rdfs:label>Aerospace metamaterials</rdfs:label>
+    <m:catalogNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">22</m:catalogNumber>
+    <m:inventoryPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">38</m:inventoryPages>
+    <m:hasTopic rdf:resource="https://example.org/monarch/dird#Optics"/>
+    <m:catalogSource rdf:resource="https://example.org/monarch/dird#FOIA001592018"/>
+    <m:acquisition rdf:resource="https://example.org/monarch/dird#NotAcquired"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#R23">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Report"/>
+    <rdfs:label>Directed-energy study (catalog only)</rdfs:label>
+    <m:catalogNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">23</m:catalogNumber>
+    <m:inventoryPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">31</m:inventoryPages>
+    <m:hasTopic rdf:resource="https://example.org/monarch/dird#RestrictedTopic"/>
+    <m:catalogSource rdf:resource="https://example.org/monarch/dird#FOIA001592018"/>
+    <m:acquisition rdf:resource="https://example.org/monarch/dird#CatalogOnly"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#R16">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Report"/>
+    <rdfs:label>Quantum entanglement and communications</rdfs:label>
+    <m:catalogNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">16</m:catalogNumber>
+    <m:inventoryPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">32</m:inventoryPages>
+    <m:hasTopic rdf:resource="https://example.org/monarch/dird#Quantum"/>
+    <m:catalogSource rdf:resource="https://example.org/monarch/dird#FOIA001592018"/>
+    <m:acquisition rdf:resource="https://example.org/monarch/dird#NotAcquired"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#R07">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Report"/>
+    <rdfs:label>Electromagnetic cloaking theory</rdfs:label>
+    <m:catalogNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</m:catalogNumber>
+    <m:inventoryPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">29</m:inventoryPages>
+    <m:hasTopic rdf:resource="https://example.org/monarch/dird#Optics"/>
+    <m:catalogSource rdf:resource="https://example.org/monarch/dird#FOIA001592018"/>
+    <m:acquisition rdf:resource="https://example.org/monarch/dird#NotAcquired"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#R25">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Report"/>
+    <rdfs:label>Statistical Drake equation</rdfs:label>
+    <m:catalogNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">25</m:catalogNumber>
+    <m:inventoryPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">55</m:inventoryPages>
+    <m:hasTopic rdf:resource="https://example.org/monarch/dird#Astrobiology"/>
+    <m:catalogSource rdf:resource="https://example.org/monarch/dird#FOIA001592018"/>
+    <m:acquisition rdf:resource="https://example.org/monarch/dird#NotAcquired"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#EvidenceStatus">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#R35">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Report"/>
+    <rdfs:label>Quantum computing and organic molecules</rdfs:label>
+    <m:catalogNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">35</m:catalogNumber>
+    <m:inventoryPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">54</m:inventoryPages>
+    <m:hasTopic rdf:resource="https://example.org/monarch/dird#Quantum"/>
+    <m:catalogSource rdf:resource="https://example.org/monarch/dird#FOIA001592018"/>
+    <m:acquisition rdf:resource="https://example.org/monarch/dird#NotAcquired"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#R09">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Report"/>
+    <rdfs:label>Electrostatic confinement fusion (catalog only)</rdfs:label>
+    <m:catalogNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9</m:catalogNumber>
+    <m:inventoryPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">72</m:inventoryPages>
+    <m:hasTopic rdf:resource="https://example.org/monarch/dird#RestrictedTopic"/>
+    <m:catalogSource rdf:resource="https://example.org/monarch/dird#FOIA001592018"/>
+    <m:acquisition rdf:resource="https://example.org/monarch/dird#CatalogOnly"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#R02">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Report"/>
+    <rdfs:label>Programmable matter</rdfs:label>
+    <m:catalogNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</m:catalogNumber>
+    <m:inventoryPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">20</m:inventoryPages>
+    <m:hasTopic rdf:resource="https://example.org/monarch/dird#Materials"/>
+    <m:catalogSource rdf:resource="https://example.org/monarch/dird#FOIA001592018"/>
+    <m:acquisition rdf:resource="https://example.org/monarch/dird#NotAcquired"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#SpaceScience">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Topic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#R01">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Report"/>
+    <rdfs:label>Metallic glass materials</rdfs:label>
+    <m:catalogNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</m:catalogNumber>
+    <m:inventoryPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">30</m:inventoryPages>
+    <m:hasTopic rdf:resource="https://example.org/monarch/dird#Materials"/>
+    <m:catalogSource rdf:resource="https://example.org/monarch/dird#FOIA001592018"/>
+    <m:acquisition rdf:resource="https://example.org/monarch/dird#NotAcquired"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#R36">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Report"/>
+    <rdfs:label>Quantum tomography of negative energy</rdfs:label>
+    <m:catalogNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">36</m:catalogNumber>
+    <m:inventoryPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">51</m:inventoryPages>
+    <m:hasTopic rdf:resource="https://example.org/monarch/dird#Quantum"/>
+    <m:catalogSource rdf:resource="https://example.org/monarch/dird#FOIA001592018"/>
+    <m:acquisition rdf:resource="https://example.org/monarch/dird#NotAcquired"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#R08">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Report"/>
+    <rdfs:label>Positron propulsion (catalog only)</rdfs:label>
+    <m:catalogNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</m:catalogNumber>
+    <m:inventoryPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">35</m:inventoryPages>
+    <m:hasTopic rdf:resource="https://example.org/monarch/dird#RestrictedTopic"/>
+    <m:catalogSource rdf:resource="https://example.org/monarch/dird#FOIA001592018"/>
+    <m:acquisition rdf:resource="https://example.org/monarch/dird#CatalogOnly"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#R05">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Report"/>
+    <rdfs:label>Advanced aerospace materials</rdfs:label>
+    <m:catalogNumber rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</m:catalogNumber>
+    <m:inventoryPages rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">27</m:inventoryPages>
+    <m:hasTopic rdf:resource="https://example.org/monarch/dird#Materials"/>
+    <m:catalogSource rdf:resource="https://example.org/monarch/dird#FOIA001592018"/>
+    <m:acquisition rdf:resource="https://example.org/monarch/dird#NotAcquired"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#catalogNumber">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/monarch/dird#Report"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#Gravity">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Topic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#acquisition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/monarch/dird#Report"/>
+    <rdfs:range rdf:resource="https://example.org/monarch/dird#AcquisitionStatus"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#Quantum">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Topic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#Energy">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Topic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#CandidateInvariant">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#motivatedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/monarch/dird#CandidateInvariant"/>
+    <rdfs:range rdf:resource="https://example.org/monarch/dird#Report"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#agdaSymbol">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/monarch/dird#CandidateInvariant"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#CatalogOnly">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#AcquisitionStatus"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#evidenceStatus">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/monarch/dird#CandidateInvariant"/>
+    <rdfs:range rdf:resource="https://example.org/monarch/dird#EvidenceStatus"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#Ontology">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:label>Monarch DIRD catalog and invariant candidates</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#SourceInventory">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#AnalystCandidate">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#EvidenceStatus"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#RestrictedTopic">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Topic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#Astrobiology">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Topic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#AcquisitionStatus">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#HumanFactors">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Topic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#Biology">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Topic"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch/dird#Optics">
+    <rdf:type rdf:resource="https://example.org/monarch/dird#Topic"/>
+  </rdf:Description>
+</rdf:RDF>

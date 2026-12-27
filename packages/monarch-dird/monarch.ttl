@@ -1,0 +1,461 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix m: <https://example.org/monarch/dird#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+m:C01 a m:CandidateInvariant ;
+    m:agdaSymbol "swap-total" ;
+    m:evidenceStatus m:AnalystCandidate ;
+    m:motivatedBy m:R16,
+        m:R25,
+        m:R35,
+        m:R36 ;
+    m:statement "Finite weight normalization is invariant under swapping two contributions." .
+
+m:C02 a m:CandidateInvariant ;
+    m:agdaSymbol "assoc-total" ;
+    m:evidenceStatus m:AnalystCandidate ;
+    m:motivatedBy m:R25,
+        m:R32,
+        m:R36 ;
+    m:statement "Regrouping three nonnegative integer contributions preserves their sum." .
+
+m:C03 a m:CandidateInvariant ;
+    m:agdaSymbol "pressure-volume" ;
+    m:evidenceStatus m:AnalystCandidate ;
+    m:motivatedBy m:R13,
+        m:R18,
+        m:R32 ;
+    m:statement "An integer-exponent dimensional model assigns equal dimensions to energy and pressure times volume." .
+
+m:C04 a m:CandidateInvariant ;
+    m:agdaSymbol "empirical-evidence" ;
+    m:evidenceStatus m:AnalystCandidate ;
+    m:motivatedBy m:R13,
+        m:R18,
+        m:R19,
+        m:R29 ;
+    m:statement "A verified empirical claim must carry an observation and its review witness; a catalog entry cannot supply that constructor." .
+
+m:C05 a m:CandidateInvariant ;
+    m:agdaSymbol "inventory-count; inventory-pages" ;
+    m:evidenceStatus m:AnalystCandidate ;
+    m:motivatedBy m:R01,
+        m:R02,
+        m:R03,
+        m:R04,
+        m:R05,
+        m:R06,
+        m:R07,
+        m:R08,
+        m:R09,
+        m:R10,
+        m:R11,
+        m:R12,
+        m:R13,
+        m:R14,
+        m:R15,
+        m:R16,
+        m:R17,
+        m:R18,
+        m:R19,
+        m:R20,
+        m:R21,
+        m:R22,
+        m:R23,
+        m:R24,
+        m:R25,
+        m:R26,
+        m:R27,
+        m:R28,
+        m:R29,
+        m:R30,
+        m:R31,
+        m:R32,
+        m:R33,
+        m:R34,
+        m:R35,
+        m:R36,
+        m:R37 ;
+    m:statement "The inventory has 37 entries and its reported page total is 1473." .
+
+m:Ontology a owl:Ontology ;
+    rdfs:label "Monarch DIRD catalog and invariant candidates" .
+
+m:acquisition a owl:ObjectProperty ;
+    rdfs:domain m:Report ;
+    rdfs:range m:AcquisitionStatus .
+
+m:agdaSymbol a owl:DatatypeProperty ;
+    rdfs:domain m:CandidateInvariant ;
+    rdfs:range xsd:string .
+
+m:catalogNumber a owl:DatatypeProperty ;
+    rdfs:domain m:Report ;
+    rdfs:range xsd:integer .
+
+m:catalogSource a owl:ObjectProperty ;
+    rdfs:domain m:Report ;
+    rdfs:range m:SourceInventory .
+
+m:evidenceStatus a owl:ObjectProperty ;
+    rdfs:domain m:CandidateInvariant ;
+    rdfs:range m:EvidenceStatus .
+
+m:hasTopic a owl:ObjectProperty ;
+    rdfs:domain m:Report ;
+    rdfs:range m:Topic .
+
+m:inventoryPages a owl:DatatypeProperty ;
+    rdfs:domain m:Report ;
+    rdfs:range xsd:integer .
+
+m:motivatedBy a owl:ObjectProperty ;
+    rdfs:domain m:CandidateInvariant ;
+    rdfs:range m:Report .
+
+m:statement a owl:DatatypeProperty ;
+    rdfs:domain m:CandidateInvariant ;
+    rdfs:range xsd:string .
+
+m:Astrobiology a m:Topic .
+
+m:Biology a m:Topic .
+
+m:Energy a m:Topic .
+
+m:R01 a m:Report ;
+    rdfs:label "Metallic glass materials" ;
+    m:acquisition m:NotAcquired ;
+    m:catalogNumber 1 ;
+    m:catalogSource m:FOIA001592018 ;
+    m:hasTopic m:Materials ;
+    m:inventoryPages 30 .
+
+m:R02 a m:Report ;
+    rdfs:label "Programmable matter" ;
+    m:acquisition m:NotAcquired ;
+    m:catalogNumber 2 ;
+    m:catalogSource m:FOIA001592018 ;
+    m:hasTopic m:Materials ;
+    m:inventoryPages 20 .
+
+m:R03 a m:Report ;
+    rdfs:label "Directed-energy study (catalog only)" ;
+    m:acquisition m:CatalogOnly ;
+    m:catalogNumber 3 ;
+    m:catalogSource m:FOIA001592018 ;
+    m:hasTopic m:RestrictedTopic ;
+    m:inventoryPages 37 .
+
+m:R04 a m:Report ;
+    rdfs:label "Biomaterials" ;
+    m:acquisition m:NotAcquired ;
+    m:catalogNumber 4 ;
+    m:catalogSource m:FOIA001592018 ;
+    m:hasTopic m:Materials ;
+    m:inventoryPages 32 .
+
+m:R05 a m:Report ;
+    rdfs:label "Advanced aerospace materials" ;
+    m:acquisition m:NotAcquired ;
+    m:catalogNumber 5 ;
+    m:catalogSource m:FOIA001592018 ;
+    m:hasTopic m:Materials ;
+    m:inventoryPages 27 .
+
+m:R06 a m:Report ;
+    rdfs:label "Space access" ;
+    m:acquisition m:NotAcquired ;
+    m:catalogNumber 6 ;
+    m:catalogSource m:FOIA001592018 ;
+    m:hasTopic m:SpaceScience ;
+    m:inventoryPages 56 .
+
+m:R07 a m:Report ;
+    rdfs:label "Electromagnetic cloaking theory" ;
+    m:acquisition m:NotAcquired ;
+    m:catalogNumber 7 ;
+    m:catalogSource m:FOIA001592018 ;
+    m:hasTopic m:Optics ;
+    m:inventoryPages 29 .
+
+m:R08 a m:Report ;
+    rdfs:label "Positron propulsion (catalog only)" ;
+    m:acquisition m:CatalogOnly ;
+    m:catalogNumber 8 ;
+    m:catalogSource m:FOIA001592018 ;
+    m:hasTopic m:RestrictedTopic ;
+    m:inventoryPages 35 .
+
+m:R09 a m:Report ;
+    rdfs:label "Electrostatic confinement fusion (catalog only)" ;
+    m:acquisition m:CatalogOnly ;
+    m:catalogNumber 9 ;
+    m:catalogSource m:FOIA001592018 ;
+    m:hasTopic m:RestrictedTopic ;
+    m:inventoryPages 72 .
+
+m:R10 a m:Report ;
+    rdfs:label "Metallic spintronics" ;
+    m:acquisition m:NotAcquired ;
+    m:catalogNumber 10 ;
+    m:catalogSource m:FOIA001592018 ;
+    m:hasTopic m:Materials ;
+    m:inventoryPages 27 .
+
+m:R11 a m:Report ;
+    rdfs:label "Nuclear propulsion (catalog only)" ;
+    m:acquisition m:CatalogOnly ;
+    m:catalogNumber 11 ;
+    m:catalogSource m:FOIA001592018 ;
+    m:hasTopic m:RestrictedTopic ;
+    m:inventoryPages 37 .
+
+m:R12 a m:Report ;
+    rdfs:label "Alternative human–machine interfaces" ;
+    m:acquisition m:NotAcquired ;
+    m:catalogNumber 12 ;
+    m:catalogSource m:FOIA001592018 ;
+    m:hasTopic m:HumanFactors ;
+    m:inventoryPages 36 .
+
+m:R14 a m:Report ;
+    rdfs:label "Superconductors and gravity" ;
+    m:acquisition m:NotAcquired ;
+    m:catalogNumber 14 ;
+    m:catalogSource m:FOIA001592018 ;
+    m:hasTopic m:Gravity ;
+    m:inventoryPages 16 .
+
+m:R15 a m:Report ;
+    rdfs:label "Spacetime metric engineering" ;
+    m:acquisition m:NotAcquired ;
+    m:catalogNumber 15 ;
+    m:catalogSource m:FOIA001592018 ;
+    m:hasTopic m:Gravity ;
+    m:inventoryPages 17 .
+
+m:R17 a m:Report ;
+    rdfs:label "Innovation and inventors" ;
+    m:acquisition m:NotAcquired ;
+    m:catalogNumber 17 ;
+    m:catalogSource m:FOIA001592018 ;
+    m:hasTopic m:HumanFactors ;
+    m:inventoryPages 19 .
+
+m:R20 a m:Report ;
+    rdfs:label "Biosensors and BioMEMS" ;
+    m:acquisition m:NotAcquired ;
+    m:catalogNumber 20 ;
+    m:catalogSource m:FOIA001592018 ;
+    m:hasTopic m:Biology ;
+    m:inventoryPages 45 .
+
+m:R21 a m:Report ;
+    rdfs:label "Gravitational wave communications" ;
+    m:acquisition m:NotAcquired ;
+    m:catalogNumber 21 ;
+    m:catalogSource m:FOIA001592018 ;
+    m:hasTopic m:Gravity ;
+    m:inventoryPages 57 .
+
+m:R22 a m:Report ;
+    rdfs:label "Aerospace metamaterials" ;
+    m:acquisition m:NotAcquired ;
+    m:catalogNumber 22 ;
+    m:catalogSource m:FOIA001592018 ;
+    m:hasTopic m:Optics ;
+    m:inventoryPages 38 .
+
+m:R23 a m:Report ;
+    rdfs:label "Directed-energy study (catalog only)" ;
+    m:acquisition m:CatalogOnly ;
+    m:catalogNumber 23 ;
+    m:catalogSource m:FOIA001592018 ;
+    m:hasTopic m:RestrictedTopic ;
+    m:inventoryPages 31 .
+
+m:R24 a m:Report ;
+    rdfs:label "Quantum vacuum energy" ;
+    m:acquisition m:NotAcquired ;
+    m:catalogNumber 24 ;
+    m:catalogSource m:FOIA001592018 ;
+    m:hasTopic m:Quantum ;
+    m:inventoryPages 57 .
+
+m:R26 a m:Report ;
+    rdfs:label "Human tissue effects (catalog only)" ;
+    m:acquisition m:CatalogOnly ;
+    m:catalogNumber 26 ;
+    m:catalogSource m:FOIA001592018 ;
+    m:hasTopic m:RestrictedTopic ;
+    m:inventoryPages 38 .
+
+m:R27 a m:Report ;
+    rdfs:label "Laser lightcraft (catalog only)" ;
+    m:acquisition m:CatalogOnly ;
+    m:catalogNumber 27 ;
+    m:catalogSource m:FOIA001592018 ;
+    m:hasTopic m:RestrictedTopic ;
+    m:inventoryPages 77 .
+
+m:R28 a m:Report ;
+    rdfs:label "Advanced cockpit design" ;
+    m:acquisition m:NotAcquired ;
+    m:catalogNumber 28 ;
+    m:catalogSource m:FOIA001592018 ;
+    m:hasTopic m:HumanFactors ;
+    m:inventoryPages 57 .
+
+m:R30 a m:Report ;
+    rdfs:label "Aneutronic fusion propulsion (catalog only)" ;
+    m:acquisition m:CatalogOnly ;
+    m:catalogNumber 30 ;
+    m:catalogSource m:FOIA001592018 ;
+    m:hasTopic m:RestrictedTopic ;
+    m:inventoryPages 50 .
+
+m:R31 a m:Report ;
+    rdfs:label "High-speed vehicle sensing (catalog only)" ;
+    m:acquisition m:CatalogOnly ;
+    m:catalogNumber 31 ;
+    m:catalogSource m:FOIA001592018 ;
+    m:hasTopic m:RestrictedTopic ;
+    m:inventoryPages 46 .
+
+m:R33 a m:Report ;
+    rdfs:label "MHD aerospace propulsion" ;
+    m:acquisition m:NotAcquired ;
+    m:catalogNumber 33 ;
+    m:catalogSource m:FOIA001592018 ;
+    m:hasTopic m:SpaceScience ;
+    m:inventoryPages 32 .
+
+m:R34 a m:Report ;
+    rdfs:label "Cognitive workload in spacecraft operations" ;
+    m:acquisition m:NotAcquired ;
+    m:catalogNumber 34 ;
+    m:catalogSource m:FOIA001592018 ;
+    m:hasTopic m:HumanFactors ;
+    m:inventoryPages 31 .
+
+m:R37 a m:Report ;
+    rdfs:label "Aneutronic fusion propulsion II (catalog only)" ;
+    m:acquisition m:CatalogOnly ;
+    m:catalogNumber 37 ;
+    m:catalogSource m:FOIA001592018 ;
+    m:hasTopic m:RestrictedTopic ;
+    m:inventoryPages 36 .
+
+m:EvidenceStatus a owl:Class .
+
+m:Optics a m:Topic .
+
+m:R16 a m:Report ;
+    rdfs:label "Quantum entanglement and communications" ;
+    m:acquisition m:NotAcquired ;
+    m:catalogNumber 16 ;
+    m:catalogSource m:FOIA001592018 ;
+    m:hasTopic m:Quantum ;
+    m:inventoryPages 32 .
+
+m:R19 a m:Report ;
+    rdfs:label "Antigravity research" ;
+    m:acquisition m:NotAcquired ;
+    m:catalogNumber 19 ;
+    m:catalogSource m:FOIA001592018 ;
+    m:hasTopic m:Gravity ;
+    m:inventoryPages 44 .
+
+m:R29 a m:Report ;
+    rdfs:label "Negative mass propulsion" ;
+    m:acquisition m:NotAcquired ;
+    m:catalogNumber 29 ;
+    m:catalogSource m:FOIA001592018 ;
+    m:hasTopic m:Gravity ;
+    m:inventoryPages 43 .
+
+m:R35 a m:Report ;
+    rdfs:label "Quantum computing and organic molecules" ;
+    m:acquisition m:NotAcquired ;
+    m:catalogNumber 35 ;
+    m:catalogSource m:FOIA001592018 ;
+    m:hasTopic m:Quantum ;
+    m:inventoryPages 54 .
+
+m:SourceInventory a owl:Class .
+
+m:SpaceScience a m:Topic .
+
+m:AcquisitionStatus a owl:Class .
+
+m:R13 a m:Report ;
+    rdfs:label "Warp drive and extra dimensions" ;
+    m:acquisition m:NotAcquired ;
+    m:catalogNumber 13 ;
+    m:catalogSource m:FOIA001592018 ;
+    m:hasTopic m:Gravity ;
+    m:inventoryPages 33 .
+
+m:R18 a m:Report ;
+    rdfs:label "Traversable wormholes and negative energy" ;
+    m:acquisition m:NotAcquired ;
+    m:catalogNumber 18 ;
+    m:catalogSource m:FOIA001592018 ;
+    m:hasTopic m:Gravity ;
+    m:inventoryPages 42 .
+
+m:R25 a m:Report ;
+    rdfs:label "Statistical Drake equation" ;
+    m:acquisition m:NotAcquired ;
+    m:catalogNumber 25 ;
+    m:catalogSource m:FOIA001592018 ;
+    m:hasTopic m:Astrobiology ;
+    m:inventoryPages 55 .
+
+m:R32 a m:Report ;
+    rdfs:label "Ultracapacitor energy storage" ;
+    m:acquisition m:NotAcquired ;
+    m:catalogNumber 32 ;
+    m:catalogSource m:FOIA001592018 ;
+    m:hasTopic m:Energy ;
+    m:inventoryPages 34 .
+
+m:R36 a m:Report ;
+    rdfs:label "Quantum tomography of negative energy" ;
+    m:acquisition m:NotAcquired ;
+    m:catalogNumber 36 ;
+    m:catalogSource m:FOIA001592018 ;
+    m:hasTopic m:Quantum ;
+    m:inventoryPages 51 .
+
+m:HumanFactors a m:Topic .
+
+m:Quantum a m:Topic .
+
+m:AnalystCandidate a m:EvidenceStatus .
+
+m:Materials a m:Topic .
+
+m:Gravity a m:Topic .
+
+m:CandidateInvariant a owl:Class .
+
+m:RestrictedTopic a m:Topic .
+
+m:CatalogOnly a m:AcquisitionStatus .
+
+m:Topic a owl:Class .
+
+m:NotAcquired a m:AcquisitionStatus ;
+    owl:differentFrom m:CatalogOnly .
+
+m:FOIA001592018 a m:SourceInventory ;
+    dct:date "2022-03-25"^^xsd:date ;
+    dct:identifier "FOIA-00159-2018" ;
+    rdfs:seeAlso <https://www.secretmilitarytechnology.com/archive/FOIA_00159-2018> .
+
+m:Report a owl:Class .
+
