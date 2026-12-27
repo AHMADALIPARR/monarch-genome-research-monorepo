@@ -37,6 +37,23 @@ from that record can recover both inputs.
 agda --safe --without-K --no-libraries --ignore-interfaces --no-write-interfaces -i agda agda/ConditionalRecovery.agda
 ```
 
+## Ideal qubit teleportation
+
+[Teleportation.agda](agda/Teleportation.agda) expands Bell preparation,
+CNOT, and Alice's Hadamard in the computational basis. Her two bits select
+Bob's correction: `00 → I`, `01 → X`, `10 → Z`, `11 → ZX` (rightmost
+operator acts first). Each branch has probability 1/4 for a normalized
+input under the stated squared-norm laws.
+
+The corrected density map is the identity. Discarding the record before
+correction leaves Bob with I/2 for every unit-trace qubit input. The exact
+|+⟩ and |−⟩ witness rules out universal recovery without the bits. This is
+a receiver-marginal no-signaling proof for this protocol.
+
+```sh
+agda --safe --without-K --no-libraries --ignore-interfaces --no-write-interfaces -i agda agda/Teleportation.agda
+```
+
 Checked with Agda 2.9.0. This gives CWP and GQC a common mathematical
 test case, not a geometry-to-channel coupling. Coordinate covariance,
-biological claims, objective collapse, and teleportation are out of scope.
+biological claims, objective collapse are out of scope.
