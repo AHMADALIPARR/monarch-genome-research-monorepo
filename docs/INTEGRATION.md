@@ -1,7 +1,15 @@
-# V10 and V11 modules only
+# NDE and GCP entry points
 
-Copy `v10_nde/` and `gcp_import_v11/` into your existing monorepo. V10 has a near-death research ontology, Prolog, Lean, SPARQL, CSV, and tests. V11 contains GCP 15-minute historical CSV, Prolog, source registry, and README. No v1–v9 files included.
+Both packages are already in the repository. Run from the root:
 
-V10 test: `python3 v10_nde/test_nde.py` (rdflib required). V11 Prolog: `swipl -q -s gcp_import_v11/gcp_observations.pl`.
+```sh
+python3 packages/nde-v10/test_nde.py
+swipl -q -s packages/gcp-import-v11/gcp_observations.pl -g 'well_formed(0), halt' -t halt
+```
 
-The GCP CSV is a 32-row 15-minute historical aggregate sample, not original one-second RNG output.
+- [NDE studies](../packages/nde-v10/README.md): ontology, source-attributed
+  study summaries, Prolog, Lean and SPARQL. The test requires RDFLib.
+- [GCP import](../packages/gcp-import-v11/README.md): 32 published
+  15-minute aggregates, not raw one-second samples.
+
+[Root check coverage](../STATUS.md)

@@ -1,7 +1,7 @@
 # Monarch DIRD — OWL and Agda research seed
 
 ## Scope and status
-This is a catalog-level graph, not a full-text paper corpus. The DIA FOIA response of 2022-03-25 (FOIA-00159-2018) inventories 37 released reports and 1,473 pages. The September 18, 2026 disclosure republished the research collection. The source host could not be resolved from the execution environment; zero PDFs were acquired, no page text or equations were extracted, and no original document hashes were computed. Catalog labels are abbreviated analyst labels, not verbatim titles. Certain sensitive technical records are represented by catalog metadata only; no operational details are included.
+This is a catalog-level graph, not a full-text paper corpus. The DIA FOIA response of 2022-03-25 (FOIA-00159-2018) inventories 37 released reports and 1,473 pages. The September 18, 2026 disclosure republished the research collection. No original PDFs, transcribed pages or equations, or source-document hashes are included. Catalog labels are abbreviated analyst labels, not verbatim titles. Certain sensitive technical records are represented by catalog metadata only; no operational details are included.
 
 Sources: https://www.secretmilitarytechnology.com/archive/FOIA_00159-2018 (transcribed inventory); https://www.cbsnews.com/news/ufo-files-uap-pentagon-6th-release/ (September release reporting). The page count is the FOIA inventory count, not a count of downloaded PDF pages.
 

@@ -1,4 +1,4 @@
-2b426d3f582fa96d1beed00fdc92ff85698ec1d1fff65e46c4d9bfab4c52e898  ./README.md
+589f4f437e8d996bdce8f474c7c05fc1c87b5dbd4db9e3cc8dd0c7711614ad0c  ./README.md
 900bf80edeaaad671c166a4aa8bc68e07698418fbbeaa00b717feb590f47075d  ./agda/Invariants.agda
 9553fbc6872a5758de0938a609933ba271a32f55dd530fb235bcdf6679fadf54  ./agda/Inventory.agda
 aecd83e98541354c2ea9699d4792de9385b5db99bfa983d445cb4e52d461dd0d  ./candidate-invariants.json
