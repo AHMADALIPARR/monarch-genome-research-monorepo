@@ -17,6 +17,7 @@ and models, not to the underlying historical or clinical claims.
 | [Binary invariant demo](packages/monarch-binary-invariant-demo/README.md) | Agda XOR involution, handwritten x86-64 assembly, ELF and instruction hex. |
 | [Agda-to-ELF correspondence](packages/monarch-binary-invariant-demo/correspondence/README.md) | Agda model of the seven-byte routine and hardware single-stepping at both XOR boundaries. The native check covers 65,536 byte pairs plus four wider cases. |
 | [Comparative matrix geometry](packages/monarch-comparative-geometry/README.md) | Agda diagonal-matrix proofs, Alloy counterexamples, and an exact signed 16-bit encoding with a sign-flip overflow witness. |
+| [Quantum channel witness](packages/monarch-quantum-invariants/README.md) | Equal averaged dephasing maps, distinct outcome-conditioned operations. |
 
 Run from the repository root:
 
