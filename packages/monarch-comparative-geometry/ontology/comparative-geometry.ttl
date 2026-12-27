@@ -1,0 +1,64 @@
+@prefix cg: <https://example.org/monarch/comparative-geometry#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://example.org/monarch/comparative-geometry> a owl:Ontology .
+cg:PublishedWork a owl:Class .
+cg:TheoreticalEstimate a owl:Class .
+cg:MathematicalAbstraction a owl:Class .
+cg:VerificationRecord a owl:Class .
+cg:mathematicalValidity a owl:ObjectProperty .
+cg:encodingValidity a owl:ObjectProperty .
+cg:executionValidity a owl:ObjectProperty .
+cg:status a owl:ObjectProperty .
+cg:scope a owl:DatatypeProperty .
+cg:source a owl:ObjectProperty .
+cg:method a owl:DatatypeProperty .
+
+cg:ManuscriptV4 a prov:Entity ;
+  cg:source <https://arxiv.org/abs/gr-qc/9905084v4> .
+cg:ManuscriptV5 a prov:Entity ;
+  cg:source <https://arxiv.org/abs/gr-qc/9905084v5> ;
+  prov:wasRevisionOf cg:ManuscriptV4 .
+cg:JournalArticle a prov:Entity, cg:PublishedWork ;
+  cg:source <https://doi.org/10.1088/0264-9381/16/12/314> ;
+  prov:alternateOf cg:ManuscriptV5 .
+
+cg:GramScaleEstimate a cg:TheoreticalEstimate ;
+  rdfs:label "Gram-scale negative mass (superseded theoretical estimate)" ;
+  prov:wasDerivedFrom cg:ManuscriptV4 ;
+  cg:status cg:Superseded .
+cg:SolarMassEstimate a cg:TheoreticalEstimate ;
+  rdfs:label "Negative mass of order a few solar masses, with comparable positive energy" ;
+  prov:wasRevisionOf cg:GramScaleEstimate ;
+  prov:wasDerivedFrom cg:ManuscriptV5, cg:JournalArticle ;
+  cg:status cg:CorrectedEstimate .
+
+cg:DiagonalModel a cg:MathematicalAbstraction ;
+  prov:wasDerivedFrom cg:JournalArticle ;
+  cg:scope "Pointwise diagonal matrix family motivated by equation 18; no global spacetime claim." ;
+  cg:mathematicalValidity cg:MatrixProof ;
+  cg:encodingValidity cg:ExactEncodingProof, cg:TruncationWitness ;
+  cg:executionValidity cg:NativeCheck .
+
+cg:MatrixProof a cg:VerificationRecord ;
+  cg:status cg:TypeChecked ;
+  cg:method "Agda --safe --without-K: MatrixProperties.agda" ;
+  cg:scope "All scales in a carrier with the supplied ordered-field laws." .
+cg:ExactEncodingProof a cg:VerificationRecord ;
+  cg:status cg:TypeChecked ;
+  cg:method "Agda --safe --without-K: SignedEncoding.agda" ;
+  cg:scope "Exact signed 16-bit encoding precisely for integer scales -5 through 5." .
+cg:TruncationWitness a cg:VerificationRecord ;
+  cg:status cg:Counterexample ;
+  cg:scope "Scale 6: exact -46656; wrapped word 0x49C0 decodes to +18880." .
+cg:NativeCheck a cg:VerificationRecord ;
+  cg:status cg:Executed ;
+  cg:method "C11 check-encoding.c" ;
+  cg:scope "65536 signed 16-bit scales; 11 exact, 65525 rejected." .
+cg:AlloyCheck a cg:VerificationRecord ;
+  cg:status cg:Executed ;
+  cg:method "Alloy 6.2.0 SAT4J with overflow protection" ;
+  cg:scope "Signed 8-bit integers, B in {0,1,2}; distinct witnesses at 0 and 2." .
