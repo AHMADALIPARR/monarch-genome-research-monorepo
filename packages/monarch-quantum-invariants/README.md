@@ -67,6 +67,19 @@ recover both states.
 agda --safe --without-K --no-libraries --ignore-interfaces --no-write-interfaces -i agda agda/PhotonResonance.agda
 ```
 
+## Spectral reconstruction
+
+[SpectralReconstruction.agda](agda/SpectralReconstruction.agda) reconstructs
+any trace-one Hermitian 2×2 matrix from its three Pauli expectations under
+the stated scalar laws. Every pair of Pauli axes fails on an exact
+counterexample. In particular, |+i⟩ and |−i⟩ agree on X and Z but have opposite
+Y expectations. If the diagonal is already known, it determines Z, so only
+X and Y need to be added.
+
+```sh
+agda --safe --without-K --no-libraries --ignore-interfaces --no-write-interfaces -i agda agda/SpectralReconstruction.agda
+```
+
 Checked with Agda 2.9.0. This gives CWP and GQC a common mathematical
 test case, not a geometry-to-channel coupling. Coordinate covariance,
 biological claims, objective collapse are out of scope.
