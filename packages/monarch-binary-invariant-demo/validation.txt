@@ -1,0 +1,6 @@
+PASS: 65536 byte pairs
+PASS: disassembled function bytes match expected 7-byte encoding
+Agda 2.9.0: PASS BinaryInvariant.agda (--safe --without-K --no-libraries --ignore-interfaces)
+GCC 14.2.0: fresh source build passed 65,536 byte pairs.
+Packaged ELF: inspected only; both ELF function byte sequences match instruction-hex.txt.
+Binary provenance: handwritten assembly, not Agda-generated

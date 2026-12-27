@@ -1,0 +1,19 @@
+
+xor-check:     file format elf64-x86-64
+
+
+Disassembly of section .init:
+
+Disassembly of section .plt:
+
+Disassembly of section .plt.got:
+
+Disassembly of section .text:
+
+0000000000001199 <xor_roundtrip>:
+    1199:	89 f8                	mov    %edi,%eax
+    119b:	31 f0                	xor    %esi,%eax
+    119d:	31 f0                	xor    %esi,%eax
+    119f:	c3                   	ret
+
+Disassembly of section .fini:

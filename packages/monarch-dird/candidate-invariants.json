@@ -1,0 +1,93 @@
+[
+  {
+    "id": "C01",
+    "statement": "Finite weight normalization is invariant under swapping two contributions.",
+    "agda_symbol": "swap-total",
+    "motivated_by": [
+      "R16",
+      "R25",
+      "R35",
+      "R36"
+    ],
+    "status": "analyst_candidate_not_extracted"
+  },
+  {
+    "id": "C02",
+    "statement": "Regrouping three nonnegative integer contributions preserves their sum.",
+    "agda_symbol": "assoc-total",
+    "motivated_by": [
+      "R25",
+      "R32",
+      "R36"
+    ],
+    "status": "analyst_candidate_not_extracted"
+  },
+  {
+    "id": "C03",
+    "statement": "An integer-exponent dimensional model assigns equal dimensions to energy and pressure times volume.",
+    "agda_symbol": "pressure-volume",
+    "motivated_by": [
+      "R13",
+      "R18",
+      "R32"
+    ],
+    "status": "analyst_candidate_not_extracted"
+  },
+  {
+    "id": "C04",
+    "statement": "A verified empirical claim must carry an observation and its review witness; a catalog entry cannot supply that constructor.",
+    "agda_symbol": "empirical-evidence",
+    "motivated_by": [
+      "R13",
+      "R18",
+      "R19",
+      "R29"
+    ],
+    "status": "analyst_candidate_not_extracted"
+  },
+  {
+    "id": "C05",
+    "statement": "The inventory has 37 entries and its reported page total is 1473.",
+    "agda_symbol": "inventory-count; inventory-pages",
+    "motivated_by": [
+      "R01",
+      "R02",
+      "R03",
+      "R04",
+      "R05",
+      "R06",
+      "R07",
+      "R08",
+      "R09",
+      "R10",
+      "R11",
+      "R12",
+      "R13",
+      "R14",
+      "R15",
+      "R16",
+      "R17",
+      "R18",
+      "R19",
+      "R20",
+      "R21",
+      "R22",
+      "R23",
+      "R24",
+      "R25",
+      "R26",
+      "R27",
+      "R28",
+      "R29",
+      "R30",
+      "R31",
+      "R32",
+      "R33",
+      "R34",
+      "R35",
+      "R36",
+      "R37"
+    ],
+    "status": "analyst_candidate_not_extracted"
+  }
+]

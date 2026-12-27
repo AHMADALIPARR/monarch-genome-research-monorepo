@@ -1,0 +1,5 @@
+PASS: 37 catalog records; 1473 inventory pages; 383 RDF triples; 5 candidate records; RDF serializations isomorphic; no PDF claims.
+Agda 2.9.0: PASS Inventory.agda and Invariants.agda (--safe --without-K --no-libraries --ignore-interfaces)
+Inventory cross-check: CSV, JSON and Agda page counts match row for row.
+Original PDFs: 0 acquired (DNS failure)
+OWL reasoner: NOT RUN

@@ -1,0 +1,6 @@
+PREFIX m: <https://example.org/monarch/dird#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?candidate ?statement ?report ?label WHERE {
+  ?candidate a m:CandidateInvariant ; m:statement ?statement ; m:motivatedBy ?report .
+  ?report rdfs:label ?label .
+} ORDER BY ?candidate ?report

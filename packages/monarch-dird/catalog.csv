@@ -1,0 +1,38 @@
+id,label,topic,inventory_pages,acquisition,pdf_sha256,source
+R01,Metallic glass materials,Materials,30,NotAcquired,,FOIA-00159-2018
+R02,Programmable matter,Materials,20,NotAcquired,,FOIA-00159-2018
+R03,Directed-energy study (catalog only),RestrictedTopic,37,CatalogOnly,,FOIA-00159-2018
+R04,Biomaterials,Materials,32,NotAcquired,,FOIA-00159-2018
+R05,Advanced aerospace materials,Materials,27,NotAcquired,,FOIA-00159-2018
+R06,Space access,SpaceScience,56,NotAcquired,,FOIA-00159-2018
+R07,Electromagnetic cloaking theory,Optics,29,NotAcquired,,FOIA-00159-2018
+R08,Positron propulsion (catalog only),RestrictedTopic,35,CatalogOnly,,FOIA-00159-2018
+R09,Electrostatic confinement fusion (catalog only),RestrictedTopic,72,CatalogOnly,,FOIA-00159-2018
+R10,Metallic spintronics,Materials,27,NotAcquired,,FOIA-00159-2018
+R11,Nuclear propulsion (catalog only),RestrictedTopic,37,CatalogOnly,,FOIA-00159-2018
+R12,Alternative human–machine interfaces,HumanFactors,36,NotAcquired,,FOIA-00159-2018
+R13,Warp drive and extra dimensions,Gravity,33,NotAcquired,,FOIA-00159-2018
+R14,Superconductors and gravity,Gravity,16,NotAcquired,,FOIA-00159-2018
+R15,Spacetime metric engineering,Gravity,17,NotAcquired,,FOIA-00159-2018
+R16,Quantum entanglement and communications,Quantum,32,NotAcquired,,FOIA-00159-2018
+R17,Innovation and inventors,HumanFactors,19,NotAcquired,,FOIA-00159-2018
+R18,Traversable wormholes and negative energy,Gravity,42,NotAcquired,,FOIA-00159-2018
+R19,Antigravity research,Gravity,44,NotAcquired,,FOIA-00159-2018
+R20,Biosensors and BioMEMS,Biology,45,NotAcquired,,FOIA-00159-2018
+R21,Gravitational wave communications,Gravity,57,NotAcquired,,FOIA-00159-2018
+R22,Aerospace metamaterials,Optics,38,NotAcquired,,FOIA-00159-2018
+R23,Directed-energy study (catalog only),RestrictedTopic,31,CatalogOnly,,FOIA-00159-2018
+R24,Quantum vacuum energy,Quantum,57,NotAcquired,,FOIA-00159-2018
+R25,Statistical Drake equation,Astrobiology,55,NotAcquired,,FOIA-00159-2018
+R26,Human tissue effects (catalog only),RestrictedTopic,38,CatalogOnly,,FOIA-00159-2018
+R27,Laser lightcraft (catalog only),RestrictedTopic,77,CatalogOnly,,FOIA-00159-2018
+R28,Advanced cockpit design,HumanFactors,57,NotAcquired,,FOIA-00159-2018
+R29,Negative mass propulsion,Gravity,43,NotAcquired,,FOIA-00159-2018
+R30,Aneutronic fusion propulsion (catalog only),RestrictedTopic,50,CatalogOnly,,FOIA-00159-2018
+R31,High-speed vehicle sensing (catalog only),RestrictedTopic,46,CatalogOnly,,FOIA-00159-2018
+R32,Ultracapacitor energy storage,Energy,34,NotAcquired,,FOIA-00159-2018
+R33,MHD aerospace propulsion,SpaceScience,32,NotAcquired,,FOIA-00159-2018
+R34,Cognitive workload in spacecraft operations,HumanFactors,31,NotAcquired,,FOIA-00159-2018
+R35,Quantum computing and organic molecules,Quantum,54,NotAcquired,,FOIA-00159-2018
+R36,Quantum tomography of negative energy,Quantum,51,NotAcquired,,FOIA-00159-2018
+R37,Aneutronic fusion propulsion II (catalog only),RestrictedTopic,36,CatalogOnly,,FOIA-00159-2018

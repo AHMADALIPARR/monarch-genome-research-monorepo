@@ -1,0 +1,335 @@
+[
+  {
+    "id": "R01",
+    "label": "Metallic glass materials",
+    "topic": "Materials",
+    "inventory_pages": 30,
+    "acquisition": "NotAcquired",
+    "pdf_sha256": null,
+    "source": "FOIA-00159-2018"
+  },
+  {
+    "id": "R02",
+    "label": "Programmable matter",
+    "topic": "Materials",
+    "inventory_pages": 20,
+    "acquisition": "NotAcquired",
+    "pdf_sha256": null,
+    "source": "FOIA-00159-2018"
+  },
+  {
+    "id": "R03",
+    "label": "Directed-energy study (catalog only)",
+    "topic": "RestrictedTopic",
+    "inventory_pages": 37,
+    "acquisition": "CatalogOnly",
+    "pdf_sha256": null,
+    "source": "FOIA-00159-2018"
+  },
+  {
+    "id": "R04",
+    "label": "Biomaterials",
+    "topic": "Materials",
+    "inventory_pages": 32,
+    "acquisition": "NotAcquired",
+    "pdf_sha256": null,
+    "source": "FOIA-00159-2018"
+  },
+  {
+    "id": "R05",
+    "label": "Advanced aerospace materials",
+    "topic": "Materials",
+    "inventory_pages": 27,
+    "acquisition": "NotAcquired",
+    "pdf_sha256": null,
+    "source": "FOIA-00159-2018"
+  },
+  {
+    "id": "R06",
+    "label": "Space access",
+    "topic": "SpaceScience",
+    "inventory_pages": 56,
+    "acquisition": "NotAcquired",
+    "pdf_sha256": null,
+    "source": "FOIA-00159-2018"
+  },
+  {
+    "id": "R07",
+    "label": "Electromagnetic cloaking theory",
+    "topic": "Optics",
+    "inventory_pages": 29,
+    "acquisition": "NotAcquired",
+    "pdf_sha256": null,
+    "source": "FOIA-00159-2018"
+  },
+  {
+    "id": "R08",
+    "label": "Positron propulsion (catalog only)",
+    "topic": "RestrictedTopic",
+    "inventory_pages": 35,
+    "acquisition": "CatalogOnly",
+    "pdf_sha256": null,
+    "source": "FOIA-00159-2018"
+  },
+  {
+    "id": "R09",
+    "label": "Electrostatic confinement fusion (catalog only)",
+    "topic": "RestrictedTopic",
+    "inventory_pages": 72,
+    "acquisition": "CatalogOnly",
+    "pdf_sha256": null,
+    "source": "FOIA-00159-2018"
+  },
+  {
+    "id": "R10",
+    "label": "Metallic spintronics",
+    "topic": "Materials",
+    "inventory_pages": 27,
+    "acquisition": "NotAcquired",
+    "pdf_sha256": null,
+    "source": "FOIA-00159-2018"
+  },
+  {
+    "id": "R11",
+    "label": "Nuclear propulsion (catalog only)",
+    "topic": "RestrictedTopic",
+    "inventory_pages": 37,
+    "acquisition": "CatalogOnly",
+    "pdf_sha256": null,
+    "source": "FOIA-00159-2018"
+  },
+  {
+    "id": "R12",
+    "label": "Alternative human–machine interfaces",
+    "topic": "HumanFactors",
+    "inventory_pages": 36,
+    "acquisition": "NotAcquired",
+    "pdf_sha256": null,
+    "source": "FOIA-00159-2018"
+  },
+  {
+    "id": "R13",
+    "label": "Warp drive and extra dimensions",
+    "topic": "Gravity",
+    "inventory_pages": 33,
+    "acquisition": "NotAcquired",
+    "pdf_sha256": null,
+    "source": "FOIA-00159-2018"
+  },
+  {
+    "id": "R14",
+    "label": "Superconductors and gravity",
+    "topic": "Gravity",
+    "inventory_pages": 16,
+    "acquisition": "NotAcquired",
+    "pdf_sha256": null,
+    "source": "FOIA-00159-2018"
+  },
+  {
+    "id": "R15",
+    "label": "Spacetime metric engineering",
+    "topic": "Gravity",
+    "inventory_pages": 17,
+    "acquisition": "NotAcquired",
+    "pdf_sha256": null,
+    "source": "FOIA-00159-2018"
+  },
+  {
+    "id": "R16",
+    "label": "Quantum entanglement and communications",
+    "topic": "Quantum",
+    "inventory_pages": 32,
+    "acquisition": "NotAcquired",
+    "pdf_sha256": null,
+    "source": "FOIA-00159-2018"
+  },
+  {
+    "id": "R17",
+    "label": "Innovation and inventors",
+    "topic": "HumanFactors",
+    "inventory_pages": 19,
+    "acquisition": "NotAcquired",
+    "pdf_sha256": null,
+    "source": "FOIA-00159-2018"
+  },
+  {
+    "id": "R18",
+    "label": "Traversable wormholes and negative energy",
+    "topic": "Gravity",
+    "inventory_pages": 42,
+    "acquisition": "NotAcquired",
+    "pdf_sha256": null,
+    "source": "FOIA-00159-2018"
+  },
+  {
+    "id": "R19",
+    "label": "Antigravity research",
+    "topic": "Gravity",
+    "inventory_pages": 44,
+    "acquisition": "NotAcquired",
+    "pdf_sha256": null,
+    "source": "FOIA-00159-2018"
+  },
+  {
+    "id": "R20",
+    "label": "Biosensors and BioMEMS",
+    "topic": "Biology",
+    "inventory_pages": 45,
+    "acquisition": "NotAcquired",
+    "pdf_sha256": null,
+    "source": "FOIA-00159-2018"
+  },
+  {
+    "id": "R21",
+    "label": "Gravitational wave communications",
+    "topic": "Gravity",
+    "inventory_pages": 57,
+    "acquisition": "NotAcquired",
+    "pdf_sha256": null,
+    "source": "FOIA-00159-2018"
+  },
+  {
+    "id": "R22",
+    "label": "Aerospace metamaterials",
+    "topic": "Optics",
+    "inventory_pages": 38,
+    "acquisition": "NotAcquired",
+    "pdf_sha256": null,
+    "source": "FOIA-00159-2018"
+  },
+  {
+    "id": "R23",
+    "label": "Directed-energy study (catalog only)",
+    "topic": "RestrictedTopic",
+    "inventory_pages": 31,
+    "acquisition": "CatalogOnly",
+    "pdf_sha256": null,
+    "source": "FOIA-00159-2018"
+  },
+  {
+    "id": "R24",
+    "label": "Quantum vacuum energy",
+    "topic": "Quantum",
+    "inventory_pages": 57,
+    "acquisition": "NotAcquired",
+    "pdf_sha256": null,
+    "source": "FOIA-00159-2018"
+  },
+  {
+    "id": "R25",
+    "label": "Statistical Drake equation",
+    "topic": "Astrobiology",
+    "inventory_pages": 55,
+    "acquisition": "NotAcquired",
+    "pdf_sha256": null,
+    "source": "FOIA-00159-2018"
+  },
+  {
+    "id": "R26",
+    "label": "Human tissue effects (catalog only)",
+    "topic": "RestrictedTopic",
+    "inventory_pages": 38,
+    "acquisition": "CatalogOnly",
+    "pdf_sha256": null,
+    "source": "FOIA-00159-2018"
+  },
+  {
+    "id": "R27",
+    "label": "Laser lightcraft (catalog only)",
+    "topic": "RestrictedTopic",
+    "inventory_pages": 77,
+    "acquisition": "CatalogOnly",
+    "pdf_sha256": null,
+    "source": "FOIA-00159-2018"
+  },
+  {
+    "id": "R28",
+    "label": "Advanced cockpit design",
+    "topic": "HumanFactors",
+    "inventory_pages": 57,
+    "acquisition": "NotAcquired",
+    "pdf_sha256": null,
+    "source": "FOIA-00159-2018"
+  },
+  {
+    "id": "R29",
+    "label": "Negative mass propulsion",
+    "topic": "Gravity",
+    "inventory_pages": 43,
+    "acquisition": "NotAcquired",
+    "pdf_sha256": null,
+    "source": "FOIA-00159-2018"
+  },
+  {
+    "id": "R30",
+    "label": "Aneutronic fusion propulsion (catalog only)",
+    "topic": "RestrictedTopic",
+    "inventory_pages": 50,
+    "acquisition": "CatalogOnly",
+    "pdf_sha256": null,
+    "source": "FOIA-00159-2018"
+  },
+  {
+    "id": "R31",
+    "label": "High-speed vehicle sensing (catalog only)",
+    "topic": "RestrictedTopic",
+    "inventory_pages": 46,
+    "acquisition": "CatalogOnly",
+    "pdf_sha256": null,
+    "source": "FOIA-00159-2018"
+  },
+  {
+    "id": "R32",
+    "label": "Ultracapacitor energy storage",
+    "topic": "Energy",
+    "inventory_pages": 34,
+    "acquisition": "NotAcquired",
+    "pdf_sha256": null,
+    "source": "FOIA-00159-2018"
+  },
+  {
+    "id": "R33",
+    "label": "MHD aerospace propulsion",
+    "topic": "SpaceScience",
+    "inventory_pages": 32,
+    "acquisition": "NotAcquired",
+    "pdf_sha256": null,
+    "source": "FOIA-00159-2018"
+  },
+  {
+    "id": "R34",
+    "label": "Cognitive workload in spacecraft operations",
+    "topic": "HumanFactors",
+    "inventory_pages": 31,
+    "acquisition": "NotAcquired",
+    "pdf_sha256": null,
+    "source": "FOIA-00159-2018"
+  },
+  {
+    "id": "R35",
+    "label": "Quantum computing and organic molecules",
+    "topic": "Quantum",
+    "inventory_pages": 54,
+    "acquisition": "NotAcquired",
+    "pdf_sha256": null,
+    "source": "FOIA-00159-2018"
+  },
+  {
+    "id": "R36",
+    "label": "Quantum tomography of negative energy",
+    "topic": "Quantum",
+    "inventory_pages": 51,
+    "acquisition": "NotAcquired",
+    "pdf_sha256": null,
+    "source": "FOIA-00159-2018"
+  },
+  {
+    "id": "R37",
+    "label": "Aneutronic fusion propulsion II (catalog only)",
+    "topic": "RestrictedTopic",
+    "inventory_pages": 36,
+    "acquisition": "CatalogOnly",
+    "pdf_sha256": null,
+    "source": "FOIA-00159-2018"
+  }
+]
