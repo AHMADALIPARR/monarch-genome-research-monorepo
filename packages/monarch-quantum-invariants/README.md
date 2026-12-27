@@ -54,6 +54,19 @@ a receiver-marginal no-signaling proof for this protocol.
 agda --safe --without-K --no-libraries --ignore-interfaces --no-write-interfaces -i agda agda/Teleportation.agda
 ```
 
+## Spectral-state separation
+
+[PhotonResonance.agda](agda/PhotonResonance.agda) proves that 2×2 states
+with equal diagonals agree on every diagonal observable, including all
+energy moments in a two-mode frequency basis. The exact |+⟩ and |−⟩ states
+have the same spectral record, but a superposition-basis measurement gives
+opposite deterministic outcomes. No decoder of the spectral record can
+recover both states.
+
+```sh
+agda --safe --without-K --no-libraries --ignore-interfaces --no-write-interfaces -i agda agda/PhotonResonance.agda
+```
+
 Checked with Agda 2.9.0. This gives CWP and GQC a common mathematical
 test case, not a geometry-to-channel coupling. Coordinate covariance,
 biological claims, objective collapse are out of scope.
