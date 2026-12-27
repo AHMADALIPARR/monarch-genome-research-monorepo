@@ -22,6 +22,21 @@ From this package directory:
 agda --safe --without-K --no-libraries --ignore-interfaces --no-write-interfaces -i agda agda/ChannelWitness.agda
 ```
 
+## Recovery with the outcome record
+
+[ConditionalRecovery.agda](agda/ConditionalRecovery.agda) proves that
+applying the recorded I/Z branch again restores the input. The proof
+uses involutive negation of the off-diagonal entries.
+
+For projective Z measurement, the distinct inputs |+⟩ and |−⟩ give the
+same full labeled record: the two subnormalized branch states coincide,
+so their probabilities and normalized states also coincide. No decoder
+from that record can recover both inputs.
+
+```sh
+agda --safe --without-K --no-libraries --ignore-interfaces --no-write-interfaces -i agda agda/ConditionalRecovery.agda
+```
+
 Checked with Agda 2.9.0. This gives CWP and GQC a common mathematical
 test case, not a geometry-to-channel coupling. Coordinate covariance,
 biological claims, objective collapse, and teleportation are out of scope.
