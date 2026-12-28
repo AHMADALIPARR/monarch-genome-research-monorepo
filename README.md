@@ -39,7 +39,7 @@ see [STATUS.md](STATUS.md).
 
 [Channel witness](packages/monarch-quantum-invariants/agda/ChannelWitness.agda): random I/Z and projective Z measurement give the same dephasing map after discarding outcomes, even though the conditional states differ.
 
-![Two frequency-comb states have the same tooth populations but opposite Pauli X outcomes](docs/images/harmonic-comb.svg)
+![Nine evenly spaced comb peaks with a two-tooth zoom comparing aligned and opposite phases](docs/images/harmonic-comb.svg)
 
 [Spectral-state separation](packages/monarch-quantum-invariants/agda/PhotonResonance.agda): the same frequency probabilities can hide opposite relative phases. [Spectral reconstruction](packages/monarch-quantum-invariants/agda/SpectralReconstruction.agda) shows that the full two-mode spectrum plus X and Y expectations determines the state. The diagram illustrates exact math, not detector data.
 
