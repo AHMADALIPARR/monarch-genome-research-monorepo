@@ -15,3 +15,5 @@ Run from this directory with Agda 2.9.0:
 ```sh
 agda --safe --without-K --no-libraries --ignore-interfaces --no-write-interfaces -i agda agda/CouplingReduction.agda
 ```
+
+[Flat-background variation witness](VARIATION.md)
