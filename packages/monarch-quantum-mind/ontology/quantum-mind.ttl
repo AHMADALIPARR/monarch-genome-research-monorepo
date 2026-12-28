@@ -187,3 +187,14 @@
 <https://example.org/monarch-stack-integration#ResonanceRecord> <https://example.org/monarch-stack-integration#hasFormalModule> <https://example.org/monarch-stack-integration#GeometryChannel> .
 <https://example.org/monarch-stack-integration#ResonanceRecord> <https://example.org/monarch-stack-integration#hasFormalModule> <https://example.org/monarch-stack-integration#CoherenceIdentifiability> .
 <https://example.org/monarch-stack-integration#ResonanceRecord> <https://example.org/monarch-stack-integration#hasFormalModule> <https://example.org/monarch-stack-integration#SubstrateEquivalence> .
+<https://example.org/monarch-stack-integration#CollapseInvariant> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/monarch-stack-integration#FormalModule> .
+<https://example.org/monarch-stack-integration#CollapseInvariant> <https://example.org/monarch-stack-integration#sourcePath> "packages/monarch-orch-or/agda/CollapseInvariant.agda" .
+<https://example.org/monarch-stack-integration#CollapseInvariant> <https://example.org/monarch-stack-integration#gitBlob> "58c4bfad21ed945271f8273393b7b037706b5e8b" .
+<https://example.org/monarch-stack-integration#CollapseInvariant> <https://example.org/monarch-stack-integration#hasWitness> <https://example.org/monarch-stack-integration#CollapseInvariant-finite> .
+<https://example.org/monarch-stack-integration#CollapseInvariant-finite> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/monarch-stack-integration#FiniteWitness> .
+<https://example.org/monarch-stack-integration#CollapseInvariant-finite> <https://example.org/monarch-stack-integration#witnessScope> "upstream Orch-OR Gaussian mass-branch floating benchmark: branch swap and identical-branch zero; algebraic invariant remains in Agda" .
+<https://example.org/monarch-stack-integration#CollapseInvariant-finite> <https://example.org/monarch-stack-integration#theoremAnchor> "branch-swap-invariant" .
+<https://example.org/monarch-stack-integration#CollapseInvariant-finite> <https://example.org/monarch-stack-integration#executionStatus> "not_executed_at_authoring" .
+<https://example.org/monarch-stack-integration#CollapseInvariant-finite> <https://example.org/monarch-stack-integration#kernelPath> "packages/monarch-orch-or/cbqn/replay.bqn" .
+<https://example.org/monarch-stack-integration#CollapseInvariant-finite> <https://example.org/monarch-stack-integration#kernelBlob> "33d5c70254370d97a58f5855f0d5b202b443e233" .
+<https://example.org/monarch-stack-integration#OrchORSubstrate> <https://example.org/monarch-stack-integration#hasFormalModule> <https://example.org/monarch-stack-integration#CollapseInvariant> .

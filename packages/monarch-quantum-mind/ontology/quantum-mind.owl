@@ -188,4 +188,15 @@
   <rdf:Description rdf:about="https://example.org/monarch-stack-integration#ResonanceRecord"><mg:hasFormalModule rdf:resource="https://example.org/monarch-stack-integration#GeometryChannel"/></rdf:Description>
   <rdf:Description rdf:about="https://example.org/monarch-stack-integration#ResonanceRecord"><mg:hasFormalModule rdf:resource="https://example.org/monarch-stack-integration#CoherenceIdentifiability"/></rdf:Description>
   <rdf:Description rdf:about="https://example.org/monarch-stack-integration#ResonanceRecord"><mg:hasFormalModule rdf:resource="https://example.org/monarch-stack-integration#SubstrateEquivalence"/></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#CollapseInvariant"><rdf:type rdf:resource="https://example.org/monarch-stack-integration#FormalModule"/></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#CollapseInvariant"><mg:sourcePath>packages/monarch-orch-or/agda/CollapseInvariant.agda</mg:sourcePath></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#CollapseInvariant"><mg:gitBlob>58c4bfad21ed945271f8273393b7b037706b5e8b</mg:gitBlob></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#CollapseInvariant"><mg:hasWitness rdf:resource="https://example.org/monarch-stack-integration#CollapseInvariant-finite"/></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#CollapseInvariant-finite"><rdf:type rdf:resource="https://example.org/monarch-stack-integration#FiniteWitness"/></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#CollapseInvariant-finite"><mg:witnessScope>upstream Orch-OR Gaussian mass-branch floating benchmark: branch swap and identical-branch zero; algebraic invariant remains in Agda</mg:witnessScope></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#CollapseInvariant-finite"><mg:theoremAnchor>branch-swap-invariant</mg:theoremAnchor></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#CollapseInvariant-finite"><mg:executionStatus>not_executed_at_authoring</mg:executionStatus></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#CollapseInvariant-finite"><mg:kernelPath>packages/monarch-orch-or/cbqn/replay.bqn</mg:kernelPath></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#CollapseInvariant-finite"><mg:kernelBlob>33d5c70254370d97a58f5855f0d5b202b443e233</mg:kernelBlob></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#OrchORSubstrate"><mg:hasFormalModule rdf:resource="https://example.org/monarch-stack-integration#CollapseInvariant"/></rdf:Description>
 </rdf:RDF>

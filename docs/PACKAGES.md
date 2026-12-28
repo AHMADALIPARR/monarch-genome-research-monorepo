@@ -10,7 +10,8 @@ queries or validators; those checks do not validate the underlying claims.
 | `genome-stack` | Runnable | [README](../packages/genome-stack/README_genome_graph_v8.md) | Ontology and SPARQL query CLI. |
 | `torus-chronology` | Runnable | [README](../packages/torus-chronology/README_monarch_torus_v4.md) | Synthetic trace and entropy calculations; not observations. |
 | `monarch-binary-invariant-demo` | Runnable | [README](../packages/monarch-binary-invariant-demo/README.md) | XOR proof, checked ELF bytes, and native instruction trace. |
-| `monarch-comparative-geometry` | Runnable | [README](../packages/monarch-comparative-geometry/README.md) | Diagonal metric algebra, Alloy fixtures, and native encoding checks. |
+| `monarch-comparative-geometry` | Runnable | [README](../packages/monarch-comparative-geometry/README.md) | Diagonal metric algebra, Alloy fixtures, native encoding, and CBQN replay. |
+| `monarch-orch-or` | Runnable | [README](../packages/monarch-orch-or/README.md) | Agda mass-branch invariants and CBQN collapse-rate benchmark. |
 | `monarch-dird` | Catalog | [README](../packages/monarch-dird/README.md) | Document inventory and RDF serialization validation; original PDFs not included. |
 | `claims-corpus` | Catalog | [README](../packages/claims-corpus/README.md) | Source claims and Prolog queries. |
 | `gcp-import-v11` | Catalog | [README](../packages/gcp-import-v11/README.md) | Imported observations and query fixtures. |
@@ -26,4 +27,4 @@ queries or validators; those checks do not validate the underlying claims.
 | `monarch-quantum-invariants` | Research | [README](../packages/monarch-quantum-invariants/README.md) | Channel instruments, recovery, teleportation, and two-mode spectra. |
 | `monarch-topological-vortex` | Research | [README](../packages/monarch-topological-vortex/README.md) | Winding, elimination, dynamic response, observability, and calibration. |
 | `monarch-stack-integration` | Research | [README](../packages/monarch-stack-integration/README.md) | Pinned Agda module inventory, CBQN finite witnesses, lattice OWL and SPARQL integration. |
-| `monarch-quantum-mind` | Research | [README](../packages/monarch-quantum-mind/README.md) | Three abstract substrate interfaces, exact coherence and label non-identifiability, finite spin and lattice replay, OWL/SPARQL. |
+| `monarch-quantum-mind` | Research | [README](../packages/monarch-quantum-mind/README.md) | Three abstract substrate interfaces, coherence and label non-identifiability, finite spin and lattice replay, OWL/SPARQL. |

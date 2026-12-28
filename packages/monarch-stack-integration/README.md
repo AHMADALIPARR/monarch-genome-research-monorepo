@@ -22,4 +22,6 @@ Status at authoring: CBQN and Agda runtime unavailable in authoring session. Thi
 
 ## Quantum-mind substrate extension
 
-The integrated inventory now includes the six new source modules under `packages/monarch-quantum-mind/`. The manifest pins both source and CBQN kernel blobs. The validator checks both RDF/XML–Turtle pairs, eleven explicit mapping hypotheses, and runs each of the five kernels with its expected witness labels. Existing source modules remain unchanged. The three substrate interfaces are abstract research models; their genome and geometric relationships are not empirically credited.
+The integrated inventory now includes the six new source modules under `packages/monarch-quantum-mind/`. The manifest pins both source and CBQN kernel blobs. The validator checks both RDF/XML–Turtle pairs, eleven explicit mapping hypotheses, and runs each of the six kernels with its expected witness labels. Existing source modules remain unchanged. The three substrate interfaces are abstract research models; their genome and geometric relationships are not empirically credited.
+
+The branch also incorporates main's independent Orch-OR and extracted-geometry changes. `CollapseInvariant.agda` is pinned to the existing Orch-OR CBQN replay (including its imported kernel); the upstream geometry extraction replay runs as part of the strict stack lane. These checks are not replaced by finite hand-authored witnesses. The main merge baseline is 1cb8e697dc111ff0e7810edeb69119c96ed0154d.

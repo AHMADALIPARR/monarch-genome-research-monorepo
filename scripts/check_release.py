@@ -128,6 +128,11 @@ def rdf():
 
 def stack():
     run(sys.executable, "packages/monarch-stack-integration/validate.py")
+    # Preserve the upstream cross-runtime geometry extraction gate.
+    # The upstream Orch-OR replay is already executed by the pinned stack validator.
+    binary = os.getenv("CBQN") or shutil.which("cbqn") or shutil.which("bqn") or shutil.which("BQN")
+    ENV["CBQN"] = require("cbqn", binary)
+    run(require("sh"), "packages/monarch-comparative-geometry/cbqn/check.sh")
 
 
 def main():

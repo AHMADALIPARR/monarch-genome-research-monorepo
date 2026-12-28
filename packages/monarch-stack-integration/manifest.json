@@ -271,6 +271,23 @@
       "scope": "three label-erasing adapters and explicit tag recovery; not physical equivalence",
       "kernel": "packages/monarch-quantum-mind/bqn/ChannelReplay.bqn",
       "kernelBlob": "f847d4eb186c6abbd0743cac8d1a22871795c8db"
+    },
+    {
+      "id": "CollapseInvariant",
+      "path": "packages/monarch-orch-or/agda/CollapseInvariant.agda",
+      "blob": "58c4bfad21ed945271f8273393b7b037706b5e8b",
+      "theorem": "branch-swap-invariant",
+      "scope": "upstream Orch-OR Gaussian mass-branch floating benchmark: branch swap and identical-branch zero; algebraic invariant remains in Agda",
+      "kernel": "packages/monarch-orch-or/cbqn/replay.bqn",
+      "kernelBlob": "33d5c70254370d97a58f5855f0d5b202b443e233",
+      "kernelDependencies": [
+        {
+          "path": "packages/monarch-orch-or/cbqn/collapse.bqn",
+          "blob": "74625cc3ca4c2b770ebab5f92a7da0af7f1c5b6f"
+        }
+      ],
+      "passLine": "PASS Orch-OR fixtures",
+      "diagnosticOutput": true
     }
   ],
   "lattices": [
@@ -1159,7 +1176,8 @@
       "CoherenceIdentifiability",
       "SubstrateEquivalence",
       "GraphLaplacian",
-      "CylindricalGeometry"
+      "CylindricalGeometry",
+      "CollapseInvariant"
     ],
     "PosnerSpinSubstrate": [
       "SubstrateInterface",
@@ -1189,7 +1207,8 @@
         "CoherenceIdentifiability",
         "SubstrateEquivalence",
         "GraphLaplacian",
-        "CylindricalGeometry"
+        "CylindricalGeometry",
+        "CollapseInvariant"
       ]
     },
     {
@@ -1220,5 +1239,6 @@
         "CollectiveField"
       ]
     }
-  ]
+  ],
+  "mergedBaseline": "1cb8e697dc111ff0e7810edeb69119c96ed0154d"
 }

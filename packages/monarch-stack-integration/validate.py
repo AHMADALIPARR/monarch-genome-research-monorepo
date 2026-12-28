@@ -41,6 +41,10 @@ def main():
         kernel = (ROOT / m["kernel"]).resolve()
         require(kernel.is_relative_to(ROOT) and kernel.suffix == ".bqn" and kernel.is_file(), "invalid kernel: " + m["id"])
         require(git_blob(kernel.read_bytes()) == m["kernelBlob"], "kernel changed: " + m["id"])
+        for dep in m.get("kernelDependencies", []):
+            imported = (ROOT / dep["path"]).resolve()
+            require(imported.is_relative_to(ROOT) and imported.is_file(), "missing kernel dependency")
+            require(git_blob(imported.read_bytes()) == dep["blob"], "kernel dependency changed: " + dep["path"])
     graph = Graph().parse(HERE / "ontology/monarch-stack.ttl", format="turtle")
     xml = Graph().parse(HERE / "ontology/monarch-stack.owl", format="xml")
     require(isomorphic(graph, xml), "OWL serialization mismatch")
@@ -97,14 +101,19 @@ def main():
     print(f"PASS catalog: {len(modules)} pinned modules; {len(expected_edges)} edges; OWL parity; {len(mappings)} explicit hypotheses", flush=True)
     if args.catalog_only:
         return
-    binary = os.getenv("CBQN") or shutil.which("cbqn") or shutil.which("bqn")
+    binary = os.getenv("CBQN") or shutil.which("cbqn") or shutil.which("bqn") or shutil.which("BQN")
     require(binary is not None and shutil.which(binary) is not None, "CBQN executable not found; set CBQN=/path/to/bqn")
     groups = {}
     for m in modules:
-        groups.setdefault(m["kernel"], []).append("PASS " + m["id"])
-    for kernel, expected in groups.items():
-        run = subprocess.run([binary, str(ROOT / kernel)], check=True, capture_output=True, text=True)
-        require(run.stdout.splitlines() == expected, "missing, duplicate, or unexpected CBQN witness output: " + kernel + "\n" + run.stdout + run.stderr)
+        groups.setdefault(m["kernel"], []).append(m)
+    for kernel, members in groups.items():
+        expected = [m.get("passLine", "PASS " + m["id"]) for m in members]
+        path = ROOT / kernel
+        run = subprocess.run([binary, path.name], cwd=path.parent, check=True, capture_output=True, text=True)
+        lines = run.stdout.splitlines()
+        if all(m.get("diagnosticOutput", False) for m in members):
+            lines = [line for line in lines if line.startswith("PASS ")]
+        require(lines == expected, "missing, duplicate, or unexpected CBQN witness output: " + kernel + "\n" + run.stdout + run.stderr)
         print(run.stdout, end="")
     print("PASS finite CBQN witnesses; not a substitute for Agda typechecking")
 

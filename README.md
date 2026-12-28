@@ -15,9 +15,12 @@ and models, not to the underlying historical or clinical claims.
 make check-layout   # package map, local links, and Agda headers
 make check-agda     # all Agda sources, safe mode
 make check-release  # required proofs, native checks, and DIRD validation
+make check-geometry-cbqn  # compare CBQN geometry with the extracted Agda reference
+make check-orch-or        # replay the synthetic gravity-collapse benchmark
 ```
 
 [Release requirements and coverage](STATUS.md) · [Complete package map](docs/PACKAGES.md)
+[CBQN geometry kernels](packages/monarch-comparative-geometry/cbqn/README.md) · [Orch-OR benchmark](packages/monarch-orch-or/README.md)
 
 The release check fails if a required tool is missing. The existing
 `make check` is a separate compatibility sweep that may report skips.
