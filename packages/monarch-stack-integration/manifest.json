@@ -7,168 +7,270 @@
       "path": "packages/monarch-binary-invariant-demo/BinaryInvariant.agda",
       "blob": "9db3f1706d09b0376ae4b6b311d4f86abe5af4ed",
       "theorem": "cancel",
-      "scope": "binary XOR cancellation"
+      "scope": "binary XOR cancellation",
+      "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
+      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
     },
     {
       "id": "InstructionCorrespondence",
       "path": "packages/monarch-binary-invariant-demo/correspondence/InstructionCorrespondence.agda",
       "blob": "8d536c18d79dd7e96e9cb1058023258637db2da3",
       "theorem": "correspondence",
-      "scope": "finite XOR intermediate register-bit witness, not ELF or flags"
+      "scope": "finite XOR intermediate register-bit witness, not ELF or flags",
+      "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
+      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
     },
     {
       "id": "MatrixProperties",
       "path": "packages/monarch-comparative-geometry/agda/MatrixProperties.agda",
       "blob": "172c6f50f45aa18a04ca69bab4dd1df463a431f4",
       "theorem": "diagonal-determinant",
-      "scope": "diagonal spatial-scale determinant fixture"
+      "scope": "diagonal spatial-scale determinant fixture",
+      "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
+      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
     },
     {
       "id": "SignedEncoding",
       "path": "packages/monarch-comparative-geometry/agda/SignedEncoding.agda",
       "blob": "e90b82ceb7e5dc2f644de6b49e7946975aa5a104",
       "theorem": "scale6-decoded",
-      "scope": "signed 16-bit overflow witness"
+      "scope": "signed 16-bit overflow witness",
+      "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
+      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
     },
     {
       "id": "CylindricalGeometry",
       "path": "packages/monarch-cylindrical-geometry/agda/CylindricalGeometry.agda",
       "blob": "d67215f611b5f607ec435b18f00850d17b9c53c0",
       "theorem": "b4-volume",
-      "scope": "fixed-coordinate area and volume multipliers"
+      "scope": "fixed-coordinate area and volume multipliers",
+      "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
+      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
     },
     {
       "id": "Invariants",
       "path": "packages/monarch-dird/agda/Invariants.agda",
       "blob": "a54363f830aa49790c19b5ebb076d6922b835f0a",
       "theorem": "pressure-volume",
-      "scope": "dimension exponents; not empirical evidence"
+      "scope": "dimension exponents; not empirical evidence",
+      "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
+      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
     },
     {
       "id": "Inventory",
       "path": "packages/monarch-dird/agda/Inventory.agda",
       "blob": "93abcabe5b647e468ca7bd9a32c17578252c72da",
       "theorem": "inventory-pages",
-      "scope": "DIRD page inventory"
+      "scope": "DIRD page inventory",
+      "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
+      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
     },
     {
       "id": "CouplingReduction",
       "path": "packages/monarch-gqc-field-theory/agda/CouplingReduction.agda",
       "blob": "af45e27aa9636f48a6b6ff05a73af32a410396f5",
       "theorem": "coefficient-shift",
-      "scope": "doubled structural coupling map under a finite parameter shift"
+      "scope": "doubled structural coupling map under a finite parameter shift",
+      "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
+      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
     },
     {
       "id": "VariationalIdentifiability",
       "path": "packages/monarch-gqc-field-theory/agda/VariationalIdentifiability.agda",
       "blob": "11e1422402215df2eb5314176c8abb86ae58872b",
       "theorem": "varied-then-flat",
-      "scope": "flat-background Hessian improvement"
+      "scope": "flat-background Hessian improvement",
+      "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
+      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
     },
     {
       "id": "GraphLaplacian",
       "path": "packages/monarch-hexagonal-bundle/agda/GraphLaplacian.agda",
       "blob": "f6ab8f5879d53b9954f14d7f5ceab09c8412911f",
       "theorem": "flux-cancellation",
-      "scope": "hexagonal lattice adjacency, flux and energy at three finite shell radii"
+      "scope": "hexagonal lattice adjacency, flux and energy at three finite shell radii",
+      "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
+      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
     },
     {
       "id": "VacuumIdentifiability",
       "path": "packages/monarch-nonlinear-solitons/agda/VacuumIdentifiability.agda",
       "blob": "c8092971ae773a7ddca4fc5426ff5702a96fead5",
       "theorem": "derrick-first-variation",
-      "scope": "endpoint derivatives and polynomial scaling witness"
+      "scope": "endpoint derivatives and polynomial scaling witness",
+      "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
+      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
     },
     {
       "id": "ValleyConstraintObstruction",
       "path": "packages/monarch-nonlinear-solitons/agda/ValleyConstraintObstruction.agda",
       "blob": "cee30385bed1f09f613ae2b1efef570813f5d14c",
       "theorem": "vacuum-plus",
-      "scope": "positive-control zero set and nonzero valley constraint at finite parameters"
+      "scope": "positive-control zero set and nonzero valley constraint at finite parameters",
+      "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
+      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
     },
     {
       "id": "ChannelWitness",
       "path": "packages/monarch-quantum-invariants/agda/ChannelWitness.agda",
       "blob": "19b8918816303b81e39ff462a6d13d308a17f2dd",
       "theorem": "same-average",
-      "scope": "integer numerator dephasing and conditional branch distinction"
+      "scope": "integer numerator dephasing and conditional branch distinction",
+      "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
+      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
     },
     {
       "id": "ConditionalRecovery",
       "path": "packages/monarch-quantum-invariants/agda/ConditionalRecovery.agda",
       "blob": "0d72accfe238460b30f68fe5c59e43ea754e46bc",
       "theorem": "same-full-record",
-      "scope": "reversible sign conjugation and projective record collision"
+      "scope": "reversible sign conjugation and projective record collision",
+      "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
+      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
     },
     {
       "id": "PhotonResonance",
       "path": "packages/monarch-quantum-invariants/agda/PhotonResonance.agda",
       "blob": "6a304be20acab94bf081c0a8e4fb366af9ab6513",
       "theorem": "spectral-record-collision",
-      "scope": "frequency populations and phase-sensitive numerator"
+      "scope": "frequency populations and phase-sensitive numerator",
+      "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
+      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
     },
     {
       "id": "SpectralReconstruction",
       "path": "packages/monarch-quantum-invariants/agda/SpectralReconstruction.agda",
       "blob": "0cdb00e1716a923ab5a87d85600912e2e8ccc498",
       "theorem": "xz-collision",
-      "scope": "missing Y coordinate finite witness"
+      "scope": "missing Y coordinate finite witness",
+      "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
+      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
     },
     {
       "id": "Teleportation",
       "path": "packages/monarch-quantum-invariants/agda/Teleportation.agda",
       "blob": "3590d622cfe8d4b26f8a22339479992bbd64cd18",
       "theorem": "uniform-marginal-witness",
-      "scope": "Pauli conjugation sum on exact density numerator"
+      "scope": "Pauli conjugation sum on exact density numerator",
+      "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
+      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
     },
     {
       "id": "CalibrationIndependentReconstruction",
       "path": "packages/monarch-topological-vortex/agda/CalibrationIndependentReconstruction.agda",
       "blob": "12ba3ccc9644801af9a61e91d9b9949f15f82bce",
       "theorem": "calibration-record-collision",
-      "scope": "finite calibration collision and division-free direct reconstruction"
+      "scope": "finite calibration collision and division-free direct reconstruction",
+      "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
+      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
     },
     {
       "id": "ConformalElimination",
       "path": "packages/monarch-topological-vortex/agda/ConformalElimination.agda",
       "blob": "4fd60ec86c77e683d3900c9162c028a3d7a95322",
       "theorem": "hidden-instability-witness",
-      "scope": "frozen and relaxed quadratic directions"
+      "scope": "frozen and relaxed quadratic directions",
+      "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
+      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
     },
     {
       "id": "DynamicResonanceRecord",
       "path": "packages/monarch-topological-vortex/agda/DynamicResonanceRecord.agda",
       "blob": "9d0b4b243c66afac1b07de4adbd830b7f45c89b2",
       "theorem": "unit-at-minus-one",
-      "scope": "exact cleared polynomial signs"
+      "scope": "exact cleared polynomial signs",
+      "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
+      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
     },
     {
       "id": "NoiseBoundedReconstruction",
       "path": "packages/monarch-topological-vortex/agda/NoiseBoundedReconstruction.agda",
       "blob": "6d51f074a88520787ffb569071b2f8e6b0264b79",
       "theorem": "decoder-left-inverse",
-      "scope": "finite signed noise gain and exact doubled decoder"
+      "scope": "finite signed noise gain and exact doubled decoder",
+      "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
+      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
     },
     {
       "id": "SymmetryObservability",
       "path": "packages/monarch-topological-vortex/agda/SymmetryObservability.agda",
       "blob": "974295d94305c54b92acf44fdff61aa726bf66a0",
       "theorem": "dark-zero-record",
-      "scope": "connected dark eigenvector and differential probe"
+      "scope": "connected dark eigenvector and differential probe",
+      "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
+      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
     },
     {
       "id": "TopologicalIdentifiability",
       "path": "packages/monarch-topological-vortex/agda/TopologicalIdentifiability.agda",
       "blob": "3e5e94e64bc5f21bda16de678418a23f64de6b84",
       "theorem": "reading-collision",
-      "scope": "reflection-related exact eigendirections"
+      "scope": "reflection-related exact eigendirections",
+      "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
+      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
     },
     {
       "id": "TopologicalReconstruction",
       "path": "packages/monarch-topological-vortex/agda/TopologicalReconstruction.agda",
       "blob": "0efaf2ac0e390e57c81e1f328b6cda17be9787c3",
       "theorem": "signed-winding-reconstruction",
-      "scope": "signed magnitude roundtrip and oriented current"
+      "scope": "signed magnitude roundtrip and oriented current",
+      "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
+      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
+    },
+    {
+      "id": "SubstrateInterface",
+      "path": "packages/monarch-quantum-mind/agda/SubstrateInterface.agda",
+      "blob": "aef161c394c2ca71221e46841c8255d878bed593",
+      "theorem": "static-context-collision",
+      "scope": "seven-site lattice and identical static context with distinct environmental labels",
+      "kernel": "packages/monarch-quantum-mind/bqn/TubulinLattice.bqn",
+      "kernelBlob": "b2a665d97c7f70f9a4e75ed4a8deabab082ce5fd"
+    },
+    {
+      "id": "SpinTensor",
+      "path": "packages/monarch-quantum-mind/agda/SpinTensor.agda",
+      "blob": "ea74cdf41eeea4e8d56f8ba54d5b70c8162fd9f4",
+      "theorem": "six-spin-dimension",
+      "scope": "64 computational basis labels; bit-flip involution and pair correlation fixtures",
+      "kernel": "packages/monarch-quantum-mind/bqn/SpinTensor.bqn",
+      "kernelBlob": "33f32a0863bd6c4078cf8fb166e80f4ab0012f8c"
+    },
+    {
+      "id": "CollectiveField",
+      "path": "packages/monarch-quantum-mind/agda/CollectiveField.agda",
+      "blob": "dc30fd73569dee455fad356def17ae470dec0f39",
+      "theorem": "field-flux",
+      "scope": "finite graph flux and quadratic energy replay; no continuum QFT",
+      "kernel": "packages/monarch-quantum-mind/bqn/DipoleField.bqn",
+      "kernelBlob": "bf59554eaff7722bd6e7069524caaeb9e71f0d61"
+    },
+    {
+      "id": "GeometryChannel",
+      "path": "packages/monarch-quantum-mind/agda/GeometryChannel.agda",
+      "blob": "7b1452b983b7cec90faf2eb6f7ce4dc4ddfac0f3",
+      "theorem": "same-geometry-different-channel",
+      "scope": "identity versus full dephasing of a fixed two-mode density numerator",
+      "kernel": "packages/monarch-quantum-mind/bqn/ChannelReplay.bqn",
+      "kernelBlob": "f847d4eb186c6abbd0743cac8d1a22871795c8db"
+    },
+    {
+      "id": "CoherenceIdentifiability",
+      "path": "packages/monarch-quantum-mind/agda/CoherenceIdentifiability.agda",
+      "blob": "a1862247bb13128d02674c9b9645d5960e9545d5",
+      "theorem": "coherence-record-collision",
+      "scope": "identical static context and populations, different off-diagonal readout",
+      "kernel": "packages/monarch-quantum-mind/bqn/ChannelReplay.bqn",
+      "kernelBlob": "f847d4eb186c6abbd0743cac8d1a22871795c8db"
+    },
+    {
+      "id": "SubstrateEquivalence",
+      "path": "packages/monarch-quantum-mind/agda/SubstrateEquivalence.agda",
+      "blob": "f1b5abecec9894ba902ca753d634c7a5bf1fb6a1",
+      "theorem": "tagged-left-inverse",
+      "scope": "three label-erasing adapters and explicit tag recovery; not physical equivalence",
+      "kernel": "packages/monarch-quantum-mind/bqn/ChannelReplay.bqn",
+      "kernelBlob": "f847d4eb186c6abbd0743cac8d1a22871795c8db"
     }
   ],
   "lattices": [
@@ -1030,7 +1132,9 @@
       "CouplingReduction",
       "VariationalIdentifiability",
       "VacuumIdentifiability",
-      "ValleyConstraintObstruction"
+      "ValleyConstraintObstruction",
+      "SubstrateInterface",
+      "GeometryChannel"
     ],
     "ResonanceRecord": [
       "ChannelWitness",
@@ -1044,7 +1148,77 @@
       "NoiseBoundedReconstruction",
       "SymmetryObservability",
       "TopologicalIdentifiability",
-      "TopologicalReconstruction"
+      "TopologicalReconstruction",
+      "GeometryChannel",
+      "CoherenceIdentifiability",
+      "SubstrateEquivalence"
+    ],
+    "OrchORSubstrate": [
+      "SubstrateInterface",
+      "GeometryChannel",
+      "CoherenceIdentifiability",
+      "SubstrateEquivalence",
+      "GraphLaplacian",
+      "CylindricalGeometry"
+    ],
+    "PosnerSpinSubstrate": [
+      "SubstrateInterface",
+      "GeometryChannel",
+      "CoherenceIdentifiability",
+      "SubstrateEquivalence",
+      "SpinTensor"
+    ],
+    "QBDDipoleSubstrate": [
+      "SubstrateInterface",
+      "GeometryChannel",
+      "CoherenceIdentifiability",
+      "SubstrateEquivalence",
+      "CollectiveField"
     ]
-  }
+  },
+  "quantum_mind": [
+    {
+      "id": "OrchORSubstrate",
+      "name": "Orch-OR tubulin model",
+      "carrier": "abstract tubulin mode",
+      "interface": "lattice and conditional channel",
+      "mapping": "gene expression and protein assembly; quantum behavior remains hypothetical",
+      "modules": [
+        "SubstrateInterface",
+        "GeometryChannel",
+        "CoherenceIdentifiability",
+        "SubstrateEquivalence",
+        "GraphLaplacian",
+        "CylindricalGeometry"
+      ]
+    },
+    {
+      "id": "PosnerSpinSubstrate",
+      "name": "Posner nuclear-spin model",
+      "carrier": "six abstract spin-1/2 labels",
+      "interface": "spin tensor and conditional channel",
+      "mapping": "indirect cellular architecture and phosphate metabolism only; cluster is not a gene product",
+      "modules": [
+        "SubstrateInterface",
+        "GeometryChannel",
+        "CoherenceIdentifiability",
+        "SubstrateEquivalence",
+        "SpinTensor"
+      ]
+    },
+    {
+      "id": "QBDDipoleSubstrate",
+      "name": "Quantum Brain Dynamics dipole model",
+      "carrier": "finite scalar graph proxy for dipole-field modes",
+      "interface": "collective field and conditional channel",
+      "mapping": "indirect molecular environment only; no measured ordered-water domain",
+      "modules": [
+        "SubstrateInterface",
+        "GeometryChannel",
+        "CoherenceIdentifiability",
+        "SubstrateEquivalence",
+        "CollectiveField"
+      ]
+    }
+  ]
 }

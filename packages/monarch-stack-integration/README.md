@@ -19,3 +19,7 @@ The finite triangular lattice uses integer axial coordinates (q,r), neighbors at
 The genome/expression/protein/assembly/resonance/cognition links are explicitly typed MappingHypothesis, not causal or experimental claims. The geometry is a synthetic abstraction, not a genome sequence, a biological simulation, or a proof of GQC/CWP. No genomic identifiers or measurements are fabricated. Query 05 joins the existing gene-expression class through the explicitly unverified assembly mapping to the linked mathematical modules, source paths and finite witness scopes. Query 03 requires both mapped classes to exist in the merged graph.
 
 Status at authoring: CBQN and Agda runtime unavailable in authoring session. This change is a reviewable implementation, not a verified release. Missing previously discussed modules must be imported from their original checked sources, not reconstructed from chat descriptions; any new Agda file fails the pinned inventory check until the manifest, witnesses and RDF are deliberately updated.
+
+## Quantum-mind substrate extension
+
+The integrated inventory now includes the six new source modules under `packages/monarch-quantum-mind/`. The manifest pins both source and CBQN kernel blobs. The validator checks both RDF/XML–Turtle pairs, eleven explicit mapping hypotheses, and runs each of the five kernels with its expected witness labels. Existing source modules remain unchanged. The three substrate interfaces are abstract research models; their genome and geometric relationships are not empirically credited.

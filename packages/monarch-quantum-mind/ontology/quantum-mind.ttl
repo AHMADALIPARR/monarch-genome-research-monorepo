@@ -1,0 +1,189 @@
+# SPDX-License-Identifier: LicenseRef-Sovereign-Leviathan-SL-AGPL3-001
+# Sovereign Leviathan node; see repository LICENSES covenant.
+<https://example.org/monarch-quantum-mind#> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+<https://example.org/monarch-stack-integration#kernelPath> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://example.org/monarch-stack-integration#kernelBlob> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://example.org/monarch-stack-integration#modelLabel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://example.org/monarch-stack-integration#carrier> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://example.org/monarch-stack-integration#mappingScope> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://example.org/monarch-stack-integration#interfaceScope> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<https://example.org/monarch-stack-integration#hasProposedGeometryInterface> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://example.org/monarch-stack-integration#GeometryChannelInterface> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://example.org/monarch-stack-integration#GeometryChannelInterface> <https://example.org/monarch-stack-integration#evidenceStatus> "unverified_hypothesis" .
+<https://example.org/monarch-stack-integration#BinaryInvariant-finite> <https://example.org/monarch-stack-integration#kernelPath> "packages/monarch-stack-integration/bqn/Replay.bqn" .
+<https://example.org/monarch-stack-integration#BinaryInvariant-finite> <https://example.org/monarch-stack-integration#kernelBlob> "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65" .
+<https://example.org/monarch-stack-integration#InstructionCorrespondence-finite> <https://example.org/monarch-stack-integration#kernelPath> "packages/monarch-stack-integration/bqn/Replay.bqn" .
+<https://example.org/monarch-stack-integration#InstructionCorrespondence-finite> <https://example.org/monarch-stack-integration#kernelBlob> "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65" .
+<https://example.org/monarch-stack-integration#MatrixProperties-finite> <https://example.org/monarch-stack-integration#kernelPath> "packages/monarch-stack-integration/bqn/Replay.bqn" .
+<https://example.org/monarch-stack-integration#MatrixProperties-finite> <https://example.org/monarch-stack-integration#kernelBlob> "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65" .
+<https://example.org/monarch-stack-integration#SignedEncoding-finite> <https://example.org/monarch-stack-integration#kernelPath> "packages/monarch-stack-integration/bqn/Replay.bqn" .
+<https://example.org/monarch-stack-integration#SignedEncoding-finite> <https://example.org/monarch-stack-integration#kernelBlob> "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65" .
+<https://example.org/monarch-stack-integration#CylindricalGeometry-finite> <https://example.org/monarch-stack-integration#kernelPath> "packages/monarch-stack-integration/bqn/Replay.bqn" .
+<https://example.org/monarch-stack-integration#CylindricalGeometry-finite> <https://example.org/monarch-stack-integration#kernelBlob> "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65" .
+<https://example.org/monarch-stack-integration#Invariants-finite> <https://example.org/monarch-stack-integration#kernelPath> "packages/monarch-stack-integration/bqn/Replay.bqn" .
+<https://example.org/monarch-stack-integration#Invariants-finite> <https://example.org/monarch-stack-integration#kernelBlob> "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65" .
+<https://example.org/monarch-stack-integration#Inventory-finite> <https://example.org/monarch-stack-integration#kernelPath> "packages/monarch-stack-integration/bqn/Replay.bqn" .
+<https://example.org/monarch-stack-integration#Inventory-finite> <https://example.org/monarch-stack-integration#kernelBlob> "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65" .
+<https://example.org/monarch-stack-integration#CouplingReduction-finite> <https://example.org/monarch-stack-integration#kernelPath> "packages/monarch-stack-integration/bqn/Replay.bqn" .
+<https://example.org/monarch-stack-integration#CouplingReduction-finite> <https://example.org/monarch-stack-integration#kernelBlob> "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65" .
+<https://example.org/monarch-stack-integration#VariationalIdentifiability-finite> <https://example.org/monarch-stack-integration#kernelPath> "packages/monarch-stack-integration/bqn/Replay.bqn" .
+<https://example.org/monarch-stack-integration#VariationalIdentifiability-finite> <https://example.org/monarch-stack-integration#kernelBlob> "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65" .
+<https://example.org/monarch-stack-integration#GraphLaplacian-finite> <https://example.org/monarch-stack-integration#kernelPath> "packages/monarch-stack-integration/bqn/Replay.bqn" .
+<https://example.org/monarch-stack-integration#GraphLaplacian-finite> <https://example.org/monarch-stack-integration#kernelBlob> "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65" .
+<https://example.org/monarch-stack-integration#VacuumIdentifiability-finite> <https://example.org/monarch-stack-integration#kernelPath> "packages/monarch-stack-integration/bqn/Replay.bqn" .
+<https://example.org/monarch-stack-integration#VacuumIdentifiability-finite> <https://example.org/monarch-stack-integration#kernelBlob> "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65" .
+<https://example.org/monarch-stack-integration#ValleyConstraintObstruction-finite> <https://example.org/monarch-stack-integration#kernelPath> "packages/monarch-stack-integration/bqn/Replay.bqn" .
+<https://example.org/monarch-stack-integration#ValleyConstraintObstruction-finite> <https://example.org/monarch-stack-integration#kernelBlob> "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65" .
+<https://example.org/monarch-stack-integration#ChannelWitness-finite> <https://example.org/monarch-stack-integration#kernelPath> "packages/monarch-stack-integration/bqn/Replay.bqn" .
+<https://example.org/monarch-stack-integration#ChannelWitness-finite> <https://example.org/monarch-stack-integration#kernelBlob> "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65" .
+<https://example.org/monarch-stack-integration#ConditionalRecovery-finite> <https://example.org/monarch-stack-integration#kernelPath> "packages/monarch-stack-integration/bqn/Replay.bqn" .
+<https://example.org/monarch-stack-integration#ConditionalRecovery-finite> <https://example.org/monarch-stack-integration#kernelBlob> "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65" .
+<https://example.org/monarch-stack-integration#PhotonResonance-finite> <https://example.org/monarch-stack-integration#kernelPath> "packages/monarch-stack-integration/bqn/Replay.bqn" .
+<https://example.org/monarch-stack-integration#PhotonResonance-finite> <https://example.org/monarch-stack-integration#kernelBlob> "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65" .
+<https://example.org/monarch-stack-integration#SpectralReconstruction-finite> <https://example.org/monarch-stack-integration#kernelPath> "packages/monarch-stack-integration/bqn/Replay.bqn" .
+<https://example.org/monarch-stack-integration#SpectralReconstruction-finite> <https://example.org/monarch-stack-integration#kernelBlob> "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65" .
+<https://example.org/monarch-stack-integration#Teleportation-finite> <https://example.org/monarch-stack-integration#kernelPath> "packages/monarch-stack-integration/bqn/Replay.bqn" .
+<https://example.org/monarch-stack-integration#Teleportation-finite> <https://example.org/monarch-stack-integration#kernelBlob> "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65" .
+<https://example.org/monarch-stack-integration#CalibrationIndependentReconstruction-finite> <https://example.org/monarch-stack-integration#kernelPath> "packages/monarch-stack-integration/bqn/Replay.bqn" .
+<https://example.org/monarch-stack-integration#CalibrationIndependentReconstruction-finite> <https://example.org/monarch-stack-integration#kernelBlob> "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65" .
+<https://example.org/monarch-stack-integration#ConformalElimination-finite> <https://example.org/monarch-stack-integration#kernelPath> "packages/monarch-stack-integration/bqn/Replay.bqn" .
+<https://example.org/monarch-stack-integration#ConformalElimination-finite> <https://example.org/monarch-stack-integration#kernelBlob> "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65" .
+<https://example.org/monarch-stack-integration#DynamicResonanceRecord-finite> <https://example.org/monarch-stack-integration#kernelPath> "packages/monarch-stack-integration/bqn/Replay.bqn" .
+<https://example.org/monarch-stack-integration#DynamicResonanceRecord-finite> <https://example.org/monarch-stack-integration#kernelBlob> "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65" .
+<https://example.org/monarch-stack-integration#NoiseBoundedReconstruction-finite> <https://example.org/monarch-stack-integration#kernelPath> "packages/monarch-stack-integration/bqn/Replay.bqn" .
+<https://example.org/monarch-stack-integration#NoiseBoundedReconstruction-finite> <https://example.org/monarch-stack-integration#kernelBlob> "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65" .
+<https://example.org/monarch-stack-integration#SymmetryObservability-finite> <https://example.org/monarch-stack-integration#kernelPath> "packages/monarch-stack-integration/bqn/Replay.bqn" .
+<https://example.org/monarch-stack-integration#SymmetryObservability-finite> <https://example.org/monarch-stack-integration#kernelBlob> "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65" .
+<https://example.org/monarch-stack-integration#TopologicalIdentifiability-finite> <https://example.org/monarch-stack-integration#kernelPath> "packages/monarch-stack-integration/bqn/Replay.bqn" .
+<https://example.org/monarch-stack-integration#TopologicalIdentifiability-finite> <https://example.org/monarch-stack-integration#kernelBlob> "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65" .
+<https://example.org/monarch-stack-integration#TopologicalReconstruction-finite> <https://example.org/monarch-stack-integration#kernelPath> "packages/monarch-stack-integration/bqn/Replay.bqn" .
+<https://example.org/monarch-stack-integration#TopologicalReconstruction-finite> <https://example.org/monarch-stack-integration#kernelBlob> "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65" .
+<https://example.org/monarch-stack-integration#SubstrateInterface-finite> <https://example.org/monarch-stack-integration#kernelPath> "packages/monarch-quantum-mind/bqn/TubulinLattice.bqn" .
+<https://example.org/monarch-stack-integration#SubstrateInterface-finite> <https://example.org/monarch-stack-integration#kernelBlob> "b2a665d97c7f70f9a4e75ed4a8deabab082ce5fd" .
+<https://example.org/monarch-stack-integration#SubstrateInterface> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/monarch-stack-integration#FormalModule> .
+<https://example.org/monarch-stack-integration#SubstrateInterface> <https://example.org/monarch-stack-integration#sourcePath> "packages/monarch-quantum-mind/agda/SubstrateInterface.agda" .
+<https://example.org/monarch-stack-integration#SubstrateInterface> <https://example.org/monarch-stack-integration#gitBlob> "aef161c394c2ca71221e46841c8255d878bed593" .
+<https://example.org/monarch-stack-integration#SubstrateInterface> <https://example.org/monarch-stack-integration#hasWitness> <https://example.org/monarch-stack-integration#SubstrateInterface-finite> .
+<https://example.org/monarch-stack-integration#SubstrateInterface-finite> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/monarch-stack-integration#FiniteWitness> .
+<https://example.org/monarch-stack-integration#SubstrateInterface-finite> <https://example.org/monarch-stack-integration#witnessScope> "seven-site lattice and identical static context with distinct environmental labels" .
+<https://example.org/monarch-stack-integration#SubstrateInterface-finite> <https://example.org/monarch-stack-integration#theoremAnchor> "static-context-collision" .
+<https://example.org/monarch-stack-integration#SubstrateInterface-finite> <https://example.org/monarch-stack-integration#executionStatus> "not_executed_at_authoring" .
+<https://example.org/monarch-stack-integration#SpinTensor-finite> <https://example.org/monarch-stack-integration#kernelPath> "packages/monarch-quantum-mind/bqn/SpinTensor.bqn" .
+<https://example.org/monarch-stack-integration#SpinTensor-finite> <https://example.org/monarch-stack-integration#kernelBlob> "33f32a0863bd6c4078cf8fb166e80f4ab0012f8c" .
+<https://example.org/monarch-stack-integration#SpinTensor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/monarch-stack-integration#FormalModule> .
+<https://example.org/monarch-stack-integration#SpinTensor> <https://example.org/monarch-stack-integration#sourcePath> "packages/monarch-quantum-mind/agda/SpinTensor.agda" .
+<https://example.org/monarch-stack-integration#SpinTensor> <https://example.org/monarch-stack-integration#gitBlob> "ea74cdf41eeea4e8d56f8ba54d5b70c8162fd9f4" .
+<https://example.org/monarch-stack-integration#SpinTensor> <https://example.org/monarch-stack-integration#hasWitness> <https://example.org/monarch-stack-integration#SpinTensor-finite> .
+<https://example.org/monarch-stack-integration#SpinTensor-finite> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/monarch-stack-integration#FiniteWitness> .
+<https://example.org/monarch-stack-integration#SpinTensor-finite> <https://example.org/monarch-stack-integration#witnessScope> "64 computational basis labels; bit-flip involution and pair correlation fixtures" .
+<https://example.org/monarch-stack-integration#SpinTensor-finite> <https://example.org/monarch-stack-integration#theoremAnchor> "six-spin-dimension" .
+<https://example.org/monarch-stack-integration#SpinTensor-finite> <https://example.org/monarch-stack-integration#executionStatus> "not_executed_at_authoring" .
+<https://example.org/monarch-stack-integration#CollectiveField-finite> <https://example.org/monarch-stack-integration#kernelPath> "packages/monarch-quantum-mind/bqn/DipoleField.bqn" .
+<https://example.org/monarch-stack-integration#CollectiveField-finite> <https://example.org/monarch-stack-integration#kernelBlob> "bf59554eaff7722bd6e7069524caaeb9e71f0d61" .
+<https://example.org/monarch-stack-integration#CollectiveField> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/monarch-stack-integration#FormalModule> .
+<https://example.org/monarch-stack-integration#CollectiveField> <https://example.org/monarch-stack-integration#sourcePath> "packages/monarch-quantum-mind/agda/CollectiveField.agda" .
+<https://example.org/monarch-stack-integration#CollectiveField> <https://example.org/monarch-stack-integration#gitBlob> "dc30fd73569dee455fad356def17ae470dec0f39" .
+<https://example.org/monarch-stack-integration#CollectiveField> <https://example.org/monarch-stack-integration#hasWitness> <https://example.org/monarch-stack-integration#CollectiveField-finite> .
+<https://example.org/monarch-stack-integration#CollectiveField-finite> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/monarch-stack-integration#FiniteWitness> .
+<https://example.org/monarch-stack-integration#CollectiveField-finite> <https://example.org/monarch-stack-integration#witnessScope> "finite graph flux and quadratic energy replay; no continuum QFT" .
+<https://example.org/monarch-stack-integration#CollectiveField-finite> <https://example.org/monarch-stack-integration#theoremAnchor> "field-flux" .
+<https://example.org/monarch-stack-integration#CollectiveField-finite> <https://example.org/monarch-stack-integration#executionStatus> "not_executed_at_authoring" .
+<https://example.org/monarch-stack-integration#GeometryChannel-finite> <https://example.org/monarch-stack-integration#kernelPath> "packages/monarch-quantum-mind/bqn/ChannelReplay.bqn" .
+<https://example.org/monarch-stack-integration#GeometryChannel-finite> <https://example.org/monarch-stack-integration#kernelBlob> "f847d4eb186c6abbd0743cac8d1a22871795c8db" .
+<https://example.org/monarch-stack-integration#GeometryChannel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/monarch-stack-integration#FormalModule> .
+<https://example.org/monarch-stack-integration#GeometryChannel> <https://example.org/monarch-stack-integration#sourcePath> "packages/monarch-quantum-mind/agda/GeometryChannel.agda" .
+<https://example.org/monarch-stack-integration#GeometryChannel> <https://example.org/monarch-stack-integration#gitBlob> "7b1452b983b7cec90faf2eb6f7ce4dc4ddfac0f3" .
+<https://example.org/monarch-stack-integration#GeometryChannel> <https://example.org/monarch-stack-integration#hasWitness> <https://example.org/monarch-stack-integration#GeometryChannel-finite> .
+<https://example.org/monarch-stack-integration#GeometryChannel-finite> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/monarch-stack-integration#FiniteWitness> .
+<https://example.org/monarch-stack-integration#GeometryChannel-finite> <https://example.org/monarch-stack-integration#witnessScope> "identity versus full dephasing of a fixed two-mode density numerator" .
+<https://example.org/monarch-stack-integration#GeometryChannel-finite> <https://example.org/monarch-stack-integration#theoremAnchor> "same-geometry-different-channel" .
+<https://example.org/monarch-stack-integration#GeometryChannel-finite> <https://example.org/monarch-stack-integration#executionStatus> "not_executed_at_authoring" .
+<https://example.org/monarch-stack-integration#CoherenceIdentifiability-finite> <https://example.org/monarch-stack-integration#kernelPath> "packages/monarch-quantum-mind/bqn/ChannelReplay.bqn" .
+<https://example.org/monarch-stack-integration#CoherenceIdentifiability-finite> <https://example.org/monarch-stack-integration#kernelBlob> "f847d4eb186c6abbd0743cac8d1a22871795c8db" .
+<https://example.org/monarch-stack-integration#CoherenceIdentifiability> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/monarch-stack-integration#FormalModule> .
+<https://example.org/monarch-stack-integration#CoherenceIdentifiability> <https://example.org/monarch-stack-integration#sourcePath> "packages/monarch-quantum-mind/agda/CoherenceIdentifiability.agda" .
+<https://example.org/monarch-stack-integration#CoherenceIdentifiability> <https://example.org/monarch-stack-integration#gitBlob> "a1862247bb13128d02674c9b9645d5960e9545d5" .
+<https://example.org/monarch-stack-integration#CoherenceIdentifiability> <https://example.org/monarch-stack-integration#hasWitness> <https://example.org/monarch-stack-integration#CoherenceIdentifiability-finite> .
+<https://example.org/monarch-stack-integration#CoherenceIdentifiability-finite> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/monarch-stack-integration#FiniteWitness> .
+<https://example.org/monarch-stack-integration#CoherenceIdentifiability-finite> <https://example.org/monarch-stack-integration#witnessScope> "identical static context and populations, different off-diagonal readout" .
+<https://example.org/monarch-stack-integration#CoherenceIdentifiability-finite> <https://example.org/monarch-stack-integration#theoremAnchor> "coherence-record-collision" .
+<https://example.org/monarch-stack-integration#CoherenceIdentifiability-finite> <https://example.org/monarch-stack-integration#executionStatus> "not_executed_at_authoring" .
+<https://example.org/monarch-stack-integration#SubstrateEquivalence-finite> <https://example.org/monarch-stack-integration#kernelPath> "packages/monarch-quantum-mind/bqn/ChannelReplay.bqn" .
+<https://example.org/monarch-stack-integration#SubstrateEquivalence-finite> <https://example.org/monarch-stack-integration#kernelBlob> "f847d4eb186c6abbd0743cac8d1a22871795c8db" .
+<https://example.org/monarch-stack-integration#SubstrateEquivalence> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/monarch-stack-integration#FormalModule> .
+<https://example.org/monarch-stack-integration#SubstrateEquivalence> <https://example.org/monarch-stack-integration#sourcePath> "packages/monarch-quantum-mind/agda/SubstrateEquivalence.agda" .
+<https://example.org/monarch-stack-integration#SubstrateEquivalence> <https://example.org/monarch-stack-integration#gitBlob> "f1b5abecec9894ba902ca753d634c7a5bf1fb6a1" .
+<https://example.org/monarch-stack-integration#SubstrateEquivalence> <https://example.org/monarch-stack-integration#hasWitness> <https://example.org/monarch-stack-integration#SubstrateEquivalence-finite> .
+<https://example.org/monarch-stack-integration#SubstrateEquivalence-finite> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/monarch-stack-integration#FiniteWitness> .
+<https://example.org/monarch-stack-integration#SubstrateEquivalence-finite> <https://example.org/monarch-stack-integration#witnessScope> "three label-erasing adapters and explicit tag recovery; not physical equivalence" .
+<https://example.org/monarch-stack-integration#SubstrateEquivalence-finite> <https://example.org/monarch-stack-integration#theoremAnchor> "tagged-left-inverse" .
+<https://example.org/monarch-stack-integration#SubstrateEquivalence-finite> <https://example.org/monarch-stack-integration#executionStatus> "not_executed_at_authoring" .
+<https://example.org/monarch-stack-integration#OrchORSubstrate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://example.org/monarch-stack-integration#OrchORSubstrate> <https://example.org/monarch-stack-integration#modelLabel> "Orch-OR tubulin model" .
+<https://example.org/monarch-stack-integration#OrchORSubstrate> <https://example.org/monarch-stack-integration#carrier> "abstract tubulin mode" .
+<https://example.org/monarch-stack-integration#OrchORSubstrate> <https://example.org/monarch-stack-integration#interfaceScope> "lattice and conditional channel" .
+<https://example.org/monarch-stack-integration#OrchORSubstrate> <https://example.org/monarch-stack-integration#evidenceStatus> "unverified_hypothesis" .
+<https://example.org/monarch-stack-integration#OrchORSubstrate> <https://example.org/monarch-stack-integration#hasProposedGeometryInterface> <https://example.org/monarch-stack-integration#GeometryChannelInterface> .
+<https://example.org/monarch-stack-integration#OrchORSubstrate> <https://example.org/monarch-stack-integration#hasFormalModule> <https://example.org/monarch-stack-integration#SubstrateInterface> .
+<https://example.org/monarch-stack-integration#OrchORSubstrate> <https://example.org/monarch-stack-integration#hasFormalModule> <https://example.org/monarch-stack-integration#GeometryChannel> .
+<https://example.org/monarch-stack-integration#OrchORSubstrate> <https://example.org/monarch-stack-integration#hasFormalModule> <https://example.org/monarch-stack-integration#CoherenceIdentifiability> .
+<https://example.org/monarch-stack-integration#OrchORSubstrate> <https://example.org/monarch-stack-integration#hasFormalModule> <https://example.org/monarch-stack-integration#SubstrateEquivalence> .
+<https://example.org/monarch-stack-integration#OrchORSubstrate> <https://example.org/monarch-stack-integration#hasFormalModule> <https://example.org/monarch-stack-integration#GraphLaplacian> .
+<https://example.org/monarch-stack-integration#OrchORSubstrate> <https://example.org/monarch-stack-integration#hasFormalModule> <https://example.org/monarch-stack-integration#CylindricalGeometry> .
+<https://example.org/monarch-stack-integration#OrchORSubstrate-genome-mapping> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/monarch-stack-integration#MappingHypothesis> .
+<https://example.org/monarch-stack-integration#OrchORSubstrate-genome-mapping> <https://example.org/monarch-stack-integration#sourceClass> <https://example.org/genome-cognition#GeneExpressionState> .
+<https://example.org/monarch-stack-integration#OrchORSubstrate-genome-mapping> <https://example.org/monarch-stack-integration#targetClass> <https://example.org/monarch-stack-integration#OrchORSubstrate> .
+<https://example.org/monarch-stack-integration#OrchORSubstrate-genome-mapping> <https://example.org/monarch-stack-integration#evidenceStatus> "unverified_hypothesis" .
+<https://example.org/monarch-stack-integration#OrchORSubstrate-genome-mapping> <https://example.org/monarch-stack-integration#mappingScope> "gene expression and protein assembly; quantum behavior remains hypothetical" .
+<https://example.org/monarch-stack-integration#OrchORSubstrate-resonance-mapping> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/monarch-stack-integration#MappingHypothesis> .
+<https://example.org/monarch-stack-integration#OrchORSubstrate-resonance-mapping> <https://example.org/monarch-stack-integration#sourceClass> <https://example.org/monarch-stack-integration#OrchORSubstrate> .
+<https://example.org/monarch-stack-integration#OrchORSubstrate-resonance-mapping> <https://example.org/monarch-stack-integration#targetClass> <https://example.org/monarch-stack-integration#ResonanceRecord> .
+<https://example.org/monarch-stack-integration#OrchORSubstrate-resonance-mapping> <https://example.org/monarch-stack-integration#evidenceStatus> "unverified_hypothesis" .
+<https://example.org/monarch-stack-integration#OrchORSubstrate-resonance-mapping> <https://example.org/monarch-stack-integration#mappingScope> "abstract TRC interface; no demonstrated biological signal" .
+<https://example.org/monarch-stack-integration#PosnerSpinSubstrate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://example.org/monarch-stack-integration#PosnerSpinSubstrate> <https://example.org/monarch-stack-integration#modelLabel> "Posner nuclear-spin model" .
+<https://example.org/monarch-stack-integration#PosnerSpinSubstrate> <https://example.org/monarch-stack-integration#carrier> "six abstract spin-1/2 labels" .
+<https://example.org/monarch-stack-integration#PosnerSpinSubstrate> <https://example.org/monarch-stack-integration#interfaceScope> "spin tensor and conditional channel" .
+<https://example.org/monarch-stack-integration#PosnerSpinSubstrate> <https://example.org/monarch-stack-integration#evidenceStatus> "unverified_hypothesis" .
+<https://example.org/monarch-stack-integration#PosnerSpinSubstrate> <https://example.org/monarch-stack-integration#hasProposedGeometryInterface> <https://example.org/monarch-stack-integration#GeometryChannelInterface> .
+<https://example.org/monarch-stack-integration#PosnerSpinSubstrate> <https://example.org/monarch-stack-integration#hasFormalModule> <https://example.org/monarch-stack-integration#SubstrateInterface> .
+<https://example.org/monarch-stack-integration#PosnerSpinSubstrate> <https://example.org/monarch-stack-integration#hasFormalModule> <https://example.org/monarch-stack-integration#GeometryChannel> .
+<https://example.org/monarch-stack-integration#PosnerSpinSubstrate> <https://example.org/monarch-stack-integration#hasFormalModule> <https://example.org/monarch-stack-integration#CoherenceIdentifiability> .
+<https://example.org/monarch-stack-integration#PosnerSpinSubstrate> <https://example.org/monarch-stack-integration#hasFormalModule> <https://example.org/monarch-stack-integration#SubstrateEquivalence> .
+<https://example.org/monarch-stack-integration#PosnerSpinSubstrate> <https://example.org/monarch-stack-integration#hasFormalModule> <https://example.org/monarch-stack-integration#SpinTensor> .
+<https://example.org/monarch-stack-integration#PosnerSpinSubstrate-genome-mapping> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/monarch-stack-integration#MappingHypothesis> .
+<https://example.org/monarch-stack-integration#PosnerSpinSubstrate-genome-mapping> <https://example.org/monarch-stack-integration#sourceClass> <https://example.org/genome-cognition#GeneExpressionState> .
+<https://example.org/monarch-stack-integration#PosnerSpinSubstrate-genome-mapping> <https://example.org/monarch-stack-integration#targetClass> <https://example.org/monarch-stack-integration#PosnerSpinSubstrate> .
+<https://example.org/monarch-stack-integration#PosnerSpinSubstrate-genome-mapping> <https://example.org/monarch-stack-integration#evidenceStatus> "unverified_hypothesis" .
+<https://example.org/monarch-stack-integration#PosnerSpinSubstrate-genome-mapping> <https://example.org/monarch-stack-integration#mappingScope> "indirect cellular architecture and phosphate metabolism only; cluster is not a gene product" .
+<https://example.org/monarch-stack-integration#PosnerSpinSubstrate-resonance-mapping> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/monarch-stack-integration#MappingHypothesis> .
+<https://example.org/monarch-stack-integration#PosnerSpinSubstrate-resonance-mapping> <https://example.org/monarch-stack-integration#sourceClass> <https://example.org/monarch-stack-integration#PosnerSpinSubstrate> .
+<https://example.org/monarch-stack-integration#PosnerSpinSubstrate-resonance-mapping> <https://example.org/monarch-stack-integration#targetClass> <https://example.org/monarch-stack-integration#ResonanceRecord> .
+<https://example.org/monarch-stack-integration#PosnerSpinSubstrate-resonance-mapping> <https://example.org/monarch-stack-integration#evidenceStatus> "unverified_hypothesis" .
+<https://example.org/monarch-stack-integration#PosnerSpinSubstrate-resonance-mapping> <https://example.org/monarch-stack-integration#mappingScope> "abstract TRC interface; no demonstrated biological signal" .
+<https://example.org/monarch-stack-integration#QBDDipoleSubstrate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://example.org/monarch-stack-integration#QBDDipoleSubstrate> <https://example.org/monarch-stack-integration#modelLabel> "Quantum Brain Dynamics dipole model" .
+<https://example.org/monarch-stack-integration#QBDDipoleSubstrate> <https://example.org/monarch-stack-integration#carrier> "finite scalar graph proxy for dipole-field modes" .
+<https://example.org/monarch-stack-integration#QBDDipoleSubstrate> <https://example.org/monarch-stack-integration#interfaceScope> "collective field and conditional channel" .
+<https://example.org/monarch-stack-integration#QBDDipoleSubstrate> <https://example.org/monarch-stack-integration#evidenceStatus> "unverified_hypothesis" .
+<https://example.org/monarch-stack-integration#QBDDipoleSubstrate> <https://example.org/monarch-stack-integration#hasProposedGeometryInterface> <https://example.org/monarch-stack-integration#GeometryChannelInterface> .
+<https://example.org/monarch-stack-integration#QBDDipoleSubstrate> <https://example.org/monarch-stack-integration#hasFormalModule> <https://example.org/monarch-stack-integration#SubstrateInterface> .
+<https://example.org/monarch-stack-integration#QBDDipoleSubstrate> <https://example.org/monarch-stack-integration#hasFormalModule> <https://example.org/monarch-stack-integration#GeometryChannel> .
+<https://example.org/monarch-stack-integration#QBDDipoleSubstrate> <https://example.org/monarch-stack-integration#hasFormalModule> <https://example.org/monarch-stack-integration#CoherenceIdentifiability> .
+<https://example.org/monarch-stack-integration#QBDDipoleSubstrate> <https://example.org/monarch-stack-integration#hasFormalModule> <https://example.org/monarch-stack-integration#SubstrateEquivalence> .
+<https://example.org/monarch-stack-integration#QBDDipoleSubstrate> <https://example.org/monarch-stack-integration#hasFormalModule> <https://example.org/monarch-stack-integration#CollectiveField> .
+<https://example.org/monarch-stack-integration#QBDDipoleSubstrate-genome-mapping> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/monarch-stack-integration#MappingHypothesis> .
+<https://example.org/monarch-stack-integration#QBDDipoleSubstrate-genome-mapping> <https://example.org/monarch-stack-integration#sourceClass> <https://example.org/genome-cognition#GeneExpressionState> .
+<https://example.org/monarch-stack-integration#QBDDipoleSubstrate-genome-mapping> <https://example.org/monarch-stack-integration#targetClass> <https://example.org/monarch-stack-integration#QBDDipoleSubstrate> .
+<https://example.org/monarch-stack-integration#QBDDipoleSubstrate-genome-mapping> <https://example.org/monarch-stack-integration#evidenceStatus> "unverified_hypothesis" .
+<https://example.org/monarch-stack-integration#QBDDipoleSubstrate-genome-mapping> <https://example.org/monarch-stack-integration#mappingScope> "indirect molecular environment only; no measured ordered-water domain" .
+<https://example.org/monarch-stack-integration#QBDDipoleSubstrate-resonance-mapping> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/monarch-stack-integration#MappingHypothesis> .
+<https://example.org/monarch-stack-integration#QBDDipoleSubstrate-resonance-mapping> <https://example.org/monarch-stack-integration#sourceClass> <https://example.org/monarch-stack-integration#QBDDipoleSubstrate> .
+<https://example.org/monarch-stack-integration#QBDDipoleSubstrate-resonance-mapping> <https://example.org/monarch-stack-integration#targetClass> <https://example.org/monarch-stack-integration#ResonanceRecord> .
+<https://example.org/monarch-stack-integration#QBDDipoleSubstrate-resonance-mapping> <https://example.org/monarch-stack-integration#evidenceStatus> "unverified_hypothesis" .
+<https://example.org/monarch-stack-integration#QBDDipoleSubstrate-resonance-mapping> <https://example.org/monarch-stack-integration#mappingScope> "abstract TRC interface; no demonstrated biological signal" .
+<https://example.org/monarch-stack-integration#TubulinAssemblyModel> <https://example.org/monarch-stack-integration#hasFormalModule> <https://example.org/monarch-stack-integration#SubstrateInterface> .
+<https://example.org/monarch-stack-integration#TubulinAssemblyModel> <https://example.org/monarch-stack-integration#hasFormalModule> <https://example.org/monarch-stack-integration#GeometryChannel> .
+<https://example.org/monarch-stack-integration#ResonanceRecord> <https://example.org/monarch-stack-integration#hasFormalModule> <https://example.org/monarch-stack-integration#GeometryChannel> .
+<https://example.org/monarch-stack-integration#ResonanceRecord> <https://example.org/monarch-stack-integration#hasFormalModule> <https://example.org/monarch-stack-integration#CoherenceIdentifiability> .
+<https://example.org/monarch-stack-integration#ResonanceRecord> <https://example.org/monarch-stack-integration#hasFormalModule> <https://example.org/monarch-stack-integration#SubstrateEquivalence> .

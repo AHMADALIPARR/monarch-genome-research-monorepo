@@ -2,4 +2,4 @@
 PREFIX mg: <https://example.org/monarch-stack-integration#>
 PREFIX gc: <https://example.org/genome-cognition#>
 PREFIX owl: <http://www.w3.org/2002/07/owl#>
-SELECT ?model ?module ?path ?scope ?status WHERE { gc:GeneExpressionState a owl:Class . ?mapping a mg:MappingHypothesis ; mg:sourceClass gc:GeneExpressionState ; mg:targetClass ?model ; mg:evidenceStatus ?status . ?model mg:hasFormalModule ?module . ?module mg:sourcePath ?path ; mg:hasWitness ?witness . ?witness mg:witnessScope ?scope . } ORDER BY ?path
+SELECT ?model ?module ?path ?scope ?status WHERE { gc:GeneExpressionState a owl:Class . ?mapping a mg:MappingHypothesis ; mg:sourceClass gc:GeneExpressionState ; mg:targetClass ?model ; mg:evidenceStatus ?status . VALUES ?model { mg:TubulinAssemblyModel } ?model mg:hasFormalModule ?module . ?module mg:sourcePath ?path ; mg:hasWitness ?witness . ?witness mg:witnessScope ?scope . } ORDER BY ?path
