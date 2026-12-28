@@ -11,6 +11,7 @@ queries or validators; those checks do not validate the underlying claims.
 | `torus-chronology` | Runnable | [README](../packages/torus-chronology/README_monarch_torus_v4.md) | Synthetic trace and entropy calculations; not observations. |
 | `monarch-binary-invariant-demo` | Runnable | [README](../packages/monarch-binary-invariant-demo/README.md) | XOR proof, checked ELF bytes, and native instruction trace. |
 | `monarch-comparative-geometry` | Runnable | [README](../packages/monarch-comparative-geometry/README.md) | Diagonal metric algebra, Alloy fixtures, native encoding, and CBQN replay. |
+| `monarch-orch-or` | Runnable | [README](../packages/monarch-orch-or/README.md) | Agda mass-branch invariants and CBQN collapse-rate benchmark. |
 | `monarch-dird` | Catalog | [README](../packages/monarch-dird/README.md) | Document inventory and RDF serialization validation; original PDFs not included. |
 | `claims-corpus` | Catalog | [README](../packages/claims-corpus/README.md) | Source claims and Prolog queries. |
 | `gcp-import-v11` | Catalog | [README](../packages/gcp-import-v11/README.md) | Imported observations and query fixtures. |
