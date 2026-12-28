@@ -28,3 +28,17 @@ full determinant at an eliminated-block pole rather than dividing through it.
 ```sh
 agda --safe --without-K --no-libraries --ignore-interfaces --no-write-interfaces -i agda -i ../monarch-nonlinear-solitons/agda agda/DynamicResonanceRecord.agda
 ```
+
+## Fully coupled hidden modes
+
+[SymmetryObservability.agda](agda/SymmetryObservability.agda) checks two
+positive-definite, fully coupled three-mode systems. The first-coordinate
+response is identical, while the antisymmetric mode has squared
+frequencies 1 and 3, respectively. A nonzero 2×2 minor and vanishing
+determinant certify rank two for the first-coordinate Krylov matrix.
+Adding the difference of coordinates 2 and 3 restores full rank and
+allows exact reconstruction with a common factor of two.
+
+```sh
+agda --safe --without-K --no-libraries --ignore-interfaces --no-write-interfaces -i agda -i ../monarch-nonlinear-solitons/agda agda/SymmetryObservability.agda
+```
