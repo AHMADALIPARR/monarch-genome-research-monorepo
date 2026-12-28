@@ -1,27 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 388" width="640" height="388" role="img" aria-labelledby="comb-title comb-desc">
-<title id="comb-title">Frequency comb: same teeth, different phase</title><desc id="comb-desc">Four equally spaced frequency bins are shown. The two example states occupy the first two teeth with probability one half each, and differ by the sign of the second amplitude. In the frequency basis the records match, but the Pauli X expectations are plus and minus one.</desc>
-<style>
-text{font-family:system-ui,sans-serif;fill:#eef4ff}.heading{font-size:25px;font-weight:750}.lead{font-size:15px;fill:#b8c7dc}.label{font-size:17px;font-weight:700}.detail{font-size:15px;fill:#c7d5e8}.tiny{font-size:13px;fill:#b8c7dc}.mint{fill:#71e1be}.amber{fill:#ffd282}.line{stroke:#8297b3;stroke-width:2;fill:none}.panel{fill:#17263b;stroke:#354a67}.pill{fill:#223653}
-</style>
-<rect x="0" y="0" width="640" height="388" rx="18" fill="#0c1728"/>
-
-<text x="28" y="45" class="heading">Frequency comb: same teeth, different phase</text>
-<text x="28" y="70" class="lead">Two-mode witness on an equally spaced grid</text>
-<rect class="panel" x="24" y="91" width="592" height="139" rx="10"/>
-<text x="43" y="117" class="detail">Frequency-basis probabilities (both states)</text>
-<path class="line" d="M58 186h525"/>
-<path d="M102 186v-44m140 44v-44" stroke="#71e1be" stroke-width="6"/>
-<path d="M382 181v10m140-10v10" stroke="#8297b3" stroke-width="2"/>
-<text x="102" y="136" class="tiny" text-anchor="middle">½</text><text x="242" y="136" class="tiny" text-anchor="middle">½</text>
-<text x="382" y="173" class="tiny" text-anchor="middle">0</text><text x="522" y="173" class="tiny" text-anchor="middle">0</text>
-<text x="102" y="211" class="detail" text-anchor="middle">f₀</text><text x="242" y="211" class="detail" text-anchor="middle">f₀ + Δf</text>
-<text x="382" y="211" class="detail" text-anchor="middle">f₀ + 2Δf</text><text x="522" y="211" class="detail" text-anchor="middle">f₀ + 3Δf</text>
-<text x="28" y="257" class="label">Measure in the superposition basis instead</text>
-<rect class="panel" x="24" y="272" width="282" height="74" rx="10"/>
-<rect class="panel" x="334" y="272" width="282" height="74" rx="10"/>
-<text x="42" y="301" class="detail">(|f₀⟩ + |f₁⟩) / √2</text>
-<text x="42" y="328" class="label mint">Pauli X: +1 with certainty</text>
-<text x="352" y="301" class="detail">(|f₀⟩ − |f₁⟩) / √2</text>
-<text x="352" y="328" class="label amber">Pauli X: −1 with certainty</text>
-<text x="320" y="370" class="tiny" text-anchor="middle">Ideal measurement model. Frequency probabilities alone do not encode relative phase.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="565" viewBox="0 0 700 565" role="img" aria-labelledby="comb-title comb-desc">
+<title id="comb-title">Frequency comb and two-tooth phase witness</title><desc id="comb-desc">Nine evenly spaced narrow spectral teeth. Two teeth are highlighted for an exact example. Both states put one half on each selected tooth. Their phase arrows are aligned or opposed, giving opposite X-basis results.</desc>
+<rect width="700" height="565" fill="#fff"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#161a1c">
+<text x="350" y="38" font-size="29" text-anchor="middle" font-weight="bold">Frequency comb</text>
+<text x="350" y="66" font-size="17" text-anchor="middle" fill="#424850">Narrow spectral lines at equal frequency intervals</text>
+<rect x="61" y="87" width="578" height="150" fill="#f7fbfd"/>
+<rect x="261" y="88" width="111" height="148" fill="#fff0c2"/>
+<path d="M61 87V237H639" fill="none" stroke="#59616a" stroke-width="1.5" />
+<text x="30" y="166" font-size="15" text-anchor="middle" transform="rotate(-90 30 166)">Line strength</text>
+<path d="M61 236 C74 236 75 231 78 166 C80 117 81 113 82 113 C83 113 84 117 86 166 C89 231 90 236 103 236" fill="none" stroke="#1f77b4" stroke-width="2.8" /><path d="M82 236v6" fill="none" stroke="#59616a" stroke-width="1.5" /><text x="82" y="263" font-size="17" text-anchor="middle" >f₀</text><path d="M128 236 C141 236 142 231 145 166 C147 117 148 113 149 113 C150 113 151 117 153 166 C156 231 157 236 170 236" fill="none" stroke="#1f77b4" stroke-width="2.8" /><path d="M149 236v6" fill="none" stroke="#59616a" stroke-width="1.5" /><path d="M195 236 C208 236 209 231 212 166 C214 117 215 113 216 113 C217 113 218 117 220 166 C223 231 224 236 237 236" fill="none" stroke="#1f77b4" stroke-width="2.8" /><path d="M216 236v6" fill="none" stroke="#59616a" stroke-width="1.5" /><path d="M262 236 C275 236 276 231 279 166 C281 117 282 113 283 113 C284 113 285 117 287 166 C290 231 291 236 304 236" fill="none" stroke="#1f77b4" stroke-width="2.8" /><path d="M283 236v6" fill="none" stroke="#59616a" stroke-width="1.5" /><text x="283" y="263" font-size="17" text-anchor="middle" font-weight="bold">f₃</text><path d="M329 236 C342 236 343 231 346 166 C348 117 349 113 350 113 C351 113 352 117 354 166 C357 231 358 236 371 236" fill="none" stroke="#1f77b4" stroke-width="2.8" /><path d="M350 236v6" fill="none" stroke="#59616a" stroke-width="1.5" /><text x="350" y="263" font-size="17" text-anchor="middle" font-weight="bold">f₄</text><path d="M396 236 C409 236 410 231 413 166 C415 117 416 113 417 113 C418 113 419 117 421 166 C424 231 425 236 438 236" fill="none" stroke="#1f77b4" stroke-width="2.8" /><path d="M417 236v6" fill="none" stroke="#59616a" stroke-width="1.5" /><path d="M463 236 C476 236 477 231 480 166 C482 117 483 113 484 113 C485 113 486 117 488 166 C491 231 492 236 505 236" fill="none" stroke="#1f77b4" stroke-width="2.8" /><path d="M484 236v6" fill="none" stroke="#59616a" stroke-width="1.5" /><path d="M530 236 C543 236 544 231 547 166 C549 117 550 113 551 113 C552 113 553 117 555 166 C558 231 559 236 572 236" fill="none" stroke="#1f77b4" stroke-width="2.8" /><path d="M551 236v6" fill="none" stroke="#59616a" stroke-width="1.5" /><path d="M597 236 C610 236 611 231 614 166 C616 117 617 113 618 113 C619 113 620 117 622 166 C625 231 626 236 639 236" fill="none" stroke="#1f77b4" stroke-width="2.8" /><path d="M618 236v6" fill="none" stroke="#59616a" stroke-width="1.5" /><text x="618" y="263" font-size="17" text-anchor="middle" >f₈</text>
+<path d="M283 102v-9h67v9" fill="none" stroke="#85600a" stroke-width="1.8" /><text x="316.5" y="87" font-size="15" text-anchor="middle" fill="#73500a">Δf</text>
+<text x="350" y="287" font-size="17" text-anchor="middle" >Frequency   fₙ = f₀ + nΔf</text>
+<text x="350" y="324" font-size="21" text-anchor="middle" font-weight="bold">Zoom: two selected teeth, ½ probability each</text>
+<rect x="59" y="350" width="272" height="158" fill="#f5faf4" stroke="#b6d3b1"/>
+<rect x="369" y="350" width="272" height="158" fill="#fff7f6" stroke="#e6bfba"/>
+<text x="195" y="376" font-size="18" text-anchor="middle" font-weight="bold">Same phase</text><text x="505" y="376" font-size="18" text-anchor="middle" font-weight="bold">Opposite phase</text>
+<circle cx="143" cy="414" r="24" fill="#fff" stroke="#9ba2a7" stroke-width="1.3"/><path d="M124 414h38m-19 -19v38" fill="none" stroke="#d9dce0" stroke-width="1.5" /><path d="M143 414h20" fill="none" stroke="#2ca02c" stroke-width="3" /><path d="M156 408l7 6 -7 6" fill="none" stroke="#2ca02c" stroke-width="3" /><circle cx="143" cy="414" r="2.5" fill="#2ca02c"/><circle cx="247" cy="414" r="24" fill="#fff" stroke="#9ba2a7" stroke-width="1.3"/><path d="M228 414h38m-19 -19v38" fill="none" stroke="#d9dce0" stroke-width="1.5" /><path d="M247 414h20" fill="none" stroke="#2ca02c" stroke-width="3" /><path d="M260 408l7 6 -7 6" fill="none" stroke="#2ca02c" stroke-width="3" /><circle cx="247" cy="414" r="2.5" fill="#2ca02c"/><circle cx="453" cy="414" r="24" fill="#fff" stroke="#9ba2a7" stroke-width="1.3"/><path d="M434 414h38m-19 -19v38" fill="none" stroke="#d9dce0" stroke-width="1.5" /><path d="M453 414h20" fill="none" stroke="#d62728" stroke-width="3" /><path d="M466 408l7 6 -7 6" fill="none" stroke="#d62728" stroke-width="3" /><circle cx="453" cy="414" r="2.5" fill="#d62728"/><circle cx="557" cy="414" r="24" fill="#fff" stroke="#9ba2a7" stroke-width="1.3"/><path d="M538 414h38m-19 -19v38" fill="none" stroke="#d9dce0" stroke-width="1.5" /><path d="M557 414h-20" fill="none" stroke="#d62728" stroke-width="3" /><path d="M544 408l-7 6 7 6" fill="none" stroke="#d62728" stroke-width="3" /><circle cx="557" cy="414" r="2.5" fill="#d62728"/>
+<text x="143" y="460" font-size="16" text-anchor="middle" >f₃</text><text x="247" y="460" font-size="16" text-anchor="middle" >f₄</text><text x="453" y="460" font-size="16" text-anchor="middle" >f₃</text><text x="557" y="460" font-size="16" text-anchor="middle" >f₄</text>
+<text x="195" y="488" font-size="17" text-anchor="middle" fill="#176c1c" font-weight="bold">X-basis result: +1</text><text x="505" y="488" font-size="17" text-anchor="middle" fill="#a71919" font-weight="bold">X-basis result: −1</text>
+<text x="350" y="542" font-size="15" text-anchor="middle" fill="#424850">Top: schematic comb. Bottom: exact two-mode witness, not measured data.</text>
+</g>
 </svg>
