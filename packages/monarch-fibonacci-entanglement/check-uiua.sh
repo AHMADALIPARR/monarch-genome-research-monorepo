@@ -18,6 +18,7 @@
 set -eu
 cd "$(dirname "$0")"
 uiua=${UIUA:-uiua}
+base=$PWD
 bqn=${CBQN:-BQN}
 ruby=${RUBY:-ruby}
 tmp=$(mktemp -d)
@@ -27,6 +28,6 @@ trap 'exit 1' HUP INT TERM
 "$bqn" cbqn/words.bqn > "$tmp/bqn"
 diff "$tmp/ruby" "$tmp/bqn"
 sed -n '11p' "$tmp/ruby" > "$tmp/word10"
-"$uiua" run uiua/Scout.ua > "$tmp/uiua"
+(cd "$tmp" && "$uiua" run --no-format "$base/uiua/Scout.ua") > "$tmp/uiua"
 diff "$tmp/word10" "$tmp/uiua"
 echo 'PASS native Uiua/CBQN/Ruby word parity; 21 CBQN generations and Uiua finite assertions'

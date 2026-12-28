@@ -65,3 +65,9 @@ distinguishes the selected product and Bell examples despite equal
 single-qubit marginals; it is not a universal entanglement witness.
 The chain flux is an abstract weighted graph operator, not a DNA or
 biological Hamiltonian. The extension is unexecuted at authoring.
+
+### Runtime benchmarks
+
+Run `make --no-print-directory -s bench-array-scouts` for checked batch timings
+across CBQN, Uiua, and the Ruby reference. See [workloads, methodology, and
+measured results](BENCHMARKS.md).
