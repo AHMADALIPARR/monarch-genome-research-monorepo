@@ -26,3 +26,24 @@ The proposed concurrence threshold selects the first maximal Born probability an
 
 - [Original mixed-language sketch](source/original-sketch.txt), preserved as submitted. The 256-qubit loop is pseudocode: `std.qh`, the expectation calculation, and a convergence bound are unspecified. It uses Ry.
 - [Q# manifold step](source/ManifoldOptimization.qs), separated from the same sketch. It uses Rx, not Ry, so the two rotations are not presented as equivalent. The Q# fragment and 256-qubit loop are not compiled or simulated by the Ruby check.
+
+## Exact CBQN scouts
+
+Run `make check-array-scouts` with Ruby and CBQN on PATH (or set `RUBY` and `CBQN`).
+Ruby supplies the 144-symbol word; CBQN maps it to open-chain bond weights with
+`J_A=2`, `J_B=5` and runs the array fixtures. The kernel does not need Node,
+square roots, division or an eigensolver.
+
+| CBQN entry | Input | Output |
+| --- | --- | --- |
+| `Cnot` | Four real integer amplitude numerators | CNOT-permuted numerators |
+| `Concurrence2` | Same | Unreduced pair `[4(ad−bc)^2, (a²+b²+c²+d²)^2]` |
+| `MarginalRecord` | Same | `[c²+d², b²+d², a²+b²+c²+d²]` |
+| `Couplings` | Dyadic: two strengths on the left, A/B word on the right | One weight per symbol |
+
+Amplitude numerators in `[-4095,4095]` are exact in the kernel's numerical
+envelope, and the all-zero input is rejected. The product and Bell witnesses
+both give normalized marginals `[1/2,1/2]`, but their concurrence records
+are `[0,16]` and `[4,4]`. The sweep checks 2,400 nonzero states over
+`[-3,3]^4` and a guard suite rejects five invalid inputs. These are
+finite computation checks, not an Agda proof or a 256-qubit simulation.
