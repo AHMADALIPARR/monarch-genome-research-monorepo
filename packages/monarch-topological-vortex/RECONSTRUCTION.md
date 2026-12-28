@@ -28,3 +28,22 @@ full determinant at an eliminated-block pole rather than dividing through it.
 ```sh
 agda --safe --without-K --no-libraries --ignore-interfaces --no-write-interfaces -i agda -i ../monarch-nonlinear-solitons/agda agda/DynamicResonanceRecord.agda
 ```
+
+## Bounded noise and calibration
+
+- [NoiseBoundedReconstruction.agda](agda/NoiseBoundedReconstruction.agda)
+  checks the two inverse identities and the sharp normalized error gain
+  `4 + |ε|/2` for known calibration and bounded per-channel errors.
+- [CalibrationIndependentReconstruction.agda](agda/CalibrationIndependentReconstruction.agda)
+  checks the separate calibration-error term and a measurement collision
+  when calibration is unknown. Measuring the sum and difference directly
+  recovers both coordinates independently of ε, with unit worst-case gain.
+
+Both modules use explicit ordered-scalar hypotheses for the error bounds.
+No hardware noise or calibration model is assumed.
+
+```sh
+for f in NoiseBoundedReconstruction CalibrationIndependentReconstruction; do
+  agda --safe --without-K --no-libraries --ignore-interfaces --no-write-interfaces -i agda -i ../monarch-nonlinear-solitons/agda "agda/$f.agda" || exit
+done
+```
