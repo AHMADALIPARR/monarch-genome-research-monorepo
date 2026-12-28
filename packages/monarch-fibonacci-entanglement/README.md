@@ -30,7 +30,7 @@ The proposed concurrence threshold selects the first maximal Born probability an
 ## Exact CBQN scouts
 
 Run `make check-array-scouts` with Ruby and CBQN on PATH (or set `RUBY` and `CBQN`).
-Ruby supplies the 144-symbol word; CBQN maps it to open-chain bond weights with
+CBQN generates the 144-symbol word natively, checks it against Ruby, then maps it to open-chain bond weights with
 `J_A=2`, `J_B=5` and runs the array fixtures. The kernel does not need Node,
 square roots, division or an eigensolver.
 
@@ -45,5 +45,23 @@ Amplitude numerators in `[-4095,4095]` are exact in the kernel's numerical
 envelope, and the all-zero input is rejected. The product and Bell witnesses
 both give normalized marginals `[1/2,1/2]`, but their concurrence records
 are `[0,16]` and `[4,4]`. The sweep checks 2,400 nonzero states over
-`[-3,3]^4` and a guard suite rejects five invalid inputs. These are
+`[-3,3]^4` and a guard suite rejects seven invalid inputs. These are
 finite computation checks, not an Agda proof or a 256-qubit simulation.
+
+## Native array-language extension
+
+`make check-array-scouts` now exercises native CBQN Fibonacci substitution,
+joint Born numerators, ZZ correlation and weighted open-chain flux. Ruby is
+an independent reference, not the generator used by the scout.
+
+`make check-uiua-scouts` additionally requires Uiua (targeted at 0.19.1),
+CBQN and Ruby. It compares all 21 CBQN generations (0–20) to Ruby and the
+native Uiua generation-10 word to the same oracle. Uiua also checks CNOT,
+squared concurrence and joint Born records in its own interpreter.
+
+Uiua and BQN are distinct array languages; CBQN runs the BQN port, not
+raw .ua source. No general Uiua-to-BQN compiler is claimed. The ZZ probe
+distinguishes the selected product and Bell examples despite equal
+single-qubit marginals; it is not a universal entanglement witness.
+The chain flux is an abstract weighted graph operator, not a DNA or
+biological Hamiltonian. The extension is unexecuted at authoring.

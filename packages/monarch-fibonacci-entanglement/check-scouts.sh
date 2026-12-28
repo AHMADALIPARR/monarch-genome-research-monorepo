@@ -37,4 +37,6 @@ reject 's.Concurrence2 4096‿0‿0‿0' 'amplitudes outside exact integer envel
 reject 's.MarginalRecord 0.5‿0‿0‿1' 'amplitudes must be integers'
 reject 's.Cnot 1‿0' 'expected four amplitude numerators'
 reject '2‿5 s.Couplings "AC"' 'word contains a symbol other than A or B'
-echo 'PASS CBQN scout guards: 5 invalid inputs rejected'
+reject 's.FibWord 21' 'expected generation 0..20'
+reject '2‿5 s.ChainFlux 1‿2' 'expected nonempty bond vector and N+1 site vector'
+echo 'PASS CBQN scout guards: 7 invalid inputs rejected'

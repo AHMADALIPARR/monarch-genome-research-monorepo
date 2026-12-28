@@ -15,7 +15,9 @@
 # ========================================================================
 
 s ← •Import "Scout.bqn"
-w ← ⊑•args
+oracle ← ⊑•args
+w ← s.FibWord 10
+! (w≡oracle)
 ! 144=≠w
 ! 89=+´w='A'
 ! 55=+´w='B'
@@ -51,3 +53,20 @@ grid ← (>⥊↕7‿7‿7‿7)-3
 cases ← (1200↑grid)∾1201↓grid
 ! 2400=+´Probe˘cases
 •Out "PASS CBQN scouts: 144 bond weights; 2400 exact states and boundary controls"
+
+! "A"≡s.FibWord 0
+! "AB"≡s.FibWord 1
+! "ABA"≡s.FibWord 2
+! "ABAAB"≡s.FibWord 3
+! 17711=≠s.FibWord 20
+! 1‿1‿1‿1‿4≡s.JointRecord product
+! 1‿0‿0‿1‿2≡s.JointRecord bell
+! 0‿4≡s.CorrelationZZ product
+! 2‿2≡s.CorrelationZZ bell
+! ¯6‿16‿¯10≡2‿5 s.ChainFlux 1‿4‿2
+x ← ↕1+≠j
+lx ← j s.ChainFlux x
+! 0=+´lx
+! (+´j)=+´x×lx
+! (0×x)≡j s.ChainFlux 7+0×x
+•Out "PASS native Fibonacci word, joint correlation and weighted-chain flux"
