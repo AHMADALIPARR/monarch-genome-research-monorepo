@@ -2,7 +2,7 @@
 # Sovereign Leviathan node; see repository LICENSES covenant.
 # Finite scalar three-site field; no claim of physical water coherence.
 field ← 1‿4‿2
-adj ← [0‿1‿1,1‿0‿1,1‿1‿0]
+adj ← ⟨0‿1‿1,1‿0‿1,1‿1‿0⟩
 Lap ← {a←𝕨 ⋄ x←𝕩 ⋄ {i←𝕩 ⋄ +´((i⊑x)-x)×(i⊑a)}¨↕≠x}
 flux ← adj Lap field
 ! (0=+´flux)

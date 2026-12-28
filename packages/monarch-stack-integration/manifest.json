@@ -9,7 +9,7 @@
       "theorem": "cancel",
       "scope": "binary XOR cancellation",
       "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
-      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
+      "kernelBlob": "fca06a796f7225fe3aeaec2e360262a7247145e0"
     },
     {
       "id": "InstructionCorrespondence",
@@ -18,7 +18,7 @@
       "theorem": "correspondence",
       "scope": "finite XOR intermediate register-bit witness, not ELF or flags",
       "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
-      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
+      "kernelBlob": "fca06a796f7225fe3aeaec2e360262a7247145e0"
     },
     {
       "id": "MatrixProperties",
@@ -27,7 +27,7 @@
       "theorem": "diagonal-determinant",
       "scope": "diagonal spatial-scale determinant fixture",
       "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
-      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
+      "kernelBlob": "fca06a796f7225fe3aeaec2e360262a7247145e0"
     },
     {
       "id": "SignedEncoding",
@@ -36,7 +36,7 @@
       "theorem": "scale6-decoded",
       "scope": "signed 16-bit overflow witness",
       "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
-      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
+      "kernelBlob": "fca06a796f7225fe3aeaec2e360262a7247145e0"
     },
     {
       "id": "CylindricalGeometry",
@@ -45,7 +45,7 @@
       "theorem": "b4-volume",
       "scope": "fixed-coordinate area and volume multipliers",
       "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
-      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
+      "kernelBlob": "fca06a796f7225fe3aeaec2e360262a7247145e0"
     },
     {
       "id": "Invariants",
@@ -54,7 +54,7 @@
       "theorem": "pressure-volume",
       "scope": "dimension exponents; not empirical evidence",
       "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
-      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
+      "kernelBlob": "fca06a796f7225fe3aeaec2e360262a7247145e0"
     },
     {
       "id": "Inventory",
@@ -63,7 +63,7 @@
       "theorem": "inventory-pages",
       "scope": "DIRD page inventory",
       "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
-      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
+      "kernelBlob": "fca06a796f7225fe3aeaec2e360262a7247145e0"
     },
     {
       "id": "CouplingReduction",
@@ -72,7 +72,7 @@
       "theorem": "coefficient-shift",
       "scope": "doubled structural coupling map under a finite parameter shift",
       "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
-      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
+      "kernelBlob": "fca06a796f7225fe3aeaec2e360262a7247145e0"
     },
     {
       "id": "VariationalIdentifiability",
@@ -81,7 +81,7 @@
       "theorem": "varied-then-flat",
       "scope": "flat-background Hessian improvement",
       "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
-      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
+      "kernelBlob": "fca06a796f7225fe3aeaec2e360262a7247145e0"
     },
     {
       "id": "GraphLaplacian",
@@ -90,7 +90,7 @@
       "theorem": "flux-cancellation",
       "scope": "hexagonal lattice adjacency, flux and energy at three finite shell radii",
       "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
-      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
+      "kernelBlob": "fca06a796f7225fe3aeaec2e360262a7247145e0"
     },
     {
       "id": "VacuumIdentifiability",
@@ -99,7 +99,7 @@
       "theorem": "derrick-first-variation",
       "scope": "endpoint derivatives and polynomial scaling witness",
       "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
-      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
+      "kernelBlob": "fca06a796f7225fe3aeaec2e360262a7247145e0"
     },
     {
       "id": "ValleyConstraintObstruction",
@@ -108,7 +108,7 @@
       "theorem": "vacuum-plus",
       "scope": "positive-control zero set and nonzero valley constraint at finite parameters",
       "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
-      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
+      "kernelBlob": "fca06a796f7225fe3aeaec2e360262a7247145e0"
     },
     {
       "id": "ChannelWitness",
@@ -117,7 +117,7 @@
       "theorem": "same-average",
       "scope": "integer numerator dephasing and conditional branch distinction",
       "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
-      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
+      "kernelBlob": "fca06a796f7225fe3aeaec2e360262a7247145e0"
     },
     {
       "id": "ConditionalRecovery",
@@ -126,7 +126,7 @@
       "theorem": "same-full-record",
       "scope": "reversible sign conjugation and projective record collision",
       "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
-      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
+      "kernelBlob": "fca06a796f7225fe3aeaec2e360262a7247145e0"
     },
     {
       "id": "PhotonResonance",
@@ -135,7 +135,7 @@
       "theorem": "spectral-record-collision",
       "scope": "frequency populations and phase-sensitive numerator",
       "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
-      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
+      "kernelBlob": "fca06a796f7225fe3aeaec2e360262a7247145e0"
     },
     {
       "id": "SpectralReconstruction",
@@ -144,7 +144,7 @@
       "theorem": "xz-collision",
       "scope": "missing Y coordinate finite witness",
       "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
-      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
+      "kernelBlob": "fca06a796f7225fe3aeaec2e360262a7247145e0"
     },
     {
       "id": "Teleportation",
@@ -153,7 +153,7 @@
       "theorem": "uniform-marginal-witness",
       "scope": "Pauli conjugation sum on exact density numerator",
       "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
-      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
+      "kernelBlob": "fca06a796f7225fe3aeaec2e360262a7247145e0"
     },
     {
       "id": "CalibrationIndependentReconstruction",
@@ -162,7 +162,7 @@
       "theorem": "calibration-record-collision",
       "scope": "finite calibration collision and division-free direct reconstruction",
       "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
-      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
+      "kernelBlob": "fca06a796f7225fe3aeaec2e360262a7247145e0"
     },
     {
       "id": "ConformalElimination",
@@ -171,7 +171,7 @@
       "theorem": "hidden-instability-witness",
       "scope": "frozen and relaxed quadratic directions",
       "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
-      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
+      "kernelBlob": "fca06a796f7225fe3aeaec2e360262a7247145e0"
     },
     {
       "id": "DynamicResonanceRecord",
@@ -180,7 +180,7 @@
       "theorem": "unit-at-minus-one",
       "scope": "exact cleared polynomial signs",
       "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
-      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
+      "kernelBlob": "fca06a796f7225fe3aeaec2e360262a7247145e0"
     },
     {
       "id": "NoiseBoundedReconstruction",
@@ -189,7 +189,7 @@
       "theorem": "decoder-left-inverse",
       "scope": "finite signed noise gain and exact doubled decoder",
       "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
-      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
+      "kernelBlob": "fca06a796f7225fe3aeaec2e360262a7247145e0"
     },
     {
       "id": "SymmetryObservability",
@@ -198,7 +198,7 @@
       "theorem": "dark-zero-record",
       "scope": "connected dark eigenvector and differential probe",
       "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
-      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
+      "kernelBlob": "fca06a796f7225fe3aeaec2e360262a7247145e0"
     },
     {
       "id": "TopologicalIdentifiability",
@@ -207,7 +207,7 @@
       "theorem": "reading-collision",
       "scope": "reflection-related exact eigendirections",
       "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
-      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
+      "kernelBlob": "fca06a796f7225fe3aeaec2e360262a7247145e0"
     },
     {
       "id": "TopologicalReconstruction",
@@ -216,7 +216,7 @@
       "theorem": "signed-winding-reconstruction",
       "scope": "signed magnitude roundtrip and oriented current",
       "kernel": "packages/monarch-stack-integration/bqn/Replay.bqn",
-      "kernelBlob": "ba9deaf692e50077f7c2ba9eb6224bfee44dcf65"
+      "kernelBlob": "fca06a796f7225fe3aeaec2e360262a7247145e0"
     },
     {
       "id": "SubstrateInterface",
@@ -225,7 +225,7 @@
       "theorem": "static-context-collision",
       "scope": "seven-site lattice and identical static context with distinct environmental labels",
       "kernel": "packages/monarch-quantum-mind/bqn/TubulinLattice.bqn",
-      "kernelBlob": "b2a665d97c7f70f9a4e75ed4a8deabab082ce5fd"
+      "kernelBlob": "e873aa47a0e5890f65d853a2703eb27f33e4c804"
     },
     {
       "id": "SpinTensor",
@@ -243,7 +243,7 @@
       "theorem": "field-flux",
       "scope": "finite graph flux and quadratic energy replay; no continuum QFT",
       "kernel": "packages/monarch-quantum-mind/bqn/DipoleField.bqn",
-      "kernelBlob": "bf59554eaff7722bd6e7069524caaeb9e71f0d61"
+      "kernelBlob": "a68541180485a20ae0aae216d96ab6a056cd5e1b"
     },
     {
       "id": "GeometryChannel",
