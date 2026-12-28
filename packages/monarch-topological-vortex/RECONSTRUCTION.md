@@ -14,3 +14,17 @@ done
 ```
 
 The reconstruction proof uses [TopologicalIdentifiability.agda](agda/TopologicalIdentifiability.agda) unchanged. A sign bit resolves the two-label collision but does not recover an unknown magnitude. The module does not prove the continuum circulation formula. The elimination proof assumes the conformal inverse exists; it does not compute a finite-disk vortex.
+
+## Static versus dynamic records
+
+[DynamicResonanceRecord.agda](agda/DynamicResonanceRecord.agda) varies only
+the eliminated coordinate's mass. Both examples have frozen stiffness
++1 and relaxed stiffness −1. With `s = ω²`, the characteristic
+polynomials are `s² − 3s − 2` and `2s² − 4s − 2`. Exact rational endpoint
+signs give disjoint brackets for their negative real roots. A polynomial
+certificate also shows they have no common root. The example checks the
+full determinant at an eliminated-block pole rather than dividing through it.
+
+```sh
+agda --safe --without-K --no-libraries --ignore-interfaces --no-write-interfaces -i agda -i ../monarch-nonlinear-solitons/agda agda/DynamicResonanceRecord.agda
+```
