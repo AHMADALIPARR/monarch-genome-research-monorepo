@@ -1,59 +1,88 @@
 # Monarch / Genome Research
 
-[![check](https://github.com/AHMADALIPARR/monarch-genome-research-monorepo/actions/workflows/check.yml/badge.svg)](https://github.com/AHMADALIPARR/monarch-genome-research-monorepo/actions/workflows/check.yml)
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL%20v3-blue.svg)](LICENSE)
+[![Formal verification](https://img.shields.io/badge/Agda-2.9.0-6254a2.svg)](packages/monarch-stack-integration/README.md)
+[![Array runtime](https://img.shields.io/badge/Array%20runtime-CBQN%20%2F%20Uiua-087e8b.svg)](packages/monarch-fibonacci-entanglement/README.md)
 
-Source catalogs, ontologies, formal models, and executable checks. The
-catalogs record where claims came from; proofs and tests apply to the code
-and models, not to the underlying historical or clinical claims.
+**Formal geometry · quantum information · genome ontology · native array scouts**
+
+![Monarch genome, substrate models, formal verification and semantic integration architecture](docs/images/monarch-stack.svg)
+
+| Agda source modules | Packages | Finite lattice edges | Quantum-mind RDF triples |
+| ---: | ---: | ---: | ---: |
+| 31 | 22 | 144 | 198 |
+
+The research stack combines safe Agda models, native array computation, independently checked references and queryable provenance. GQC (Geometric Quantum Cognition), CWP (Cognitive Warp Pockets), and TRC (total resonance sum of a photon) are research concepts; the formal results concern specified abstract systems, not demonstrated biological or gravitational mechanisms.
+
+## Array scouts — measured benchmarks
+
+![CBQN, Uiua and Ruby benchmark medians for Fibonacci words and two-qubit states](docs/images/array-scout-benchmarks.svg)
+
+| Workload | CBQN | Uiua | Ruby reference |
+| --- | ---: | ---: | ---: |
+| 12,000 Fibonacci words | **14.014 ms** | 255.047 ms | 782.437 ms |
+| 65,536 two-qubit states | **101.235 ms** | 906.043 ms | 147.912 ms |
+
+**42/42 timed batches matched their expected checksums.** CBQN was fastest on both workloads in the recorded run.
+
+Measured 2026-12-28 UTC, Linux x86-64, Intel Xeon Platinum 8573C (CPU 0), Ruby 3.3.14, Uiua 0.19.1, CBQN `c7604dc`. Seven fresh processes per runtime/workload after warm-up; medians include startup, loading, allocation and reduction. Guard policies differ across implementations. These results are workload-specific, not language-wide rankings or biological simulations.
+
+[Full benchmark methodology and ranges](packages/monarch-fibonacci-entanglement/BENCHMARKS.md) · [Array scout source](packages/monarch-fibonacci-entanglement/README.md)
+
+```sh
+make check-fibonacci-entanglement
+make check-array-scouts
+make check-uiua-scouts
+make bench-array-scouts
+```
+
+## Fibonacci / entanglement / TRC
+
+![Fibonacci substitution and exact product-state versus Bell-state information witnesses](docs/images/array-scout-information.svg)
+
+Native CBQN and Uiua generate Fibonacci words and evaluate finite quantum-state arrays; Ruby is the independent oracle. CBQN additionally checks weighted-chain flux, joint probabilities and ZZ correlations. Equal marginal probabilities can conceal different pure-state concurrence.
+
+| Information boundary | Formal model |
+| --- | --- |
+| Channel vs. conditional instrument | [ChannelWitness](packages/monarch-quantum-invariants/agda/ChannelWitness.agda) |
+| Spectral populations vs. relative phase | [PhotonResonance](packages/monarch-quantum-invariants/agda/PhotonResonance.agda) |
+| Full two-mode state reconstruction | [SpectralReconstruction](packages/monarch-quantum-invariants/agda/SpectralReconstruction.agda) |
+| Hidden modes and differential probes | [SymmetryObservability](packages/monarch-topological-vortex/agda/SymmetryObservability.agda) |
+| Noise and calibration independence | [CalibrationIndependentReconstruction](packages/monarch-topological-vortex/agda/CalibrationIndependentReconstruction.agda) |
+| Fixed geometry vs. quantum channel | [GeometryChannel](packages/monarch-quantum-mind/agda/GeometryChannel.agda) |
+
+## Lattice geometry / quantum substrates
+
+![Three open hexagonal shells with 7, 19 and 37 sites and graph Laplacian identities](docs/images/monarch-lattice.svg)
+
+| Model | Representation |
+| --- | --- |
+| [Cylindrical geometry](packages/monarch-cylindrical-geometry/README.md) | Metric, area and volume invariants |
+| [Hexagonal bundle](packages/monarch-hexagonal-bundle/README.md) | Graph Laplacian, flux and energy |
+| [Orch-OR](packages/monarch-orch-or/README.md) | Finite branch-energy models and replay |
+| [Quantum-mind interface](packages/monarch-quantum-mind/README.md) | Orch-OR, Posner spin labels and QBD field proxies |
+| [GQC field theory](packages/monarch-gqc-field-theory/README.md) | Coupling reduction and variational identifiability |
+| [Integrated stack](packages/monarch-stack-integration/README.md) | Pinned Agda/CBQN witnesses, RDF/XML, Turtle, SPARQL |
+
+The genome graph distinguishes biological entities, mathematical models and unverified mapping hypotheses. Posner clusters are not gene products; the lattice and field fixtures are synthetic.
+
+## Torus chronology
 
 ![Torus trajectory: 36 synthetic steps on a flat two-torus](docs/images/torus_trajectory.png)
+
+[Trace](packages/torus-chronology/data/torus_synthetic_trace.csv) · [Entropy metrics](packages/torus-chronology/data/torus_entropy_metrics.csv) · [Torus package](packages/torus-chronology/README_monarch_torus_v4.md)
 
 ## Run and verify
 
 ```sh
-make check-layout   # package map, local links, and Agda headers
-make check-agda     # all Agda sources, safe mode
-make check-release  # required proofs, native checks, and DIRD validation
-make check-geometry-cbqn  # compare CBQN geometry with the extracted Agda reference
-make check-orch-or        # replay the synthetic gravity-collapse benchmark
+make check-layout
+make check-agda
+make check-stack
+make check-geometry-cbqn
+make check-orch-or
+make check-release
 ```
 
-[Release requirements and coverage](STATUS.md) · [Complete package map](docs/PACKAGES.md)
-[CBQN geometry kernels](packages/monarch-comparative-geometry/cbqn/README.md) · [Orch-OR benchmark](packages/monarch-orch-or/README.md)
+The strict release gate checks layout, Agda, native execution, RDF and the integrated stack, including the geometry extraction replay. Missing required tools fail the gate. The separate compatibility sweep `make check` may report skips. The array-scout checks and benchmark are explicit additional targets.
 
-The release check fails if a required tool is missing. The existing
-`make check` is a separate compatibility sweep that may report skips.
-
-## Quantum channels and frequency combs
-
-![Random I/Z and projective Z measurement produce different outcome records but the same average](docs/images/channel-instrument.svg)
-
-[Channel witness](packages/monarch-quantum-invariants/agda/ChannelWitness.agda): random I/Z and projective Z measurement give the same dephasing map after discarding outcomes, even though the conditional states differ.
-
-![Nine evenly spaced comb peaks with a two-tooth zoom comparing aligned and opposite phases](docs/images/harmonic-comb.svg)
-
-[Spectral-state separation](packages/monarch-quantum-invariants/agda/PhotonResonance.agda): the same frequency probabilities can hide opposite relative phases. [Spectral reconstruction](packages/monarch-quantum-invariants/agda/SpectralReconstruction.agda) shows that the full two-mode spectrum plus X and Y expectations determines the state. The diagram illustrates exact math, not detector data.
-
-## Tubulin wall
-
-| Cutaway | Wall lattice | Cross-section |
-| :---: | :---: | :---: |
-| <a href="packages/monarch-cylindrical-geometry/images/tubulin-wall-cutaway.jpg"><img src="packages/monarch-cylindrical-geometry/images/tubulin-wall-cutaway.jpg" width="200" height="150" alt="Cutaway of the tubulin wall and lumen"></a> | <a href="packages/monarch-cylindrical-geometry/images/tubulin-wall-lattice.jpg"><img src="packages/monarch-cylindrical-geometry/images/tubulin-wall-lattice.jpg" width="200" height="150" alt="Side view of axial protofilaments"></a> | <a href="packages/monarch-cylindrical-geometry/images/tubulin-wall-cross-section.jpg"><img src="packages/monarch-cylindrical-geometry/images/tubulin-wall-cross-section.jpg" width="150" height="150" alt="End-on view of the tubulin wall and lumen"></a> |
-| The wall’s inner surface bounds the hollow lumen; the outer surface faces outward. | Repeating αβ-tubulin dimers form protofilaments that run along the axial coordinate `z`. | The end-on view shows the radial wall thickness and the circumference around the lumen. |
-
-These are schematics, not micrographs or evidence of expanded spacetime. The cross-section’s colors are illustrative: α- and β-tubulin alternate along a protofilament, not in separate radial layers. See [the cryo-EM lattice study](https://pmc.ncbi.nlm.nih.gov/articles/PMC4634897/). Click any image for the original.
-
-[Cylindrical geometry package](packages/monarch-cylindrical-geometry/README.md#tubulin-wall)
-
-## Torus plots
-
-These plots use the checked-in [synthetic trace](packages/torus-chronology/data/torus_synthetic_trace.csv)
-and [entropy metrics](packages/torus-chronology/data/torus_entropy_metrics.csv),
-not observations.
-
-![Torus occupancy: 8 by 8 bins per phase](docs/images/torus_occupancy.png)
-
-![Synthetic torus metrics by phase](docs/images/entropy_metrics.png)
-
-[Check coverage](STATUS.md) · [NDE and GCP entry points](docs/INTEGRATION.md) · [AGPL-3.0](LICENSE)
+[Release requirements](STATUS.md) · [Complete package map](docs/PACKAGES.md) · [NDE and GCP entry points](docs/INTEGRATION.md) · [AGPL-3.0](LICENSE) · [Sovereign Leviathan covenant](LICENSES/LicenseRef-Sovereign-Leviathan-SL-AGPL3-001.txt)

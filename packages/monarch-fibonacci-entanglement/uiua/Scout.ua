@@ -15,13 +15,8 @@
 # ========================================================================
 
 # Native Uiua, independent of Ruby and CBQN. Exact finite fixtures.
-# The fork computes (join u v, u); the second word is discarded at the end.
-FibStep ← ⊃⊂∘
-Word ← ◌:⍥FibStep 10 "A" "B"
-Cnot ← ⊏[0 1 3 2]
-Det ← /- ≡(/×) ↯2_2 ⊏[0 3 1 2]
-ConcurrenceTwo ← [⊃(×4 ⁿ2 Det)(ⁿ2 /+ ⁿ2)]
-Joint ← ⊂⊃∘(/+) ⁿ2
+~ "Kernels.ua" ~ Cnot ConcurrenceTwo FibWord Joint
+Word ← FibWord 10
 # Run checks in a called function, not only in a test block.
 Check ← (
   ⍤"Fibonacci length" =144 ⧻ Word
