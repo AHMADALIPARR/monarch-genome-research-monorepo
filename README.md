@@ -43,6 +43,17 @@ see [STATUS.md](STATUS.md).
 
 [Spectral-state separation](packages/monarch-quantum-invariants/agda/PhotonResonance.agda): the same frequency probabilities can hide opposite relative phases. [Spectral reconstruction](packages/monarch-quantum-invariants/agda/SpectralReconstruction.agda) shows that the full two-mode spectrum plus X and Y expectations determines the state. The diagram illustrates exact math, not detector data.
 
+## Tubulin wall
+
+| Cutaway | Wall lattice | Cross-section |
+| :---: | :---: | :---: |
+| <a href="packages/monarch-cylindrical-geometry/images/tubulin-wall-cutaway.jpg"><img src="packages/monarch-cylindrical-geometry/images/tubulin-wall-cutaway.jpg" width="200" height="150" alt="Cutaway of the tubulin wall and lumen"></a> | <a href="packages/monarch-cylindrical-geometry/images/tubulin-wall-lattice.jpg"><img src="packages/monarch-cylindrical-geometry/images/tubulin-wall-lattice.jpg" width="200" height="150" alt="Side view of axial protofilaments"></a> | <a href="packages/monarch-cylindrical-geometry/images/tubulin-wall-cross-section.jpg"><img src="packages/monarch-cylindrical-geometry/images/tubulin-wall-cross-section.jpg" width="150" height="150" alt="End-on view of the tubulin wall and lumen"></a> |
+| The wall’s inner surface bounds the hollow lumen; the outer surface faces outward. | Repeating αβ-tubulin dimers form protofilaments that run along the axial coordinate `z`. | The end-on view shows the radial wall thickness and the circumference around the lumen. |
+
+These are schematics, not micrographs or evidence of expanded spacetime. The cross-section’s colors are illustrative: α- and β-tubulin alternate along a protofilament, not in separate radial layers. See [the cryo-EM lattice study](https://pmc.ncbi.nlm.nih.gov/articles/PMC4634897/). Click any image for the original.
+
+[Cylindrical geometry package](packages/monarch-cylindrical-geometry/README.md#tubulin-wall)
+
 ## Package map
 
 | Area | Packages |
