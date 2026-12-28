@@ -17,7 +17,7 @@ and models, not to the underlying historical or clinical claims.
 | [Binary invariant demo](packages/monarch-binary-invariant-demo/README.md) | Agda XOR involution, handwritten x86-64 assembly, ELF and instruction hex. |
 | [Agda-to-ELF correspondence](packages/monarch-binary-invariant-demo/correspondence/README.md) | Agda model of the seven-byte routine and hardware single-stepping at both XOR boundaries. The native check covers 65,536 byte pairs plus four wider cases. |
 | [Comparative matrix geometry](packages/monarch-comparative-geometry/README.md) | Agda diagonal-matrix proofs, Alloy counterexamples, and an exact signed 16-bit encoding with a sign-flip overflow witness. |
-| [Quantum channel witness](packages/monarch-quantum-invariants/README.md) | Equal averaged dephasing maps, distinct outcome-conditioned operations. |
+| [Quantum channel witness](packages/monarch-quantum-invariants/README.md) | Equal averaged dephasing maps, distinct outcome records, and two-mode spectral reconstruction. |
 
 Run from the repository root:
 
@@ -32,6 +32,16 @@ when their tools are available. The DIRD validator needs RDFLib and runs
 separately. The correspondence check needs Linux x86-64, Agda 2.9.0, a C
 compiler and binutils. For the two DIRD Agda modules and check coverage,
 see [STATUS.md](STATUS.md).
+
+## Quantum channels and frequency combs
+
+![Random I/Z and projective Z measurement produce different outcome records but the same average](docs/images/channel-instrument.svg)
+
+[Channel witness](packages/monarch-quantum-invariants/agda/ChannelWitness.agda): random I/Z and projective Z measurement give the same dephasing map after discarding outcomes, even though the conditional states differ.
+
+![Two frequency-comb states have the same tooth populations but opposite Pauli X outcomes](docs/images/harmonic-comb.svg)
+
+[Spectral-state separation](packages/monarch-quantum-invariants/agda/PhotonResonance.agda): the same frequency probabilities can hide opposite relative phases. [Spectral reconstruction](packages/monarch-quantum-invariants/agda/SpectralReconstruction.agda) shows that the full two-mode spectrum plus X and Y expectations determines the state. The diagram illustrates exact math, not detector data.
 
 ## Package map
 

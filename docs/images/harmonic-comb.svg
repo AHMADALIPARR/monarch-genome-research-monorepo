@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 388" width="640" height="388" role="img" aria-labelledby="comb-title comb-desc">
+<title id="comb-title">Frequency comb: same teeth, different phase</title><desc id="comb-desc">Four equally spaced frequency bins are shown. The two example states occupy the first two teeth with probability one half each, and differ by the sign of the second amplitude. In the frequency basis the records match, but the Pauli X expectations are plus and minus one.</desc>
+<style>
+text{font-family:system-ui,sans-serif;fill:#eef4ff}.heading{font-size:25px;font-weight:750}.lead{font-size:15px;fill:#b8c7dc}.label{font-size:17px;font-weight:700}.detail{font-size:15px;fill:#c7d5e8}.tiny{font-size:13px;fill:#b8c7dc}.mint{fill:#71e1be}.amber{fill:#ffd282}.line{stroke:#8297b3;stroke-width:2;fill:none}.panel{fill:#17263b;stroke:#354a67}.pill{fill:#223653}
+</style>
+<rect x="0" y="0" width="640" height="388" rx="18" fill="#0c1728"/>
+
+<text x="28" y="45" class="heading">Frequency comb: same teeth, different phase</text>
+<text x="28" y="70" class="lead">Two-mode witness on an equally spaced grid</text>
+<rect class="panel" x="24" y="91" width="592" height="139" rx="10"/>
+<text x="43" y="117" class="detail">Frequency-basis probabilities (both states)</text>
+<path class="line" d="M58 186h525"/>
+<path d="M102 186v-44m140 44v-44" stroke="#71e1be" stroke-width="6"/>
+<path d="M382 181v10m140-10v10" stroke="#8297b3" stroke-width="2"/>
+<text x="102" y="136" class="tiny" text-anchor="middle">½</text><text x="242" y="136" class="tiny" text-anchor="middle">½</text>
+<text x="382" y="173" class="tiny" text-anchor="middle">0</text><text x="522" y="173" class="tiny" text-anchor="middle">0</text>
+<text x="102" y="211" class="detail" text-anchor="middle">f₀</text><text x="242" y="211" class="detail" text-anchor="middle">f₀ + Δf</text>
+<text x="382" y="211" class="detail" text-anchor="middle">f₀ + 2Δf</text><text x="522" y="211" class="detail" text-anchor="middle">f₀ + 3Δf</text>
+<text x="28" y="257" class="label">Measure in the superposition basis instead</text>
+<rect class="panel" x="24" y="272" width="282" height="74" rx="10"/>
+<rect class="panel" x="334" y="272" width="282" height="74" rx="10"/>
+<text x="42" y="301" class="detail">(|f₀⟩ + |f₁⟩) / √2</text>
+<text x="42" y="328" class="label mint">Pauli X: +1 with certainty</text>
+<text x="352" y="301" class="detail">(|f₀⟩ − |f₁⟩) / √2</text>
+<text x="352" y="328" class="label amber">Pauli X: −1 with certainty</text>
+<text x="320" y="370" class="tiny" text-anchor="middle">Ideal measurement model. Frequency probabilities alone do not encode relative phase.</text>
+</svg>
