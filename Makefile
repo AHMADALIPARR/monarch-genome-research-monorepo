@@ -30,7 +30,7 @@ PL_FILES := packages/claims-corpus/src/monarch_claims.pl \
             packages/nde-v10/prolog/nde_research.pl \
             packages/gcp-import-v11/gcp_observations.pl
 
-.PHONY: check check-c check-lean check-prolog check-python check-bqn check-layout check-agda check-release clean check-geometry-cbqn check-orch-or check-stack
+.PHONY: check check-c check-lean check-prolog check-python check-bqn check-layout check-agda check-release clean check-geometry-cbqn check-orch-or check-stack check-fibonacci-entanglement check-array-scouts check-uiua-scouts
 
 check: check-c check-lean check-prolog check-python check-bqn
 	@echo "== make check: all runnable checks finished (SKIP lines above mark absent tools) =="
@@ -118,8 +118,18 @@ check-orch-or:
 check-stack:
 	python3 scripts/check_release.py --lane stack
 
+RUBY ?= ruby
+check-fibonacci-entanglement:
+	"$(RUBY)" --disable-gems packages/monarch-fibonacci-entanglement/ruby/check.rb
+
+check-array-scouts:
+	RUBY="$(RUBY)" sh packages/monarch-fibonacci-entanglement/check-scouts.sh
+
 check-release:
 	python3 scripts/check_release.py
 
 clean:
 	@echo "Checks use temporary directories; no root build artifacts to clean."
+
+check-uiua-scouts:
+	RUBY="$(RUBY)" sh packages/monarch-fibonacci-entanglement/check-uiua.sh

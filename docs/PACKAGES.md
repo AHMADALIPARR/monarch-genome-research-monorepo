@@ -12,6 +12,7 @@ queries or validators; those checks do not validate the underlying claims.
 | `monarch-binary-invariant-demo` | Runnable | [README](../packages/monarch-binary-invariant-demo/README.md) | XOR proof, checked ELF bytes, and native instruction trace. |
 | `monarch-comparative-geometry` | Runnable | [README](../packages/monarch-comparative-geometry/README.md) | Diagonal metric algebra, Alloy fixtures, native encoding, and CBQN replay. |
 | `monarch-orch-or` | Runnable | [README](../packages/monarch-orch-or/README.md) | Agda mass-branch invariants and CBQN collapse-rate benchmark. |
+| `monarch-fibonacci-entanglement` | Runnable | [README](../packages/monarch-fibonacci-entanglement/README.md) | Ruby Fibonacci word, frequency mapping, and exact CBQN array scouts. |
 | `monarch-dird` | Catalog | [README](../packages/monarch-dird/README.md) | Document inventory and RDF serialization validation; original PDFs not included. |
 | `claims-corpus` | Catalog | [README](../packages/claims-corpus/README.md) | Source claims and Prolog queries. |
 | `gcp-import-v11` | Catalog | [README](../packages/gcp-import-v11/README.md) | Imported observations and query fixtures. |
