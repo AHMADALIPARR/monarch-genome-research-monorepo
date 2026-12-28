@@ -1,5 +1,24 @@
 # Check coverage
 
+## Strict release gate
+
+`make check-release` requires Linux x86-64, GNU Make, Agda 2.9.0, a C
+compiler (`cc`), `nm`, Python 3, and RDFLib 7 or newer. Put the tools on
+`PATH` and install RDFLib in a Python environment used by `python3`.
+
+| Lane | Required checks |
+| --- | --- |
+| Layout | Every package is in [the index](docs/PACKAGES.md); local README assets resolve; each Agda source carries the approved covenant header. |
+| Agda | Every `.agda` source under `packages/` type-checks with `--safe --without-K` and without reusable interfaces. |
+| Native | Torus outputs match the committed CSVs; binary-demo hashes and native ELF trace pass; comparative signed encoding passes. |
+| RDF | DIRD RDF/XML and Turtle match and the stated inventory is checked. |
+
+Use `make check-layout` or `make check-agda` for an individual lane. The
+release gate does not run Alloy, Lean, Prolog, or BQN. It does not install
+tools or write into the source tree.
+
+## Compatibility sweep
+
 A missing tool is reported as `SKIP`, not a pass. The root workflow runs
 `make check`; the DIRD and x86-64 correspondence checks are separate.
 

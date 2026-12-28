@@ -1,0 +1,27 @@
+# Package map
+
+**Runnable** packages have a supported local command. **Research** packages
+contain formal models and exact fixtures, not a deployed or biological
+model. **Catalog** packages preserve source records and may include runnable
+queries or validators; those checks do not validate the underlying claims.
+
+| Package | Lane | Entry point | Contents |
+| --- | --- | --- | --- |
+| `genome-stack` | Runnable | [README](../packages/genome-stack/README_genome_graph_v8.md) | Ontology and SPARQL query CLI. |
+| `torus-chronology` | Runnable | [README](../packages/torus-chronology/README_monarch_torus_v4.md) | Synthetic trace and entropy calculations; not observations. |
+| `monarch-binary-invariant-demo` | Runnable | [README](../packages/monarch-binary-invariant-demo/README.md) | XOR proof, checked ELF bytes, and native instruction trace. |
+| `monarch-comparative-geometry` | Runnable | [README](../packages/monarch-comparative-geometry/README.md) | Diagonal metric algebra, Alloy fixtures, and native encoding checks. |
+| `monarch-dird` | Catalog | [README](../packages/monarch-dird/README.md) | Document inventory and RDF serialization validation; original PDFs not included. |
+| `claims-corpus` | Catalog | [README](../packages/claims-corpus/README.md) | Source claims and Prolog queries. |
+| `gcp-import-v11` | Catalog | [README](../packages/gcp-import-v11/README.md) | Imported observations and query fixtures. |
+| `nde-v10` | Catalog | [README](../packages/nde-v10/README.md) | Study summaries, aggregate queries, and a standalone Lean model. |
+| `recovery` | Catalog | [README](../packages/recovery/README_monarch_recovery.md) | Recovery source material and queries. |
+| `post-recovery` | Catalog | [README](../packages/post-recovery/README_post_recovery_cognition.md) | Follow-up records and Prolog tests. |
+| `hermetic-graph` | Research | [README](../packages/hermetic-graph/README.md) | Lean and BQN graph invariants. |
+| `genome-cognition` | Research | [README](../packages/genome-cognition/README.md) | Formal genome/state linkage and ontology validation. |
+| `monarch-cylindrical-geometry` | Research | [README](../packages/monarch-cylindrical-geometry/README.md) | Cylindrical determinant, area, and volume identities. |
+| `monarch-gqc-field-theory` | Research | [README](../packages/monarch-gqc-field-theory/README.md) | Coupling invariants and the flat-background variation witness. |
+| `monarch-hexagonal-bundle` | Research | [README](../packages/monarch-hexagonal-bundle/README.md) | Finite graph Laplacian and internal flux cancellation. |
+| `monarch-nonlinear-solitons` | Research | [README](../packages/monarch-nonlinear-solitons/README.md) | Potential checks and the coupled wall counterexample. |
+| `monarch-quantum-invariants` | Research | [README](../packages/monarch-quantum-invariants/README.md) | Channel instruments, recovery, teleportation, and two-mode spectra. |
+| `monarch-topological-vortex` | Research | [README](../packages/monarch-topological-vortex/README.md) | Winding, elimination, dynamic response, observability, and calibration. |

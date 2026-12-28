@@ -1,4 +1,4 @@
-# monarch-genome-research-monorepo — one command validates the whole repo.
+# Monarch local checks. make check-release is the strict release gate.
 #
 #   make check   run every check that can run here
 #
@@ -30,23 +30,23 @@ PL_FILES := packages/claims-corpus/src/monarch_claims.pl \
             packages/nde-v10/prolog/nde_research.pl \
             packages/gcp-import-v11/gcp_observations.pl
 
-.PHONY: check check-c check-lean check-prolog check-python check-bqn clean
+.PHONY: check check-c check-lean check-prolog check-python check-bqn check-layout check-agda check-release clean
 
 check: check-c check-lean check-prolog check-python check-bqn
 	@echo "== make check: all runnable checks finished (SKIP lines above mark absent tools) =="
 
 # C: the torus simulation compiles and runs, and writes its two output
-# files (the per-step trace and the per-phase metrics). It writes them to
-# the working directory, so run it from /tmp and diff the metrics against
-# the committed record to keep the repo clean.
+# files. Use an isolated directory so an interrupted or concurrent run
+# cannot reuse or overwrite another run's outputs.
 check-c:
 	@if [ -z "$(CC)" ]; then echo "SKIP check-c: no C compiler (cc/gcc) on PATH"; else \
-	  $(CC) -O2 -std=c11 -Wall -Wextra -o /tmp/torus_sim_check packages/torus-chronology/src/monarch_torus_sim.c -lm && \
-	  (cd /tmp && /tmp/torus_sim_check) | grep -q '^PASS: histogram entropy' && \
-	  test -f /tmp/torus_synthetic_trace.csv && test -f /tmp/torus_entropy_metrics.csv && \
-	  diff -q /tmp/torus_entropy_metrics.csv packages/torus-chronology/data/torus_entropy_metrics.csv > /dev/null && \
-	  diff -q /tmp/torus_synthetic_trace.csv packages/torus-chronology/data/torus_synthetic_trace.csv > /dev/null && \
-	  echo "PASS check-c: torus_sim compiles, runs, and regenerates the recorded trace + metrics"; \
+	  set -eu; tmp=$$(mktemp -d); trap 'rm -rf "$$tmp"' 0; \
+	  $(CC) -O2 -std=c11 -Wall -Wextra -o "$$tmp/torus_sim_check" packages/torus-chronology/src/monarch_torus_sim.c -lm; \
+	  (cd "$$tmp" && ./torus_sim_check > run.log); \
+	  grep -q '^PASS: histogram entropy' "$$tmp/run.log"; \
+	  diff "$$tmp/torus_entropy_metrics.csv" packages/torus-chronology/data/torus_entropy_metrics.csv; \
+	  diff "$$tmp/torus_synthetic_trace.csv" packages/torus-chronology/data/torus_synthetic_trace.csv; \
+	  echo "PASS check-c: regenerated torus trace and metrics"; \
 	fi
 
 # Lean 4: the three standalone files typecheck. They import nothing,
@@ -103,6 +103,14 @@ check-bqn:
 	  echo "PASS check-bqn: HermeticGraph.bqn runs"; \
 	fi
 
+check-layout:
+	python3 scripts/check_release.py --lane layout
+
+check-agda:
+	python3 scripts/check_release.py --lane agda
+
+check-release:
+	python3 scripts/check_release.py
+
 clean:
-	@rm -f /tmp/torus_sim_check
-	@echo "clean: removed check artifacts"
+	@echo "Checks use temporary directories; no root build artifacts to clean."
