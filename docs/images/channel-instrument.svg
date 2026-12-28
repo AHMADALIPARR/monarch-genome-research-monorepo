@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 367" width="640" height="367" role="img" aria-labelledby="channel-title channel-desc">
+<title id="channel-title">Same channel, different instruments</title><desc id="channel-desc">For input plus, a fair random I or Z gives plus or minus, while projective Z measurement gives zero or one. All outcomes have probability one half. Discarding the outcome record produces the same maximally mixed state.</desc>
+<style>
+text{font-family:system-ui,sans-serif;fill:#eef4ff}.heading{font-size:25px;font-weight:750}.lead{font-size:15px;fill:#b8c7dc}.label{font-size:17px;font-weight:700}.detail{font-size:15px;fill:#c7d5e8}.tiny{font-size:13px;fill:#b8c7dc}.mint{fill:#71e1be}.amber{fill:#ffd282}.line{stroke:#8297b3;stroke-width:2;fill:none}.panel{fill:#17263b;stroke:#354a67}.pill{fill:#223653}
+</style>
+<rect x="0" y="0" width="640" height="367" rx="18" fill="#0c1728"/>
+
+<text x="28" y="45" class="heading">Same channel, different instruments</text>
+<text x="28" y="70" class="lead">Both act on the same input state |+⟩</text>
+<path class="line" d="M320 82v17H165v14m155-14h155v14"/>
+<rect class="panel" x="24" y="113" width="282" height="112" rx="10"/>
+<rect class="panel" x="334" y="113" width="282" height="112" rx="10"/>
+<text x="42" y="143" class="label mint">Random I / Z</text>
+<text x="352" y="143" class="label amber">Projective Z measurement</text>
+<path d="M42 154h246m64 0h246" stroke="#354a67"/>
+<text x="42" y="180" class="detail">I outcome: |+⟩</text><text x="289" y="180" class="detail" text-anchor="end">½</text>
+<text x="42" y="208" class="detail">Z outcome: |−⟩</text><text x="289" y="208" class="detail" text-anchor="end">½</text>
+<text x="352" y="180" class="detail">0 outcome: |0⟩</text><text x="599" y="180" class="detail" text-anchor="end">½</text>
+<text x="352" y="208" class="detail">1 outcome: |1⟩</text><text x="599" y="208" class="detail" text-anchor="end">½</text>
+<path class="line" d="M165 225v18h155m155-18v18H320v12"/><path d="M315 253l5 7 5-7" fill="#8297b3"/>
+<rect class="pill" x="106" y="261" width="428" height="62" rx="10"/>
+<text x="320" y="285" class="detail" text-anchor="middle">Discard the outcome record</text>
+<text x="320" y="309" class="label" text-anchor="middle">Same averaged state: I/2</text>
+<text x="320" y="347" class="tiny" text-anchor="middle">The averaged maps agree for all qubit inputs; the branches shown are for |+⟩.</text>
+</svg>
