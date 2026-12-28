@@ -25,3 +25,4 @@ queries or validators; those checks do not validate the underlying claims.
 | `monarch-nonlinear-solitons` | Research | [README](../packages/monarch-nonlinear-solitons/README.md) | Potential checks and the coupled wall counterexample. |
 | `monarch-quantum-invariants` | Research | [README](../packages/monarch-quantum-invariants/README.md) | Channel instruments, recovery, teleportation, and two-mode spectra. |
 | `monarch-topological-vortex` | Research | [README](../packages/monarch-topological-vortex/README.md) | Winding, elimination, dynamic response, observability, and calibration. |
+| `monarch-stack-integration` | Research | [README](../packages/monarch-stack-integration/README.md) | Pinned Agda module inventory, CBQN finite witnesses, lattice OWL and SPARQL integration. |

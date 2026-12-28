@@ -17,7 +17,7 @@ INDEX = ROOT / "docs" / "PACKAGES.md"
 BINARY = PACKAGES / "monarch-binary-invariant-demo"
 COVENANT = "LicenseRef-Sovereign-Leviathan-SL-AGPL3-001"
 HEADER = re.compile(r"(?m)^-- SPDX-License-Identifier: " + COVENANT + r"$")
-LANES = ("layout", "agda", "native", "rdf")
+LANES = ("layout", "agda", "native", "rdf", "stack")
 ENV = {k: v for k, v in os.environ.items() if k != "PYTHONOPTIMIZE"}
 ENV["PYTHONDONTWRITEBYTECODE"] = "1"
 
@@ -126,11 +126,15 @@ def rdf():
     print(f"PASS rdf: DIRD catalog (RDFLib {version})", flush=True)
 
 
+def stack():
+    run(sys.executable, "packages/monarch-stack-integration/validate.py")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--lane", choices=LANES, help="run one lane instead of the full gate")
     args = parser.parse_args()
-    checks = {"layout": layout, "agda": agda, "native": native, "rdf": rdf}
+    checks = {"layout": layout, "agda": agda, "native": native, "rdf": rdf, "stack": stack}
     lanes = (args.lane,) if args.lane else LANES
     for lane in lanes:
         try:

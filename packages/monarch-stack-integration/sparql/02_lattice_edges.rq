@@ -1,0 +1,2 @@
+PREFIX mg: <https://example.org/monarch-stack-integration#>
+SELECT ?shell ?i ?j WHERE { ?l a mg:Lattice ; mg:shell ?shell ; mg:hasEdge ?edge . ?edge mg:fromSite/mg:siteIndex ?i ; mg:toSite/mg:siteIndex ?j . } ORDER BY ?shell ?i ?j

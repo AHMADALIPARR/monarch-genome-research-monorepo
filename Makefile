@@ -30,7 +30,7 @@ PL_FILES := packages/claims-corpus/src/monarch_claims.pl \
             packages/nde-v10/prolog/nde_research.pl \
             packages/gcp-import-v11/gcp_observations.pl
 
-.PHONY: check check-c check-lean check-prolog check-python check-bqn check-layout check-agda check-release clean
+.PHONY: check check-c check-lean check-prolog check-python check-bqn check-layout check-agda check-stack check-release clean
 
 check: check-c check-lean check-prolog check-python check-bqn
 	@echo "== make check: all runnable checks finished (SKIP lines above mark absent tools) =="
@@ -108,6 +108,9 @@ check-layout:
 
 check-agda:
 	python3 scripts/check_release.py --lane agda
+
+check-stack:
+	python3 scripts/check_release.py --lane stack
 
 check-release:
 	python3 scripts/check_release.py
