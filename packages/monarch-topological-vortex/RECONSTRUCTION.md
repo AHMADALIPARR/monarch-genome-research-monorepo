@@ -29,21 +29,16 @@ full determinant at an eliminated-block pole rather than dividing through it.
 agda --safe --without-K --no-libraries --ignore-interfaces --no-write-interfaces -i agda -i ../monarch-nonlinear-solitons/agda agda/DynamicResonanceRecord.agda
 ```
 
-## Bounded noise and calibration
+## Fully coupled hidden modes
 
-- [NoiseBoundedReconstruction.agda](agda/NoiseBoundedReconstruction.agda)
-  checks the two inverse identities and the sharp normalized error gain
-  `4 + |ε|/2` for known calibration and bounded per-channel errors.
-- [CalibrationIndependentReconstruction.agda](agda/CalibrationIndependentReconstruction.agda)
-  checks the separate calibration-error term and a measurement collision
-  when calibration is unknown. Measuring the sum and difference directly
-  recovers both coordinates independently of ε, with unit worst-case gain.
-
-Both modules use explicit ordered-scalar hypotheses for the error bounds.
-No hardware noise or calibration model is assumed.
+[SymmetryObservability.agda](agda/SymmetryObservability.agda) checks two
+positive-definite, fully coupled three-mode systems. The first-coordinate
+response is identical, while the antisymmetric mode has squared
+frequencies 1 and 3, respectively. A nonzero 2×2 minor and vanishing
+determinant certify rank two for the first-coordinate Krylov matrix.
+Adding the difference of coordinates 2 and 3 restores full rank and
+allows exact reconstruction with a common factor of two.
 
 ```sh
-for f in NoiseBoundedReconstruction CalibrationIndependentReconstruction; do
-  agda --safe --without-K --no-libraries --ignore-interfaces --no-write-interfaces -i agda -i ../monarch-nonlinear-solitons/agda "agda/$f.agda" || exit
-done
+agda --safe --without-K --no-libraries --ignore-interfaces --no-write-interfaces -i agda -i ../monarch-nonlinear-solitons/agda agda/SymmetryObservability.agda
 ```
