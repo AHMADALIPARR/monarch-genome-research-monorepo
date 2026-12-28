@@ -62,6 +62,11 @@ def main():
     mappings = query("03_genome_model_boundaries.rq")
     require(len(mappings) == 5 and all(str(row.status) == "unverified_hypothesis" for row in mappings), "hypothesis boundary violated")
     require(not query("04_missing_witness.rq"), "missing finite witness")
+    for model, names in manifest["model_module_links"].items():
+        require(set(graph.objects(MG[model], MG.hasFormalModule)) == {MG[name] for name in names}, "model-module link mismatch")
+    joined = query("05_genome_formal_join.rq")
+    require({row.module for row in joined} == {MG[name] for name in manifest["model_module_links"]["TubulinAssemblyModel"]}, "genome/formal module join mismatch")
+    require(all(str(row.status) == "unverified_hypothesis" for row in joined), "genome/formal join evidence boundary violated")
     print(f"PASS catalog: {len(modules)} pinned modules; {len(expected_edges)} edges; OWL parity; 5 explicit hypotheses", flush=True)
     if args.catalog_only:
         return

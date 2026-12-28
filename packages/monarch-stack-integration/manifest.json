@@ -20,7 +20,7 @@
       "id": "MatrixProperties",
       "path": "packages/monarch-comparative-geometry/agda/MatrixProperties.agda",
       "blob": "172c6f50f45aa18a04ca69bab4dd1df463a431f4",
-      "theorem": null,
+      "theorem": "diagonal-determinant",
       "scope": "diagonal spatial-scale determinant fixture"
     },
     {
@@ -55,7 +55,7 @@
       "id": "CouplingReduction",
       "path": "packages/monarch-gqc-field-theory/agda/CouplingReduction.agda",
       "blob": "af45e27aa9636f48a6b6ff05a73af32a410396f5",
-      "theorem": null,
+      "theorem": "coefficient-shift",
       "scope": "doubled structural coupling map under a finite parameter shift"
     },
     {
@@ -1021,5 +1021,30 @@
         ]
       ]
     }
-  ]
+  ],
+  "model_module_links": {
+    "TubulinAssemblyModel": [
+      "CylindricalGeometry",
+      "GraphLaplacian",
+      "MatrixProperties",
+      "CouplingReduction",
+      "VariationalIdentifiability",
+      "VacuumIdentifiability",
+      "ValleyConstraintObstruction"
+    ],
+    "ResonanceRecord": [
+      "ChannelWitness",
+      "ConditionalRecovery",
+      "PhotonResonance",
+      "SpectralReconstruction",
+      "Teleportation",
+      "CalibrationIndependentReconstruction",
+      "ConformalElimination",
+      "DynamicResonanceRecord",
+      "NoiseBoundedReconstruction",
+      "SymmetryObservability",
+      "TopologicalIdentifiability",
+      "TopologicalReconstruction"
+    ]
+  }
 }

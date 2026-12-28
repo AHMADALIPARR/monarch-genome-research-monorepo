@@ -1140,4 +1140,29 @@
   <rdf:Description rdf:about="https://example.org/monarch-stack-integration#resonance-cognition"><mg:sourceClass rdf:resource="https://example.org/monarch-stack-integration#ResonanceRecord"/></rdf:Description>
   <rdf:Description rdf:about="https://example.org/monarch-stack-integration#resonance-cognition"><mg:targetClass rdf:resource="https://example.org/genome-cognition#CognitiveState"/></rdf:Description>
   <rdf:Description rdf:about="https://example.org/monarch-stack-integration#resonance-cognition"><mg:evidenceStatus>unverified_hypothesis</mg:evidenceStatus></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#hasFormalModule"><rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#MatrixProperties-finite"><mg:theoremAnchor>diagonal-determinant</mg:theoremAnchor></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#CouplingReduction-finite"><mg:theoremAnchor>coefficient-shift</mg:theoremAnchor></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#TubulinAssemblyModel"><mg:hasFormalModule rdf:resource="https://example.org/monarch-stack-integration#CylindricalGeometry"/></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#TubulinAssemblyModel"><mg:hasFormalModule rdf:resource="https://example.org/monarch-stack-integration#GraphLaplacian"/></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#TubulinAssemblyModel"><mg:hasFormalModule rdf:resource="https://example.org/monarch-stack-integration#MatrixProperties"/></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#TubulinAssemblyModel"><mg:hasFormalModule rdf:resource="https://example.org/monarch-stack-integration#CouplingReduction"/></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#TubulinAssemblyModel"><mg:hasFormalModule rdf:resource="https://example.org/monarch-stack-integration#VariationalIdentifiability"/></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#TubulinAssemblyModel"><mg:hasFormalModule rdf:resource="https://example.org/monarch-stack-integration#VacuumIdentifiability"/></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#TubulinAssemblyModel"><mg:hasFormalModule rdf:resource="https://example.org/monarch-stack-integration#ValleyConstraintObstruction"/></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#ResonanceRecord"><mg:hasFormalModule rdf:resource="https://example.org/monarch-stack-integration#ChannelWitness"/></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#ResonanceRecord"><mg:hasFormalModule rdf:resource="https://example.org/monarch-stack-integration#ConditionalRecovery"/></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#ResonanceRecord"><mg:hasFormalModule rdf:resource="https://example.org/monarch-stack-integration#PhotonResonance"/></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#ResonanceRecord"><mg:hasFormalModule rdf:resource="https://example.org/monarch-stack-integration#SpectralReconstruction"/></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#ResonanceRecord"><mg:hasFormalModule rdf:resource="https://example.org/monarch-stack-integration#Teleportation"/></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#ResonanceRecord"><mg:hasFormalModule rdf:resource="https://example.org/monarch-stack-integration#CalibrationIndependentReconstruction"/></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#ResonanceRecord"><mg:hasFormalModule rdf:resource="https://example.org/monarch-stack-integration#ConformalElimination"/></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#ResonanceRecord"><mg:hasFormalModule rdf:resource="https://example.org/monarch-stack-integration#DynamicResonanceRecord"/></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#ResonanceRecord"><mg:hasFormalModule rdf:resource="https://example.org/monarch-stack-integration#NoiseBoundedReconstruction"/></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#ResonanceRecord"><mg:hasFormalModule rdf:resource="https://example.org/monarch-stack-integration#SymmetryObservability"/></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#ResonanceRecord"><mg:hasFormalModule rdf:resource="https://example.org/monarch-stack-integration#TopologicalIdentifiability"/></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#ResonanceRecord"><mg:hasFormalModule rdf:resource="https://example.org/monarch-stack-integration#TopologicalReconstruction"/></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#shell1"><mg:hasFormalModule rdf:resource="https://example.org/monarch-stack-integration#GraphLaplacian"/></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#shell2"><mg:hasFormalModule rdf:resource="https://example.org/monarch-stack-integration#GraphLaplacian"/></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#shell3"><mg:hasFormalModule rdf:resource="https://example.org/monarch-stack-integration#GraphLaplacian"/></rdf:Description>
 </rdf:RDF>

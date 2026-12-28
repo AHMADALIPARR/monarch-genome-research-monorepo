@@ -95,8 +95,11 @@ DB ← {p‿b←𝕩 ⋄ ((b-1)-(p×p))+(b-1)×p×p}
 ! ((DB 0‿1)=0)
 ! ((Dphi 1‿2)=1)
 ! ((DB 1‿2)=1)
-! ((¯1×1)=¯1)
-! ((2×3)=6)
+hdiag ← (-(1×1×1))‿1
+! ((×´hdiag)<0)
+Escale ← {3+7×𝕩×𝕩}
+! (((Escale 2)-(Escale 0))=28)
+! (((Escale 2)-(Escale 0))÷2=14)
 •Out "PASS VacuumIdentifiability"
 
 # packages/monarch-nonlinear-solitons/agda/ValleyConstraintObstruction.agda
@@ -106,6 +109,8 @@ Pot4 ← {p‿b←𝕩 ⋄ gap←(b-1)-(p×p) ⋄ (p×p×((p×p)-1)×((p×p)-1))
 ! ((Pot4 1‿2)=0)
 ! ((Pot4 ¯1‿2)=0)
 ! ((Pot4 1‿1)>0)
+# At Phi=1/2, alpha=K_B=1 and gamma=0, the cleared valley constraint is nonzero.
+! (((1×1)+(2×0×1))≠0)
 •Out "PASS ValleyConstraintObstruction"
 
 # packages/monarch-quantum-invariants/agda/ChannelWitness.agda
