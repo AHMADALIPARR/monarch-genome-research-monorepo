@@ -1,0 +1,3 @@
+PREFIX mg: <https://example.org/monarch-stack-integration#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+SELECT ?mapping ?source ?target ?status WHERE { ?mapping a mg:MappingHypothesis ; mg:sourceClass ?source ; mg:targetClass ?target ; mg:evidenceStatus ?status . ?source a owl:Class . ?target a owl:Class . } ORDER BY ?mapping

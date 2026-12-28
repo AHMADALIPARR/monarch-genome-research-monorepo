@@ -1,0 +1,2 @@
+PREFIX mg: <https://example.org/monarch-stack-integration#>
+SELECT ?module WHERE { ?module a mg:FormalModule . FILTER NOT EXISTS { ?module mg:hasWitness ?w . ?w a mg:FiniteWitness ; mg:witnessScope ?scope . } }

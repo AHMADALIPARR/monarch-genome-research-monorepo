@@ -1,0 +1,2 @@
+PREFIX mg: <https://example.org/monarch-stack-integration#>
+SELECT ?module ?path ?blob ?witness ?scope ?status WHERE { ?module a mg:FormalModule ; mg:sourcePath ?path ; mg:gitBlob ?blob ; mg:hasWitness ?witness . ?witness mg:witnessScope ?scope ; mg:executionStatus ?status . } ORDER BY ?path

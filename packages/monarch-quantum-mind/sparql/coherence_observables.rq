@@ -1,0 +1,6 @@
+# SPDX-License-Identifier: LicenseRef-Sovereign-Leviathan-SL-AGPL3-001
+# Sovereign Leviathan node; see repository LICENSES covenant.
+PREFIX mg: <https://example.org/monarch-stack-integration#>
+PREFIX gc: <https://example.org/genome-cognition#>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+SELECT ?model ?module ?kernel ?scope ?status WHERE { ?model mg:modelLabel ?label ; mg:hasFormalModule ?module ; mg:evidenceStatus ?status . ?module mg:hasWitness ?w . ?w mg:kernelPath ?kernel ; mg:witnessScope ?scope . } ORDER BY ?model ?module
