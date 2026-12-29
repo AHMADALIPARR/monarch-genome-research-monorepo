@@ -28,3 +28,7 @@ construction, not a transcription of a Ramanujan theorem.
 
 The [theorem ledger](THEOREM-LEDGER.tsv) distinguishes checked Coq statements
 from sourced but unformalized research.
+
+## Finite factor-weight candidate
+
+[LogarithmicWeights.v](../LogarithmicWeights.v) and [scope and verification](../LOG-WEIGHTS.md) encode the finite additive-factor step of (3.3), the symmetry requirement of (3.4), and a divisor-supported n=9 expansion. These are integer-valued analogues pending native Coq compilation, not formalizations of the general real-logarithmic expansions.
