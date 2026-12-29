@@ -12,3 +12,5 @@ Load in a compatible Scheme implementation:
 ```
 
 The fixture preserves inclusive bounds, occupied dimensions, centroids, candidate rule/generation matches, signed entry/exit coordinates, net change, and exact rational planar reflection and rotation scores. The first record has dimensions 17×17, center (24,24), 4 entries and 64 exits. These are synthetic automaton observations, not biological measurements. Scheme execution and toroidal symmetry are not verified here. The original recording GIF is not included.
+
+See [Egyptian unit-fraction encoding](EGYPTIAN.md) for exact rational symmetry signatures.
