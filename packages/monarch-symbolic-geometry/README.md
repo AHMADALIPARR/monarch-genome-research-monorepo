@@ -225,3 +225,56 @@ preserve these channels. Coordinate translation does not erase polarity.
 
 Run `make check-symbolic-proofs` for the 24 additional printed
 assumption checks. The existing DMZ implementation is unchanged.
+
+### Integer partitions and mock theta series
+
+```text
+Existing QLAM polynomial kernel  +  sigma1 divisor kernel
+            |
+            +-- PartitionSeries: reciprocal Euler product / pentagonal table
+            |         |
+            |         +-- explicit partition enumeration
+            |         +-- 5, 7, 11 congruence checks
+            |
+            +-- MockTheta: f(q) / omega(q)
+            |         +-- Dyson rank parity / signed reconstruction
+            |         +-- independent odd-part two-color coefficient recursion
+            |
+            +-- PartitionTauBridge: P(q)^24 * Delta(q) = q
+```
+
+[PartitionSeries.v](proofs/PartitionSeries.v) implements
+`P(q) = product(1-q^m)^(-1), m >= 1` by degree-bounded products. A separate
+pentagonal evaluator implements Euler's recurrence, including the alternating
+pairs of generalized pentagonal offsets. Its recurrence holds for every
+index; its equality to the product is verified in degrees 0–64.
+The 5, 7 and 11 congruences are checked on all 28 relevant indices below 65,
+not proved globally. Independent explicit partition enumeration agrees
+in degrees 0–18.
+
+[MockTheta.v](proofs/MockTheta.v) computes the third-order series
+`f(q) = sum q^(n*n)/prod(1+q^j)^2` (j=1..n) and
+`omega(q) = sum q^(2*n*(n+1))/prod(1-q^(2*j+1))^2` (j=0..n)
+using exact signed integer coefficients through degree 64. The
+inverse-square coefficient recurrence is checked symbolically.
+The f(q) coefficients agree with even-minus-odd Dyson ranks in degrees
+0–18; the omega(q) coefficients agree with an independent two-color
+odd-part recursion through degree 64.
+
+For any finite partition list, its count P and signed rank balance F
+reconstruct the two rank populations by `2E=P+F` and `2O=P-F`.
+The rank-balance parity equals count parity. The computed f(q) and P(q)
+windows agree modulo 2 through degree 64, but at degree 2 their integer
+coefficients are −2 and +2. This is a second signed-information
+collision connecting to the Möbius F₂ layer.
+
+[PartitionTauBridge.v](proofs/PartitionTauBridge.v) verifies the
+reciprocal product through degree 64, the divisor-sum recurrence
+`n*p(n)=sum sigma1(k)*p(n-k)` for 1–64, and the product
+`Delta(q)*P(q)^24=q` in degrees 0–31 using the existing tau snapshot.
+The product and coefficient proofs are finite; no convergence,
+modularity, or mock modular transformation theorem is credited.
+
+Primary sources and exact verification scope are in
+[the source index](proofs/sources/SOURCE-INDEX.md).
+Run `make check-symbolic-proofs` for native Coq assumption checks.
