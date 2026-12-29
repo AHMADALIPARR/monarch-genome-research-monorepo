@@ -9,6 +9,7 @@ queries or validators; those checks do not validate the underlying claims.
 | --- | --- | --- | --- |
 | `genome-stack` | Runnable | [README](../packages/genome-stack/README_genome_graph_v8.md) | Ontology and SPARQL query CLI. |
 | `torus-chronology` | Runnable | [README](../packages/torus-chronology/README_monarch_torus_v4.md) | Synthetic trace and entropy calculations; not observations. |
+| `monarch-toroidal-cognition` | Runnable | [README](../packages/monarch-toroidal-cognition/README.md) | Pinned grid-cell replay, persistent features, and held-out path-lifting benchmark. |
 | `monarch-binary-invariant-demo` | Runnable | [README](../packages/monarch-binary-invariant-demo/README.md) | XOR proof, checked ELF bytes, and native instruction trace. |
 | `monarch-comparative-geometry` | Runnable | [README](../packages/monarch-comparative-geometry/README.md) | Diagonal metric algebra, Alloy fixtures, native encoding, and CBQN replay. |
 | `monarch-orch-or` | Runnable | [README](../packages/monarch-orch-or/README.md) | Agda mass-branch invariants and CBQN collapse-rate benchmark. |

@@ -137,3 +137,7 @@ bench-array-scouts:
 
 check-uiua-scouts:
 	RUBY="$(RUBY)" sh packages/monarch-fibonacci-entanglement/check-uiua.sh
+
+.PHONY: check-toroidal-cognition
+check-toroidal-cognition:
+	sh packages/monarch-toroidal-cognition/check.sh

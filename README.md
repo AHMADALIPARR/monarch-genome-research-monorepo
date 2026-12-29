@@ -10,7 +10,7 @@
 
 | Agda source modules | Packages | Finite lattice edges | Quantum-mind RDF triples |
 | ---: | ---: | ---: | ---: |
-| 31 | 22 | 144 | 198 |
+| 31 | 23 | 144 | 198 |
 
 The research stack combines safe Agda models, native array computation, independently checked references and queryable provenance. GQC (Geometric Quantum Cognition), CWP (Cognitive Warp Pockets), and TRC (total resonance sum of a photon) are research concepts; the formal results concern specified abstract systems, not demonstrated biological or gravitational mechanisms.
 
@@ -65,6 +65,10 @@ Native CBQN and Uiua generate Fibonacci words and evaluate finite quantum-state 
 | [Integrated stack](packages/monarch-stack-integration/README.md) | Pinned Agda/CBQN witnesses, RDF/XML, Turtle, SPARQL |
 
 The genome graph distinguishes biological entities, mathematical models and unverified mapping hypotheses. Posner clusters are not gene products; the lattice and field fixtures are synthetic.
+
+## Grid-cell topology and trajectory replay
+
+[Biological replay](packages/monarch-toroidal-cognition/README.md) uses public rat grid-cell recordings, not synthetic trajectories. Native C++ bins spikes, Ripser measures persistent features, and CBQN wraps phase increments for a held-out path-lifting test.
 
 ## Torus chronology
 
