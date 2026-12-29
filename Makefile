@@ -148,3 +148,8 @@ check-symbolic-geometry:
 
 bench-symbolic-geometry:
 	sh packages/monarch-symbolic-geometry/array-kernels/bench.sh
+
+.PHONY: check-symbolic-rupture
+check-symbolic-rupture:
+	sh packages/monarch-symbolic-geometry/array-kernels/check-rupture.sh
+	sh packages/monarch-symbolic-geometry/proofs/check.sh

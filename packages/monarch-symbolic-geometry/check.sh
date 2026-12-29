@@ -27,6 +27,7 @@ echo 'PASS VM CLI: output, trace identity, malformed input'
 "${SWIPL:-swipl}" -q -s "$p/relations/check.pl" -g run_tests -t halt -- "$p/metadata"
 
 sh "$p/array-kernels/check.sh"
+sh "$p/array-kernels/check-rupture.sh"
 "${JULIA:-julia}" --startup-file=no "$p/statistics/runtests.jl"
 "${JULIA:-julia}" --startup-file=no "$p/topology/runtests.jl"
 "${JULIA:-julia}" --startup-file=no "$p/../monarch-toroidal-cognition/calibration/runtests.jl"

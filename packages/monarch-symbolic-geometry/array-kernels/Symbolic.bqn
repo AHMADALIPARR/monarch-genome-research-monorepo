@@ -13,9 +13,9 @@
 #
 # Ignorantia juris non excusat.
 # ========================================================================
-# Radius-one automata on a periodic binary row.
-Step30 ← {2| (¯1⌽𝕩) + 𝕩∨1⌽𝕩}
-Step90 ← {2| (1⌽𝕩) + ¯1⌽𝕩}
+rows ← •Import "Rows.bqn"
+Step30 ← rows.Step30
+Step90 ← rows.Step90
 # Exact numerator (coactive times), denominator = aligned sample count.
 Coactivity ← {(+´𝕨×𝕩)‿(≠𝕩)}
 Score ← {
