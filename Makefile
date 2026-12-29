@@ -148,3 +148,24 @@ check-symbolic-geometry:
 
 bench-symbolic-geometry:
 	sh packages/monarch-symbolic-geometry/array-kernels/bench.sh
+
+.PHONY: check-symbolic-rupture
+check-symbolic-rupture:
+	sh packages/monarch-symbolic-geometry/array-kernels/check-rupture.sh
+	sh packages/monarch-symbolic-geometry/proofs/check.sh
+
+GUILE ?= guile
+.PHONY: check-symbolic-rupture-scheme
+check-symbolic-rupture-scheme:
+	cd packages/monarch-symbolic-geometry/rupture && "$(GUILE)" --no-auto-compile -s check-egyptian.scm
+	cd packages/monarch-symbolic-geometry/rupture && "$(GUILE)" --no-auto-compile -s check-canonicalize.scm
+
+.PHONY: analyze-symbolic-alphabet check-symbolic-alphabet
+analyze-symbolic-alphabet:
+	@cd packages/monarch-symbolic-geometry/rupture && "$(GUILE)" -s discover-alphabet.scm
+
+check-symbolic-alphabet:
+	@set -eu; tmp=$$(mktemp); trap 'rm -f "$$tmp"' 0; \
+	  cd packages/monarch-symbolic-geometry/rupture; \
+	  "$(GUILE)" -s discover-alphabet.scm > "$$tmp"; \
+	  diff -u alphabet.expected.sexp "$$tmp"; cat "$$tmp"

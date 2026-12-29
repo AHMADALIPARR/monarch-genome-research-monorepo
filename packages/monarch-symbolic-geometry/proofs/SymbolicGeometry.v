@@ -229,3 +229,33 @@ Print Assumptions boundary_endpoint_separation.
 Print Assumptions run_trace_consistency.
 Print Assumptions trace_is_functional.
 Print Assumptions bounded_trace_deterministic.
+
+(* Each observation is (before, after); the list enumerates a fixed lattice. *)
+Definition entered (before after : bool) := andb (negb before) after.
+Definition exited (before after : bool) := andb before (negb after).
+
+Theorem rupture_partition : forall a b,
+  xorb a b = orb (entered a b) (exited a b).
+Proof. now destruct a, b. Qed.
+
+Theorem rupture_disjoint : forall a b,
+  andb (entered a b) (exited a b) = false.
+Proof. now destruct a, b. Qed.
+
+Definition indicator (b : bool) : Z := if b then 1 else 0.
+Definition pop (p : bool * bool -> bool) (xs : list (bool * bool)) :=
+  fold_right (fun x z => indicator (p x) + z) 0 xs.
+
+Theorem rupture_population_balance : forall xs,
+  pop snd xs - pop fst xs =
+    pop (fun x => entered (fst x) (snd x)) xs -
+    pop (fun x => exited (fst x) (snd x)) xs.
+Proof.
+  intros xs; induction xs as [|[a b] xs IH]; [reflexivity|].
+  unfold pop in *; cbn [fold_right fst snd].
+  destruct a, b; cbn [entered exited indicator andb negb]; lia.
+Qed.
+
+Print Assumptions rupture_partition.
+Print Assumptions rupture_disjoint.
+Print Assumptions rupture_population_balance.

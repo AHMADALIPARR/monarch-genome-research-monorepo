@@ -80,6 +80,45 @@ below. Neither target downloads data or installs dependencies.
 - [Deterministic SVG generator](geometry/render.rb)
 - [Coq definitions and assumptions](proofs/SymbolicGeometry.v)
 - [Array benchmark](array-kernels/BENCHMARKS.md)
+- [Scheme rupture fixtures and layout checks](rupture/README.md)
+
+## Composable 2D instructions
+
+The Rule 30 and Rule 90 X/Y instructions transform a nonempty Boolean
+matrix without changing its shape. X moves along columns and Y along rows,
+with periodic wrap on the chosen axis. Rule 30 is `L XOR (C OR R)`;
+Rule 90 is `L XOR R`. Cross-axis composition defines a derived 2D automaton,
+not a new interpretation of either 1D rule.
+
+```text
+before -> STEP30X -> STEP90Y -> after
+   |                            |
+   +--------- RUPTURE ----------+
+          changed, entry, exit -> NB-N022
+```
+
+`RUPTURE(before, after)` compares matching Boolean matrices. The masks are
+`before XOR after`, `NOT before AND after`, and `before AND NOT after`.
+Over one interval of duration `dt > 0` seconds, NB-N022 is
+`(sum(entry) - sum(exit)) / dt`. This array operation is separate from the
+historical METAMINE `M` opcode; it does not change the spatial VM.
+
+The 5×5 fixture starts with live cells at zero-based `(1,0)` and `(3,1)`.
+The two compositions produce opposite values at `(2,0)`:
+
+```text
+Composition       Cell (2,0)  Changed  Entry  Exit  Net
+----------------  ----------  -------  -----  ----  ---
+30X then 90Y           0         10       8     2    +6
+90Y then 30X           1         11       9     2    +7
+```
+
+Run `make check-symbolic-rupture` for exact C/CBQN/Uiua comparison and Coq
+partition, disjointness and population-balance proofs. Run
+`make check-symbolic-rupture APL=apl` to include GNU APL. The fixture
+compares 300 cell values, including all four single steps and both complete
+rupture records. The Coq laws apply to finite paired observations; they do
+not certify the runtime implementations.
 
 ## Toroidal measurements
 
