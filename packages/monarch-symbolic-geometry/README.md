@@ -278,3 +278,33 @@ modularity, or mock modular transformation theorem is credited.
 Primary sources and exact verification scope are in
 [the source index](proofs/sources/SOURCE-INDEX.md).
 Run `make check-symbolic-proofs` for native Coq assumption checks.
+
+### Mod-4 congruence and exact residual
+
+[MockThetaCongruence.v](proofs/MockThetaCongruence.v) proves an all-degree
+coefficientwise congruence, distinct from the finite window checks.
+For multiplicity k, the positive inverse-square coefficient is k+1
+and the signed coefficient is (-1)^k(k+1). Their difference is zero
+for even k and 2(k+1), a multiple of four, for odd k. Induction over
+the factors and each finite coefficient sum proves that the positive
+Durfee expression P_D and f(q) are congruent modulo four at every degree.
+The positive Durfee expression is the classical partition generating
+function. The classical Euler/Durfee equivalence is cited rather than
+introduced as a Coq axiom; equality with the existing sparse product
+and mock theta kernels is checked independently in degrees 0–64.
+
+```text
+degree            0   1   2   3   4   5   6
+P_D               1   1   2   3   5   7  11
+f                 1   1  -2   3  -3   3  -5
+D=(P_D-f)/4       0   0   1   0   2   1   4
+```
+
+The residual is integral at every degree, with exact round-trip
+`P_D=f+4D`, `f=P_D-4D`. Neither the shared residue nor the relative
+residual alone identifies the absolute pair: (2,−2) and (6,2) yield
+the same record (2,1). Adding the quotient of f fixes that ambiguity.
+The modulus-eight counterexample at degree two separates 2 from −2.
+Through degree 18, `2D` agrees with the independently enumerated
+odd-rank population. The tau-reciprocal computation remains a bounded
+identity; its general formal-series proof is not part of this module.

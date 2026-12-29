@@ -21,7 +21,7 @@ compiler=${COQC:-coqc}
 work=$(mktemp -d)
 trap 'rm -rf "$work"' EXIT HUP INT TERM
 "$compiler" --version
-for module in SymbolicGeometry RamanujanSums ToroidalCorrelation LogarithmicWeights QLAMBoundedTau TauRecurrence MobiusSigned PartitionSeries MockTheta PartitionTauBridge; do
+for module in SymbolicGeometry RamanujanSums ToroidalCorrelation LogarithmicWeights QLAMBoundedTau TauRecurrence MobiusSigned PartitionSeries MockTheta PartitionTauBridge MockThetaCongruence; do
     source_file="$root/$module.v"
     if grep -En '(^|[[:space:]])(Admitted|admit|Axiom|Axioms)([[:space:].]|$)' "$source_file"; then
         echo "unexpected incomplete proof or axiom declaration in $module" >&2

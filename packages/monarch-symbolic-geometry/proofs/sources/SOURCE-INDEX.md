@@ -79,3 +79,18 @@ congruences, partition-rank series identities, and the tau bridge are
 verified only in the explicitly recorded coefficient windows. No global
 Euler product theorem, general congruence proof, or mock modular-form
 transformation theorem is claimed.
+
+## Durfee-square coefficient congruence
+
+The positive inverse-square Durfee series is the classical partition
+generating function (see [Durfee square dissection, Ken Ono's notes](https://swc-math.github.io/aws/2013/2013OnoNotes.pdf),
+p. 4, and [Ramanujan's Theta Functions and Parity of Parts and Cranks of
+Partitions, equation (2.39)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10462540/pdf/)).
+The negative choice of square-denominator sign is f(q) as in BO2006.
+[MockThetaCongruence.v](../MockThetaCongruence.v) proves the mod-4 and
+mod-2 congruences for every index of the two explicitly defined Durfee
+coefficient series, via multiplication and addition preserving divisibility
+by four. No axiom is introduced for the classical Euler/Durfee identity;
+its equality to the existing executable partition product is separately
+checked through degree 64. The previously checked tau product remains
+bounded at degree 31.

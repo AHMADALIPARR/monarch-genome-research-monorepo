@@ -24,3 +24,9 @@ MOCK-RANK	MONARCH	exact finite population/balance decoder	coq_checked	MockTheta.
 MOCK-OMEGA	IRR2014	omega(q); degrees 0..64	coq_checked_window	MockTheta.v:omega_snapshot_exact,omega_reference_window
 PART-TAU	DLMF-PART	reciprocal Euler product; tau product below 32	coq_checked_window	PartitionTauBridge.v:partition_reciprocal_window,partition_tau_product_window
 PART-SIGMA	MONARCH	partition divisor recurrence; degrees 1..64	coq_checked_window	PartitionTauBridge.v:partition_divisor_recurrence_window
+DURFEE-MOD4	MONARCH	all-degree positive vs negative inverse-square Durfee series	coq_checked	MockThetaCongruence.v:mock_partition_mod4,mock_partition_mod2
+DURFEE-LIFT	MONARCH	integral residual and bidirectional reconstruction	coq_checked	MockThetaCongruence.v:mock_residual_integral,mock_residual_roundtrip
+DURFEE-MOD8	MONARCH	degree-two negative control	coq_checked	MockThetaCongruence.v:mock_partition_mod8_counterexample
+DURFEE-RECORD	MONARCH	relative record collision and absolute quotient decoder	coq_checked	MockThetaCongruence.v:residual_record_collision,residue_quotient_roundtrip
+DURFEE-PARITY	MONARCH	Durfee series vs existing sparse kernels; degrees 0..64	coq_checked_window	MockThetaCongruence.v:durfee_partition_window,durfee_mock_f_window
+DURFEE-RANK	MONARCH	residual vs half odd-rank count; degrees 0..18	coq_checked_window	MockThetaCongruence.v:residual_rank_window
