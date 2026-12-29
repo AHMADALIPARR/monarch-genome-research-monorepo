@@ -1,0 +1,18 @@
+Glyph	Name	Description
+0	VOID	No operation
+1	SEED	Push cell resonance
+2	DROP	Pop stack
+3	FUSE	Addition
+4	CUT	Subtraction
+5	FORGE	Multiplication
+6	ECHO	Output
+7	LISTEN	Input
+8	GATE	Spatial jump
+M	RUPTURE	Conditional neighborhood operation
+Ω	SEAL	Halt
+☉	ORIGIN	Starting point
+◇	CUBE	Geometric marker
+△	TRIANGLE	Geometric marker
+⬡	HEXAGON	Geometric marker
+⌹	PENTACLE	Geometric marker
+○	CIRCLE	Geometric marker

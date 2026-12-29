@@ -1,0 +1,9 @@
+Operator	Formula / Definition	NB-ID
+SYMBOL_RESONANCE	Co-activity fraction over T_total	NB-N001
+SYMBOL_DRIFT	Cosine distance between context vectors at t_1 vs t_2	NB-N016
+SYMBOL_INVERSION	4-condition operational definition	NB-N008
+SYMBOL_RECURSION	Transformation tree via TRANSFORMS edges	NB-N007
+SYMBOL_ENTROPY	H(t) = -Σ p(n,t) log p(n,t)	NB-N019
+SYMBOL_ATTRACTOR	3-criterion formal definition	NB-N017
+SYMBOL_BOUNDARY	∂A — frontier of symbol cluster	NB-N019
+NET_RATE	ENTRY_RATE - EXIT_RATE; tests H_COLLAPSE	NB-N022

@@ -1,0 +1,7 @@
+research_batch: "01"
+research_domain: symbolic_geometry
+project: MONARCH
+component: symbolic-geometry-engine
+operator_namespace: NB
+novelty_status: candidate_unverified
+validation_status: pending_empirical_validation

@@ -141,3 +141,10 @@ check-uiua-scouts:
 .PHONY: check-toroidal-cognition
 check-toroidal-cognition:
 	sh packages/monarch-toroidal-cognition/check.sh
+
+.PHONY: check-symbolic-geometry bench-symbolic-geometry
+check-symbolic-geometry:
+	sh packages/monarch-symbolic-geometry/check.sh
+
+bench-symbolic-geometry:
+	sh packages/monarch-symbolic-geometry/array-kernels/bench.sh
