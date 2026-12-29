@@ -10,7 +10,7 @@
 
 | Agda source modules | Packages | Finite lattice edges | Quantum-mind RDF triples |
 | ---: | ---: | ---: | ---: |
-| 31 | 23 | 144 | 198 |
+| 31 | 24 | 144 | 198 |
 
 The research stack combines safe Agda models, native array computation, independently checked references and queryable provenance. GQC (Geometric Quantum Cognition), CWP (Cognitive Warp Pockets), and TRC (total resonance sum of a photon) are research concepts; the formal results concern specified abstract systems, not demonstrated biological or gravitational mechanisms.
 
@@ -50,6 +50,20 @@ Native CBQN and Uiua generate Fibonacci words and evaluate finite quantum-state 
 | Hidden modes and differential probes | [SymmetryObservability](packages/monarch-topological-vortex/agda/SymmetryObservability.agda) |
 | Noise and calibration independence | [CalibrationIndependentReconstruction](packages/monarch-topological-vortex/agda/CalibrationIndependentReconstruction.agda) |
 | Fixed geometry vs. quantum channel | [GeometryChannel](packages/monarch-quantum-mind/agda/GeometryChannel.agda) |
+
+## Symbolic geometry
+
+![Deterministic constructions: Seed and Flower of Life, Metatron graph, Vesica Piscis, Sierpinski gasket and a periodic square lattice](packages/monarch-symbolic-geometry/geometry/constructions.svg)
+
+Coordinate-generated constructions. The symbolic VM traces moves on square, hexagonal, periodic and explicit graphs; geometry and activation measurements are distinct.
+On the 16,764,928-update periodic array fixture, median wall time was 15.447 ms (CBQN), 22.331 ms (C), and 240.063 ms (Uiua), including process startup. [Method, peak RSS and exact checksums](packages/monarch-symbolic-geometry/array-kernels/BENCHMARKS.md).
+
+[Engine and original NB registry](packages/monarch-symbolic-geometry/README.md) · [Validation protocols](packages/monarch-symbolic-geometry/statistics/README.md)
+
+```sh
+make check-symbolic-geometry
+make bench-symbolic-geometry
+```
 
 ## Lattice geometry / quantum substrates
 

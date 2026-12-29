@@ -1,0 +1,6 @@
+Hypothesis	Prediction	Falsification
+H_COLLAPSE	NET_RATE sharply negative in final 10% of T_total	NET_RATE not significantly negative in final 10%
+H_PRECURSOR	Certain symbols over-represented before interruption events	No symbol elevated in precursor windows
+H_BURST	High-centrality figures have bursty recurrence (IRI_CV > 1)	No significant IRI_CV difference by centrality
+H_ENTROPY	H(t) higher during vision sequences than transitions	No correlation between H(t) and narrative mode
+H_NONDET	F is non-deterministic (same symbol input → different transitions)	F is deterministic for all observed pairs
