@@ -158,4 +158,4 @@ GUILE ?= guile
 .PHONY: check-symbolic-rupture-scheme
 check-symbolic-rupture-scheme:
 	cd packages/monarch-symbolic-geometry/rupture && "$(GUILE)" --no-auto-compile -s check-egyptian.scm
-	cd packages/monarch-symbolic-geometry/rupture && "$(GUILE)" --no-auto-compile -s check-layout-signature.scm
+	cd packages/monarch-symbolic-geometry/rupture && "$(GUILE)" --no-auto-compile -s check-canonicalize.scm

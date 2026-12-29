@@ -33,3 +33,29 @@ Edges are undirected and use four-neighbor adjacency. The ordinary coordinate
 bounds do not change when the topology changes: it is the neighbor relation
 that makes the corners a wrapped 2×2 block. Neither the fraction nor the
 topology assigns executable meaning; the fixture retains `unassigned`.
+
+## Geometric equivalence
+
+`canonicalize.scm` provides the Scheme implementations of
+`SYMBOL_CANONICALIZE` and `SYMBOL_EQUIVALENCE`. A geometric key is tagged
+with its board dimensions, topology, and policy:
+
+- `absolute` retains the original coordinates.
+- `translation` normalizes the minimum coordinates on a bounded board.
+  On a torus it computes the lexicographically least ordered site list
+  among translations that move an occupied site to the origin.
+- `dihedral` also compares the four rotations and four reflections of
+  a square. Rectangular boards reject this policy rather than folding
+  cells under an invalid quarter turn.
+
+The operators accept `(x y tag)` triples with distinct in-domain sites and
+tags +1 and −1 for entry and exit. They never erase polarity. Load
+`monarch_symmetry.scm` before `canonicalize.scm`. These are geometric
+keys, not canonical registry IDs or semantic instructions. The original
+coordinates and exact arithmetic signature remain separate records.
+
+On a 9×9 torus the four corners become the central fixture under the shift
+`(+4,+4)` modulo 9. On a bounded board the two configurations remain
+distinct even under the dihedral policy. Equal component and edge counts
+alone do not imply geometric equivalence: two isolated sites two steps
+apart have the same graph summary as two isolated sites three steps apart.
