@@ -10,3 +10,8 @@ LOGEXP9	R1918	section 3; divisor-supported n=9 analogue	coq_checked	LogarithmicW
 LOGNEG	MONARCH	asymmetric factor counterexample	coq_checked	LogarithmicWeights.v:asymmetric_half_weight_counterexample
 TAU32	QLAM-KRONOS	truncated Euler product; 1 <= n < 32	coq_checked	QLAMBoundedTau.v:tau_nonzero_below_bound
 TAUREC32	MONARCH	coefficient residual; 2 <= n < 32	coq_checked	TauRecurrence.v:tau_recurrence_below_bound
+MOBIUS-BITS	MONARCH	prime-exponent encoding and ternary reconstruction	coq_checked	MobiusSigned.v:mobius_signed_encode,mobius_channel_decode
+MOBIUS-COLLISION	MONARCH	integer sign and magnitude loss	coq_checked	MobiusSigned.v:mobius_sign_collision,magnitude_collision
+MOBIUS-F2	MONARCH	divisor-zeta two-sided inverse over F2	coq_checked	MobiusSigned.v:mobius_f2_inversion,mobius_f2_right_inverse
+MOBIUS-PROJECTION	MONARCH	integer divisor sum reduction commutes; projected inversion	coq_checked	MobiusSigned.v:zeta_projection_commutes,projected_integer_inversion
+MOBIUS-GEOMETRY	MONARCH	entry/exit and toroidal signed-site preservation	coq_checked	MobiusSigned.v:rupture_signed_channels,signed_geometry_roundtrip

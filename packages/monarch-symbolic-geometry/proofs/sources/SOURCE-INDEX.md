@@ -40,3 +40,16 @@ is the source of `QLAMBoundedTau.v`. The sparse integer polynomial code,
 truncated Euler product, evaluator, and finite proofs are preserved.
 The unrestricted Lehmer wrapper is omitted. Neither the second DebtLoop
 module nor the Ising floor-log module is imported.
+
+## Signed Möbius arithmetic and binary inversion
+
+[MobiusSigned.v](../MobiusSigned.v) uses the prime-power definition of
+the number-theoretic Möbius function on exponent vectors, distinct from
+the divisor-zeta transform on functions. Its binary inverse is a
+direct recursive inversion on the proper-divisor order; every recursive
+argument is strictly smaller than the current positive integer. The
+two-sided inverse and commutation with integer parity are unrestricted
+in the index. The exponent evaluator assumes a supplied factorization
+over distinct primes; it is not a verified integer factorizer. This
+construction is independent of the QLAM DMZ implementation and does
+not establish a general Ramanujan or prime-counting conjecture.
