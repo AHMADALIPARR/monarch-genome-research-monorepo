@@ -169,3 +169,7 @@ check-symbolic-alphabet:
 	  cd packages/monarch-symbolic-geometry/rupture; \
 	  "$(GUILE)" -s discover-alphabet.scm > "$$tmp"; \
 	  diff -u alphabet.expected.sexp "$$tmp"; cat "$$tmp"
+
+.PHONY: check-symbolic-proofs
+check-symbolic-proofs:
+	sh packages/monarch-symbolic-geometry/proofs/check.sh

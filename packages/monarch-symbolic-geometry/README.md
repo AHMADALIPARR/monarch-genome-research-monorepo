@@ -137,3 +137,31 @@ entropy bounds, or correspondence to the C++ interpreter. Tests here are
 synthetic. The separate [biological grid-cell package](../monarch-toroidal-cognition/README.md)
 retains its recording provenance and measured trajectory baseline. No narrative
 or biological hypothesis is validated by these synthetic trials.
+
+## Exact periodic signatures
+
+[RamanujanSums.v](proofs/RamanujanSums.v) formalizes a finite
+divisor-weighted integer kernel. See [DLMF §27.10.5](https://dlmf.nist.gov/27.10.E5)
+for the Möbius divisor formula from
+[Ramanujan's 1918 paper](https://ramanujan.sirinudi.org/Volumes/published/ram21.pdf).
+Coq checks periodicity when the table divisors divide the proposed period
+and checks evenness for all nonzero table divisors. For modulus 9 the
+nonzero rows are `(3,-3)` and `(9,9)`; the exact residue sequence is
+`[6, 0, 0, -3, 0, 0, -3, 0, 0]`. This does not implement a general
+Möbius coefficient generator or prove the complex-exponential formula.
+
+The signed projection pairs each coordinate on a lattice axis with a weight.
+Wrapping any coordinate modulo 9 preserves the response. Translating all
+coordinates shifts the response phase by the same amount.
+A score at a fixed phase is not generally translation-invariant. The
+negative control uses trains at `{0,3,6}` and `{1,4,7}`: both yield zero
+at all nine phases, even though their occupied sites differ. One modulus
+does not identify every periodic structure. No signature analysis of the
+recorded GIF or biological data is claimed.
+
+Run `make check-symbolic-proofs` to compile both Coq modules and check
+the printed assumptions. The logarithmic layer is separate: for the
+exact fixture density `4/81`, the self-information of a green hit is
+`-ln(4/81) = 4 ln 3 - 2 ln 2`, about `3.00815` nats. This is not the
+entropy of the full two-color distribution or a geometry identifier.
+Log approximation bounds and theta functions are not formalized here.
