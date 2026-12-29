@@ -1,0 +1,7 @@
+(source signed-masks 33 runs 282 frames 428)
+(bounded absolute classes 33 frames 428 transition-steps 427 self-steps 146 distinct-edges 127 leaders-id-frames-first-source-frame ((8 33 12) (1 22 0) (14 22 99)))
+(bounded translation classes 33 frames 428 transition-steps 427 self-steps 146 distinct-edges 127 leaders-id-frames-first-source-frame ((8 33 12) (1 22 0) (14 22 99)))
+(bounded dihedral classes 33 frames 428 transition-steps 427 self-steps 146 distinct-edges 127 leaders-id-frames-first-source-frame ((8 33 12) (1 22 0) (14 22 99)))
+(toroidal translation classes 33 frames 428 transition-steps 427 self-steps 146 distinct-edges 127 leaders-id-frames-first-source-frame ((8 33 12) (1 22 0) (14 22 99)))
+(toroidal dihedral classes 33 frames 428 transition-steps 427 self-steps 146 distinct-edges 127 leaders-id-frames-first-source-frame ((8 33 12) (1 22 0) (14 22 99)))
+(direct-orbit-equal-tally-pairs-checked 7)

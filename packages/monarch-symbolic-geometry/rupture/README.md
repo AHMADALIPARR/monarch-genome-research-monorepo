@@ -59,3 +59,27 @@ On a 9×9 torus the four corners become the central fixture under the shift
 distinct even under the dihedral policy. Equal component and edge counts
 alone do not imply geometric equivalence: two isolated sites two steps
 apart have the same graph summary as two isolated sites three steps apart.
+
+## Recorded alphabet discovery
+
+`make analyze-symbolic-alphabet` groups the recorded signed masks with the
+existing canonicalizer. `make check-symbolic-alphabet` compares the output
+to [the reference report](alphabet.expected.sexp). For full output, run
+`guile -s discover-alphabet.scm --registry` from this directory. It emits
+the observation-to-class map, tagged canonical coordinates, exact occupied
+density and its Egyptian encoding (including any retained remainder), and
+weighted directed transition edges. Class numbers are assigned by first
+occurrence within each policy; the canonical key, not the local number,
+identifies geometry. The source frame range points back to the original
+signed coordinates. Semantics remains `unassigned`.
+
+All five measured policies retained **33 classes**. In this corpus there
+were no merges from allowing translations, rotations and reflections, even
+with wraparound. The direct toroidal orbit check independently compares
+every pair with equal entry and exit tallies; unequal tallies cannot match
+under these sign-preserving transformations.
+
+Recurrence counts source frames, not compressed runs or GIF delays. The
+428 source frames occupy 282 consecutive runs and yield 427 adjacent-frame
+transitions, including 146 self-steps. These are observed transitions,
+not inferred instructions or a transformation composition law.

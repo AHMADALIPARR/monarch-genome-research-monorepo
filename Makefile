@@ -159,3 +159,13 @@ GUILE ?= guile
 check-symbolic-rupture-scheme:
 	cd packages/monarch-symbolic-geometry/rupture && "$(GUILE)" --no-auto-compile -s check-egyptian.scm
 	cd packages/monarch-symbolic-geometry/rupture && "$(GUILE)" --no-auto-compile -s check-canonicalize.scm
+
+.PHONY: analyze-symbolic-alphabet check-symbolic-alphabet
+analyze-symbolic-alphabet:
+	@cd packages/monarch-symbolic-geometry/rupture && "$(GUILE)" -s discover-alphabet.scm
+
+check-symbolic-alphabet:
+	@set -eu; tmp=$$(mktemp); trap 'rm -f "$$tmp"' 0; \
+	  cd packages/monarch-symbolic-geometry/rupture; \
+	  "$(GUILE)" -s discover-alphabet.scm > "$$tmp"; \
+	  diff -u alphabet.expected.sexp "$$tmp"; cat "$$tmp"
