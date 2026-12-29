@@ -159,9 +159,20 @@ at all nine phases, even though their occupied sites differ. One modulus
 does not identify every periodic structure. No signature analysis of the
 recorded GIF or biological data is claimed.
 
-Run `make check-symbolic-proofs` to compile both Coq modules and check
+Run `make check-symbolic-proofs` to compile the Coq geometry modules and check
 the printed assumptions. The logarithmic layer is separate: for the
 exact fixture density `4/81`, the self-information of a green hit is
 `-ln(4/81) = 4 ln 3 - 2 ln 2`, about `3.00815` nats. This is not the
 entropy of the full two-color distribution or a geometry identifier.
 Log approximation bounds and theta functions are not formalized here.
+
+[Source index and theorem provenance](proofs/sources/SOURCE-INDEX.md) track
+the original logarithmic divisor identities separately from the new
+[ToroidalCorrelation.v](proofs/ToroidalCorrelation.v) construction.
+Monarch sums the signed pair weights against
+`c9(x1-x2) * c9(y1-y2)` over the ordered pair list. Moving both input
+patterns together on the torus leaves the cross-score unchanged.
+The 9×9 corner and center fixtures both have autocorrelation score 144.
+A simultaneous global polarity reversal also leaves the score unchanged:
+the product of two weights cannot distinguish reversing both signs.
+Keep the signed canonical key when polarity matters.
