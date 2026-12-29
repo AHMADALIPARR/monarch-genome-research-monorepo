@@ -77,8 +77,9 @@ Proof.
     assert (E : L u + L v = L n) by (apply H; left; reflexivity).
     assert (Ht : forall x y, In (x,y) rs -> L x + L y = L n).
     { intros x y Hin. apply H. right. exact Hin. }
-    rewrite <- (IH F L n Ht).
-    rewrite <- E. ring.
+    assert (Head : F u v * L u + F u v * L v = L n * F u v).
+    { rewrite <- E. ring. }
+    pose proof (IH F L n Ht) as Tail. nia.
 Qed.
 
 (* For the half-weight reduction, both swap closure (including

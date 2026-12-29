@@ -27,13 +27,13 @@ Run from the repository root:
     sh packages/monarch-symbolic-geometry/proofs/check-log-weights.sh
 
 The script uses native coqc, stages files in a temporary directory and
-requires every printed assumption report to be closed. It is deliberately
-separate from the existing checked gate until this candidate is compiled
-on the pinned Coq 8.20.1 runtime.
+requires every printed assumption report to be closed. The module also
+runs in the repository-wide symbolic proof gate.
 
 Independent integer arithmetic checks in the authoring environment:
 13122 identities over F(1,9), F(3,3), F(9,1), L(3) in [-4,4];
 729 symmetric fixtures; 5184 asymmetric fixtures with unequal weights.
 These are arithmetic checks, not Coq compilation or proof credit.
 
-The six printed theorem candidates remain pending native compilation.
+Coq 8.20.1 compiled the exact module and reported all six theorem assumptions
+closed under the global context.

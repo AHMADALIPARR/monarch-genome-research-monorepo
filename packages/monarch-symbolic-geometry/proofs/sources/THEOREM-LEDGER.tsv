@@ -4,7 +4,7 @@ LOGWEIGHTS	R1918	section 3; eqs 3.3 and 3.4	sourced_unformalized	none
 LOGSIGMA	R1918	section 5; eqs 5.3 and 5.7	sourced_unformalized	none
 CORR9	MONARCH	relative signed pair score	coq_checked	ToroidalCorrelation.v:correlation9_toroidal_translation
 POLARITY	MONARCH	joint global sign flip	coq_checked	ToroidalCorrelation.v:correlation9_global_polarity_collision
-LOGFACTOR	R1918	section 3; finite additive factor analogue	coq_candidate_uncompiled	LogarithmicWeights.v:factor_log_total
-LOGSYMMETRY	R1918	section 3; symmetry prerequisite	coq_candidate_uncompiled	LogarithmicWeights.v:factor_log_double
-LOGEXP9	R1918	section 3; divisor-supported n=9 analogue	coq_candidate_uncompiled	LogarithmicWeights.v:log_factor_expansion9
-LOGNEG	MONARCH	asymmetric factor counterexample	coq_candidate_uncompiled	LogarithmicWeights.v:asymmetric_half_weight_counterexample
+LOGFACTOR	R1918	section 3; finite additive factor analogue	coq_checked	LogarithmicWeights.v:factor_log_total
+LOGSYMMETRY	R1918	section 3; symmetry prerequisite	coq_checked	LogarithmicWeights.v:factor_log_double
+LOGEXP9	R1918	section 3; divisor-supported n=9 analogue	coq_checked	LogarithmicWeights.v:log_factor_expansion9
+LOGNEG	MONARCH	asymmetric factor counterexample	coq_checked	LogarithmicWeights.v:asymmetric_half_weight_counterexample
