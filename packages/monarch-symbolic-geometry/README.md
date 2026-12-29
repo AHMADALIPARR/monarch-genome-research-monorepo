@@ -80,6 +80,7 @@ below. Neither target downloads data or installs dependencies.
 - [Deterministic SVG generator](geometry/render.rb)
 - [Coq definitions and assumptions](proofs/SymbolicGeometry.v)
 - [Array benchmark](array-kernels/BENCHMARKS.md)
+- [Scheme rupture fixtures and layout checks](rupture/README.md)
 
 ## Composable 2D instructions
 

@@ -20,3 +20,7 @@ Examples: 2/5 -> (3 15); 3/7 -> (3 11 231) greedy or (4 7 28) Rhind-composed. Th
 ```
 
 Independent BigInt rational reference check: 49 historical rows, 7896 stored scores, 15792 round trips across both policies, 72 bounded results, 116 historical/composed policy hits. All exact round trips passed, including any preserved remainder. This was not a Scheme runtime test. The Scheme test driver is included for execution in Guile with exact rational support. No new biological or historical inference is made.
+
+GNU Guile 3.0.10 also passed all 15,850 checks in `check-egyptian.scm`.
+Run both Scheme fixtures from the repository root with
+`make check-symbolic-rupture-scheme`.
