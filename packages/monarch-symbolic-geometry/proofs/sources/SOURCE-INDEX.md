@@ -32,3 +32,11 @@ from sourced but unformalized research.
 ## Checked finite factor weights
 
 [LogarithmicWeights.v](../LogarithmicWeights.v) and [scope and verification](../LOG-WEIGHTS.md) encode the finite additive-factor step of (3.3), the symmetry requirement of (3.4), and a divisor-supported n=9 expansion. These are integer-valued analogues checked by Coq 8.20.1, not formalizations of the general real-logarithmic expansions.
+
+## QLAM reuse: bounded tau
+
+[QLAM's Kronos DebtLoop.v](https://github.com/AHMADALIPARR/qlam-proof-debt-gate/blob/0b14d7a21e854ea69c26de4bb82145be1da995b1/local-code/coq/kronos/DebtLoop.v)
+is the source of `QLAMBoundedTau.v`. The sparse integer polynomial code,
+truncated Euler product, evaluator, and finite proofs are preserved.
+The unrestricted Lehmer wrapper is omitted. Neither the second DebtLoop
+module nor the Ising floor-log module is imported.

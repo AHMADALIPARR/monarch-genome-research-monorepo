@@ -176,3 +176,18 @@ The 9×9 corner and center fixtures both have autocorrelation score 144.
 A simultaneous global polarity reversal also leaves the score unchanged:
 the product of two weights cannot distinguish reversing both signs.
 Keep the signed canonical key when polarity matters.
+
+### Bounded Ramanujan tau cross-check
+
+[QLAMBoundedTau.v](proofs/QLAMBoundedTau.v) reuses QLAM's exact
+truncated Euler product and its finite nonvanishing proof for indices
+1 through 31. Its out-of-window sentinel is not a mathematical tau
+value, and the unrestricted Lehmer wrapper is not imported.
+
+[TauRecurrence.v](proofs/TauRecurrence.v) computes `sigma1(k)` by direct
+divisor enumeration and checks that the integer residual
+`(n-1)*tau(n) + 24*sum(sigma1(k)*tau(n-k), k=1..n-1)` vanishes
+at every index from 2 through 31. This is a finite
+cross-check of the Euler-product coefficients, not a general proof
+of the analytic logarithmic derivative or of Lehmer's conjecture.
+Run `make check-symbolic-proofs` for the assumption checks.

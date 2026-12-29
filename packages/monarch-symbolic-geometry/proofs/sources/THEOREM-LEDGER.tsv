@@ -8,3 +8,5 @@ LOGFACTOR	R1918	section 3; finite additive factor analogue	coq_checked	Logarithm
 LOGSYMMETRY	R1918	section 3; symmetry prerequisite	coq_checked	LogarithmicWeights.v:factor_log_double
 LOGEXP9	R1918	section 3; divisor-supported n=9 analogue	coq_checked	LogarithmicWeights.v:log_factor_expansion9
 LOGNEG	MONARCH	asymmetric factor counterexample	coq_checked	LogarithmicWeights.v:asymmetric_half_weight_counterexample
+TAU32	QLAM-KRONOS	truncated Euler product; 1 <= n < 32	coq_checked	QLAMBoundedTau.v:tau_nonzero_below_bound
+TAUREC32	MONARCH	coefficient residual; 2 <= n < 32	coq_checked	TauRecurrence.v:tau_recurrence_below_bound
