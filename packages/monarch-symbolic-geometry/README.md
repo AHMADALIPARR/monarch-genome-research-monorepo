@@ -137,3 +137,57 @@ entropy bounds, or correspondence to the C++ interpreter. Tests here are
 synthetic. The separate [biological grid-cell package](../monarch-toroidal-cognition/README.md)
 retains its recording provenance and measured trajectory baseline. No narrative
 or biological hypothesis is validated by these synthetic trials.
+
+## Exact periodic signatures
+
+[RamanujanSums.v](proofs/RamanujanSums.v) formalizes a finite
+divisor-weighted integer kernel. See [DLMF §27.10.5](https://dlmf.nist.gov/27.10.E5)
+for the Möbius divisor formula from
+[Ramanujan's 1918 paper](https://ramanujan.sirinudi.org/Volumes/published/ram21.pdf).
+Coq checks periodicity when the table divisors divide the proposed period
+and checks evenness for all nonzero table divisors. For modulus 9 the
+nonzero rows are `(3,-3)` and `(9,9)`; the exact residue sequence is
+`[6, 0, 0, -3, 0, 0, -3, 0, 0]`. This does not implement a general
+Möbius coefficient generator or prove the complex-exponential formula.
+
+The signed projection pairs each coordinate on a lattice axis with a weight.
+Wrapping any coordinate modulo 9 preserves the response. Translating all
+coordinates shifts the response phase by the same amount.
+A score at a fixed phase is not generally translation-invariant. The
+negative control uses trains at `{0,3,6}` and `{1,4,7}`: both yield zero
+at all nine phases, even though their occupied sites differ. One modulus
+does not identify every periodic structure. No signature analysis of the
+recorded GIF or biological data is claimed.
+
+Run `make check-symbolic-proofs` to compile the Coq geometry modules and check
+the printed assumptions. The logarithmic layer is separate: for the
+exact fixture density `4/81`, the self-information of a green hit is
+`-ln(4/81) = 4 ln 3 - 2 ln 2`, about `3.00815` nats. This is not the
+entropy of the full two-color distribution or a geometry identifier.
+Log approximation bounds and theta functions are not formalized here.
+
+[Source index and theorem provenance](proofs/sources/SOURCE-INDEX.md) track
+the original logarithmic divisor identities separately from the new
+[ToroidalCorrelation.v](proofs/ToroidalCorrelation.v) construction.
+Monarch sums the signed pair weights against
+`c9(x1-x2) * c9(y1-y2)` over the ordered pair list. Moving both input
+patterns together on the torus leaves the cross-score unchanged.
+The 9×9 corner and center fixtures both have autocorrelation score 144.
+A simultaneous global polarity reversal also leaves the score unchanged:
+the product of two weights cannot distinguish reversing both signs.
+Keep the signed canonical key when polarity matters.
+
+### Bounded Ramanujan tau cross-check
+
+[QLAMBoundedTau.v](proofs/QLAMBoundedTau.v) reuses QLAM's exact
+truncated Euler product and its finite nonvanishing proof for indices
+1 through 31. Its out-of-window sentinel is not a mathematical tau
+value, and the unrestricted Lehmer wrapper is not imported.
+
+[TauRecurrence.v](proofs/TauRecurrence.v) computes `sigma1(k)` by direct
+divisor enumeration and checks that the integer residual
+`(n-1)*tau(n) + 24*sum(sigma1(k)*tau(n-k), k=1..n-1)` vanishes
+at every index from 2 through 31. This is a finite
+cross-check of the Euler-product coefficients, not a general proof
+of the analytic logarithmic derivative or of Lehmer's conjecture.
+Run `make check-symbolic-proofs` for the assumption checks.
