@@ -40,3 +40,57 @@ is the source of `QLAMBoundedTau.v`. The sparse integer polynomial code,
 truncated Euler product, evaluator, and finite proofs are preserved.
 The unrestricted Lehmer wrapper is omitted. Neither the second DebtLoop
 module nor the Ising floor-log module is imported.
+
+## Signed Möbius arithmetic and binary inversion
+
+[MobiusSigned.v](../MobiusSigned.v) uses the prime-power definition of
+the number-theoretic Möbius function on exponent vectors, distinct from
+the divisor-zeta transform on functions. Its binary inverse is a
+direct recursive inversion on the proper-divisor order; every recursive
+argument is strictly smaller than the current positive integer. The
+two-sided inverse and commutation with integer parity are unrestricted
+in the index. The exponent evaluator assumes a supplied factorization
+over distinct primes; it is not a verified integer factorizer. This
+construction is independent of the QLAM DMZ implementation and does
+not establish a general Ramanujan or prime-counting conjecture.
+
+## Integer partitions and third-order mock theta functions
+
+- **DLMF-PART**: [DLMF §27.14(ii)](https://dlmf.nist.gov/27.14.ii),
+  especially (27.14.3–6), for the partition generating function,
+  generalized pentagonal numbers and Euler recurrence;
+  [§27.14(v)](https://dlmf.nist.gov/27.14.v) for the classical 5, 7 and 11
+  congruences; [§27.14(vi)](https://dlmf.nist.gov/27.14.vi) for the
+  modular discriminant product.
+- **BO2006**: K. Bringmann and K. Ono,
+  [The f(q) mock theta function conjecture and partition ranks](https://uva.theopenscholar.com/files/ken-ono/files/098_8.pdf),
+  *Invent. Math.* 165 (2006), 243–266, equations (1.5–1.6):
+  f(q) and even-minus-odd Dyson ranks.
+- **IRR2014**: Ö. Imamoğlu, M. Raum and O. K. Richter,
+  [Holomorphic projections and Ramanujan's mock theta functions](https://doi.org/10.1073/pnas.1311621111),
+  *PNAS* 111 (2014), 3961–3967. The introduction defines f(q); the
+  discussion preceding Theorem 9 defines omega(q). The general
+  analytic transformation theory is not formalized.
+
+Monarch reuses the sparse integer polynomial kernel from QLAMBoundedTau.
+The independently implemented pentagonal table is verified to obey its
+recurrence for every index. Equality to the product, the Ramanujan
+congruences, partition-rank series identities, and the tau bridge are
+verified only in the explicitly recorded coefficient windows. No global
+Euler product theorem, general congruence proof, or mock modular-form
+transformation theorem is claimed.
+
+## Durfee-square coefficient congruence
+
+The positive inverse-square Durfee series is the classical partition
+generating function (see [Durfee square dissection, Ken Ono's notes](https://swc-math.github.io/aws/2013/2013OnoNotes.pdf),
+p. 4, and [Ramanujan's Theta Functions and Parity of Parts and Cranks of
+Partitions, equation (2.39)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10462540/pdf/)).
+The negative choice of square-denominator sign is f(q) as in BO2006.
+[MockThetaCongruence.v](../MockThetaCongruence.v) proves the mod-4 and
+mod-2 congruences for every index of the two explicitly defined Durfee
+coefficient series, via multiplication and addition preserving divisibility
+by four. No axiom is introduced for the classical Euler/Durfee identity;
+its equality to the existing executable partition product is separately
+checked through degree 64. The previously checked tau product remains
+bounded at degree 31.

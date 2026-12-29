@@ -10,3 +10,23 @@ LOGEXP9	R1918	section 3; divisor-supported n=9 analogue	coq_checked	LogarithmicW
 LOGNEG	MONARCH	asymmetric factor counterexample	coq_checked	LogarithmicWeights.v:asymmetric_half_weight_counterexample
 TAU32	QLAM-KRONOS	truncated Euler product; 1 <= n < 32	coq_checked	QLAMBoundedTau.v:tau_nonzero_below_bound
 TAUREC32	MONARCH	coefficient residual; 2 <= n < 32	coq_checked	TauRecurrence.v:tau_recurrence_below_bound
+MOBIUS-BITS	MONARCH	prime-exponent encoding and ternary reconstruction	coq_checked	MobiusSigned.v:mobius_signed_encode,mobius_channel_decode
+MOBIUS-COLLISION	MONARCH	integer sign and magnitude loss	coq_checked	MobiusSigned.v:mobius_sign_collision,magnitude_collision
+MOBIUS-F2	MONARCH	divisor-zeta two-sided inverse over F2	coq_checked	MobiusSigned.v:mobius_f2_inversion,mobius_f2_right_inverse
+MOBIUS-PROJECTION	MONARCH	integer divisor sum reduction commutes; projected inversion	coq_checked	MobiusSigned.v:zeta_projection_commutes,projected_integer_inversion
+MOBIUS-GEOMETRY	MONARCH	entry/exit and toroidal signed-site preservation	coq_checked	MobiusSigned.v:rupture_signed_channels,signed_geometry_roundtrip
+PART-REC	DLMF-PART	27.14.6; executable recurrence	coq_checked	PartitionSeries.v:pentagonal_recurrence
+PART-PRODUCT	DLMF-PART	27.14.3–6; degrees 0..64	coq_checked_window	PartitionSeries.v:partition_product_recurrence_window
+PART-CONG	DLMF-PART	5,7,11 progressions below 65	coq_checked_window	PartitionSeries.v:ramanujan_congruence5_window,ramanujan_congruence7_window,ramanujan_congruence11_window
+PART-ENUM	MONARCH	nonincreasing positive parts; 0..18	coq_checked_window	PartitionSeries.v:partition_enumeration_window
+MOCK-F	BO2006	1.5–1.6; degrees 0..64; rank enumeration 0..18	coq_checked_window	MockTheta.v:mock_snapshot_exact,mock_rank_window,mock_partition_parity_window
+MOCK-RANK	MONARCH	exact finite population/balance decoder	coq_checked	MockTheta.v:rank_reconstruction,rank_parity_projection
+MOCK-OMEGA	IRR2014	omega(q); degrees 0..64	coq_checked_window	MockTheta.v:omega_snapshot_exact,omega_reference_window
+PART-TAU	DLMF-PART	reciprocal Euler product; tau product below 32	coq_checked_window	PartitionTauBridge.v:partition_reciprocal_window,partition_tau_product_window
+PART-SIGMA	MONARCH	partition divisor recurrence; degrees 1..64	coq_checked_window	PartitionTauBridge.v:partition_divisor_recurrence_window
+DURFEE-MOD4	MONARCH	all-degree positive vs negative inverse-square Durfee series	coq_checked	MockThetaCongruence.v:mock_partition_mod4,mock_partition_mod2
+DURFEE-LIFT	MONARCH	integral residual and bidirectional reconstruction	coq_checked	MockThetaCongruence.v:mock_residual_integral,mock_residual_roundtrip
+DURFEE-MOD8	MONARCH	degree-two negative control	coq_checked	MockThetaCongruence.v:mock_partition_mod8_counterexample
+DURFEE-RECORD	MONARCH	relative record collision and absolute quotient decoder	coq_checked	MockThetaCongruence.v:residual_record_collision,residue_quotient_roundtrip
+DURFEE-PARITY	MONARCH	Durfee series vs existing sparse kernels; degrees 0..64	coq_checked_window	MockThetaCongruence.v:durfee_partition_window,durfee_mock_f_window
+DURFEE-RANK	MONARCH	residual vs half odd-rank count; degrees 0..18	coq_checked_window	MockThetaCongruence.v:residual_rank_window
