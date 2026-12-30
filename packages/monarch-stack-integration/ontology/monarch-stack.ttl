@@ -1164,3 +1164,13 @@
 <https://example.org/monarch-stack-integration#shell1> <https://example.org/monarch-stack-integration#hasFormalModule> <https://example.org/monarch-stack-integration#GraphLaplacian> .
 <https://example.org/monarch-stack-integration#shell2> <https://example.org/monarch-stack-integration#hasFormalModule> <https://example.org/monarch-stack-integration#GraphLaplacian> .
 <https://example.org/monarch-stack-integration#shell3> <https://example.org/monarch-stack-integration#hasFormalModule> <https://example.org/monarch-stack-integration#GraphLaplacian> .
+<https://example.org/monarch-stack-integration#HistoricalConfluence> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/monarch-stack-integration#FormalModule> .
+<https://example.org/monarch-stack-integration#HistoricalConfluence> <https://example.org/monarch-stack-integration#sourcePath> "packages/monarch-historical-confluence/agda/Historical/Meta/Confluence.agda" .
+<https://example.org/monarch-stack-integration#HistoricalConfluence> <https://example.org/monarch-stack-integration#gitBlob> "ee34ef2f61bcbd2ba8711d1ade53b1ff580e75a9" .
+<https://example.org/monarch-stack-integration#HistoricalConfluence> <https://example.org/monarch-stack-integration#hasWitness> <https://example.org/monarch-stack-integration#HistoricalConfluence-finite> .
+<https://example.org/monarch-stack-integration#HistoricalConfluence-finite> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/monarch-stack-integration#FiniteWitness> .
+<https://example.org/monarch-stack-integration#HistoricalConfluence-finite> <https://example.org/monarch-stack-integration#witnessScope> "synthetic terminating diamond and nonconfluent fork; generic Newman lemma in Agda" .
+<https://example.org/monarch-stack-integration#HistoricalConfluence-finite> <https://example.org/monarch-stack-integration#theoremAnchor> "newmansLemma" .
+<https://example.org/monarch-stack-integration#HistoricalConfluence-finite> <https://example.org/monarch-stack-integration#executionStatus> "not_executed_at_authoring" .
+<https://example.org/monarch-stack-integration#HistoricalConfluence-finite> <https://example.org/monarch-stack-integration#kernelPath> "packages/monarch-historical-confluence/cbqn/replay.bqn" .
+<https://example.org/monarch-stack-integration#HistoricalConfluence-finite> <https://example.org/monarch-stack-integration#kernelBlob> "bc031687bc2792e6e097c52de1c51b20027d15b0" .

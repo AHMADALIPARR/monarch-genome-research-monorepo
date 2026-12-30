@@ -278,3 +278,7 @@ make check-release
 The strict release gate checks layout, Agda, native execution, RDF and the integrated stack, including the geometry extraction replay. Missing required tools fail the gate. The separate compatibility sweep `make check` may report skips. The array-scout checks and benchmark are explicit additional targets.
 
 [Release requirements](STATUS.md) · [Complete package map](docs/PACKAGES.md) · [NDE and GCP entry points](docs/INTEGRATION.md) · [AGPL-3.0](LICENSE) · [Sovereign Leviathan covenant](LICENSES/LicenseRef-Sovereign-Leviathan-SL-AGPL3-001.txt)
+
+### Historical rewriting
+
+[Historical confluence](packages/monarch-historical-confluence/README.md) — generic Agda normalization metatheory and synthetic fixtures.

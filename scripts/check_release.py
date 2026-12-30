@@ -93,7 +93,7 @@ def agda():
     if version != "Agda version 2.9.0":
         raise RuntimeError(f"expected Agda 2.9.0, found {version}")
     sources = agda_sources()
-    includes = [arg for d in sorted({p.parent.relative_to(ROOT) for p in sources})
+    includes = [arg for d in sorted({p.parent.relative_to(ROOT) for p in sources} | {Path("packages/monarch-historical-confluence/agda")})
                 for arg in ("-i", str(d))]
     for p in sources:
         f = str(p.relative_to(ROOT))

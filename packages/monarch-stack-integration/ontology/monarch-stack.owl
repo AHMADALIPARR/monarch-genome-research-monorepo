@@ -1165,4 +1165,14 @@
   <rdf:Description rdf:about="https://example.org/monarch-stack-integration#shell1"><mg:hasFormalModule rdf:resource="https://example.org/monarch-stack-integration#GraphLaplacian"/></rdf:Description>
   <rdf:Description rdf:about="https://example.org/monarch-stack-integration#shell2"><mg:hasFormalModule rdf:resource="https://example.org/monarch-stack-integration#GraphLaplacian"/></rdf:Description>
   <rdf:Description rdf:about="https://example.org/monarch-stack-integration#shell3"><mg:hasFormalModule rdf:resource="https://example.org/monarch-stack-integration#GraphLaplacian"/></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#HistoricalConfluence"><rdf:type rdf:resource="https://example.org/monarch-stack-integration#FormalModule"/></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#HistoricalConfluence"><mg:sourcePath>packages/monarch-historical-confluence/agda/Historical/Meta/Confluence.agda</mg:sourcePath></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#HistoricalConfluence"><mg:gitBlob>ee34ef2f61bcbd2ba8711d1ade53b1ff580e75a9</mg:gitBlob></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#HistoricalConfluence"><mg:hasWitness rdf:resource="https://example.org/monarch-stack-integration#HistoricalConfluence-finite"/></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#HistoricalConfluence-finite"><rdf:type rdf:resource="https://example.org/monarch-stack-integration#FiniteWitness"/></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#HistoricalConfluence-finite"><mg:witnessScope>synthetic terminating diamond and nonconfluent fork; generic Newman lemma in Agda</mg:witnessScope></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#HistoricalConfluence-finite"><mg:theoremAnchor>newmansLemma</mg:theoremAnchor></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#HistoricalConfluence-finite"><mg:executionStatus>not_executed_at_authoring</mg:executionStatus></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#HistoricalConfluence-finite"><mg:kernelPath>packages/monarch-historical-confluence/cbqn/replay.bqn</mg:kernelPath></rdf:Description>
+  <rdf:Description rdf:about="https://example.org/monarch-stack-integration#HistoricalConfluence-finite"><mg:kernelBlob>bc031687bc2792e6e097c52de1c51b20027d15b0</mg:kernelBlob></rdf:Description>
 </rdf:RDF>

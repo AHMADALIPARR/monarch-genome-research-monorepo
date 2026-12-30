@@ -288,6 +288,15 @@
       ],
       "passLine": "PASS Orch-OR fixtures",
       "diagnosticOutput": true
+    },
+    {
+      "id": "HistoricalConfluence",
+      "path": "packages/monarch-historical-confluence/agda/Historical/Meta/Confluence.agda",
+      "blob": "ee34ef2f61bcbd2ba8711d1ade53b1ff580e75a9",
+      "theorem": "newmansLemma",
+      "scope": "synthetic terminating diamond and nonconfluent fork; generic Newman lemma in Agda",
+      "kernel": "packages/monarch-historical-confluence/cbqn/replay.bqn",
+      "kernelBlob": "bc031687bc2792e6e097c52de1c51b20027d15b0"
     }
   ],
   "lattices": [

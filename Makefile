@@ -198,3 +198,7 @@ bench-factorization:
 .PHONY: bench-replica-calculus
 bench-replica-calculus:
 	sh packages/monarch-factorization/bench-replica.sh
+
+.PHONY: check-historical-confluence
+check-historical-confluence:
+	sh packages/monarch-historical-confluence/check.sh
