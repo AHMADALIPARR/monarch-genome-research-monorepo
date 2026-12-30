@@ -194,3 +194,7 @@ check-factorization:
 
 bench-factorization:
 	sh packages/monarch-factorization/bench.sh
+
+.PHONY: bench-replica-calculus
+bench-replica-calculus:
+	sh packages/monarch-factorization/bench-replica.sh

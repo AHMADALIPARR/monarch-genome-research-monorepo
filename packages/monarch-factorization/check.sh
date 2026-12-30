@@ -22,7 +22,7 @@ trap 'rm -rf "$work"' 0
 export LC_ALL=C
 cd "$work"
 "$coqc" --version
-for module in TensorTrace AlphaEnsemble BellMixture CoherenceFamily ReplicaSwap SharedAlpha NonIdentifiability; do
+for module in TensorTrace AlphaEnsemble BellMixture CoherenceFamily ReplicaSwap SharedAlpha NonIdentifiability FiniteEnsemble CyclicReplica AllOrderNonIdentifiability; do
     cp "$root/coq/$module.v" .
     if grep -En '(^|[[:space:]])(Admitted|admit|Axiom|Axioms)([[:space:].]|$)' "$module.v"; then exit 1; fi
     "$coqc" -q "$module.v" > "$module.assumptions"
@@ -45,3 +45,13 @@ for spec in 'family 2 1' 'family -2 1' 'family 0 0' 'family 0.25 1' 'alpha -1 2'
     if "$cbqn" "$root/cbqn/replay.bqn" $spec >/dev/null 2>&1; then exit 1; fi
 done
 printf 'PASS 288 coherence and 152 ensemble fixtures; 7315 integer records; 8 invalid inputs rejected\n'
+"${CC:-cc}" -std=c11 -O3 -Wall -Wextra -Werror "$root/fixtures/replica_reference.c" -o replica_ref
+./replica_ref > replica.expected
+"$cbqn" "$root/cbqn/replica_replay.bqn" all > replica.observed
+cmp replica.expected replica.observed
+test "$(wc -l < replica.observed)" -eq 1354
+grep -v '^#' "$root/fixtures/expected-replica.sha256" | sha256sum -c -
+for spec in 'ensemble 0 0 0' 'ensemble 1 2 0' 'ensemble 1 0.5 0' 'ensemble 33 0 0' 'order 0' 'order 7' 'order 2.5'; do
+    if "$cbqn" "$root/cbqn/replica_replay.bqn" $spec >/dev/null 2>&1; then exit 1; fi
+done
+printf 'PASS 164 ternary ensemble weights, 6 positive cyclic orders (4 density and 2 signed matrix fixtures each); 1354 integer records; 7 invalid inputs rejected\n'
