@@ -140,3 +140,40 @@ channel tests and independent validation. This package is a discrete
 algebraic benchmark, not a gravity simulation, a reproduction of SYK or
 ER=EPR, a physical channel-capacity claim, or a demonstrated novel
 physical correspondence. No sealed source code is imported.
+
+## Dynamical extension (draft: native proof gate pending)
+
+This follow-up preserves the Hamiltonian, basis and exact Cayley step
+from the spectral milestone. In the J(4,2) even sector,
+
+    Re(U+) = (-51 I - 8 Ones)/85
+    Im(U+) = (68 I - 36 Ones)/85
+
+and U- = I in the odd sector. The shared denominator 85 corresponds to
+C=(I+iH)^(-1)(I-iH), not exp(-iH). The even operator is not the identity;
+its particular invariant states are not assumed to move.
+
+CayleyDynamics.v contains a dimension-independent pointwise transport
+argument under explicit add/subtract, Hamiltonian, scalar transport,
+Cayley solve and target denominator injectivity hypotheses. Iteration
+and left-inverse recovery are formulated for arbitrary natural step
+counts. The concrete J(4,2) layer expands the imported matrices and
+uses complex integer numerators, with a common positive denominator
+85^n. The normalized decoder is V^T/2 because V^T V=2I. This is not
+a claim that V is an orthonormal embedding. Exact rational equality
+uses Qeq; the odd numerator is scaled by the denominator, so the
+represented state is stationary.
+
+The existing make check-quantum-walk-symmetry gate includes the new
+module and checks every printed assumption. The 47 prior checks remain
+in the original modules; the 35 additional assumption queries are
+planned, not observed as passing. No Coq runtime was available when
+this draft was prepared. An independent BigInt arithmetic replay
+checked 2,322 assertions: 12 Cayley column equations and both real and
+imaginary sector embedding/recovery identities for seven fixtures
+per sector at steps 0 through 32, plus odd stationary identities.
+That replay is supplemental arithmetic evidence, not a proof-gate
+result or a newly benchmarked native workload.
+
+No change to the Hamiltonian, native kernels, original benchmark data,
+or sealed source. No physical wormhole or ER=EPR claim.
