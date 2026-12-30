@@ -160,7 +160,7 @@ Theorem full_real_action : forall v,
   col6 (r4_apply v) = mm R4 (col6 v).
 Proof.
   intros [[a b c] [d e f]]; rewrite R_expansion.
-  cbn [col6 col3 r4_apply add3 scale3 broadcast total3 c0 c1 c2
+  cbv beta iota zeta delta [col6 col3 r4_apply add3 scale3 broadcast total3 c0 c1 c2
        fst snd app R_explicit mm transpose dot map combine fold_right seq nth hd length].
   coordinate_ring.
 Qed.
@@ -168,7 +168,7 @@ Theorem full_imag_action : forall v,
   col6 (s4_apply v) = mm S4 (col6 v).
 Proof.
   intros [[a b c] [d e f]]; rewrite S_expansion.
-  cbn [col6 col3 s4_apply add3 scale3 broadcast total3 c0 c1 c2
+  cbv beta iota zeta delta [col6 col3 s4_apply add3 scale3 broadcast total3 c0 c1 c2
        fst snd app S_explicit mm transpose dot map combine fold_right seq nth hd length].
   coordinate_ring.
 Qed.
@@ -176,7 +176,7 @@ Theorem reduced_real_action : forall v,
   col3 (rplus_apply v) = mm Rplus (col3 v).
 Proof.
   intros [a b c]; rewrite RP_expansion.
-  cbn [col3 rplus_apply add3 scale3 broadcast total3 c0 c1 c2
+  cbv beta iota zeta delta [col3 rplus_apply add3 scale3 broadcast total3 c0 c1 c2
        fst snd RP_explicit mm transpose dot map combine fold_right seq nth hd length].
   coordinate_ring.
 Qed.
@@ -184,7 +184,7 @@ Theorem reduced_imag_action : forall v,
   col3 (splus_apply v) = mm Splus (col3 v).
 Proof.
   intros [a b c]; rewrite SP_expansion.
-  cbn [col3 splus_apply add3 scale3 broadcast total3 c0 c1 c2
+  cbv beta iota zeta delta [col3 splus_apply add3 scale3 broadcast total3 c0 c1 c2
        fst snd SP_explicit mm transpose dot map combine fold_right seq nth hd length].
   coordinate_ring.
 Qed.
@@ -207,7 +207,7 @@ Theorem even_num_intertwiner : forall v,
   encode_even (plus_num_step v) = full_num_step (encode_even v).
 Proof.
   intros [[a b c] [d e f]].
-  cbn [encode_even encode_even3 full_num_step plus_num_step
+  cbv beta iota zeta delta [encode_even encode_even3 full_num_step plus_num_step
        r4_apply s4_apply rplus_apply splus_apply add6 scale6
        add3 scale3 broadcast total3 fst snd c0 c1 c2].
   coordinate_ring.
@@ -216,7 +216,7 @@ Theorem odd_num_intertwiner : forall v,
   encode_odd (odd_num_step v) = full_num_step (encode_odd v).
 Proof.
   intros [[a b c] [d e f]].
-  cbn [encode_odd encode_odd3 full_num_step odd_num_step scale_complex
+  cbv beta iota zeta delta [encode_odd encode_odd3 full_num_step odd_num_step scale_complex
        r4_apply s4_apply add6 scale6 add3 scale3 broadcast total3 fst snd c0 c1 c2].
   coordinate_ring.
 Qed.
@@ -248,14 +248,14 @@ Definition decode_odd_num (v : large) : small :=
 Lemma even_decode_num : forall v, decode_even_num (encode_even v) = scale_complex 2 v.
 Proof.
   intros [[a b c] [d e f]].
-  cbn [decode_even_num decode_even3 encode_even encode_even3
+  cbv beta iota zeta delta [decode_even_num decode_even3 encode_even encode_even3
        scale_complex add3 scale3 fst snd c0 c1 c2].
   coordinate_ring.
 Qed.
 Lemma odd_decode_num : forall v, decode_odd_num (encode_odd v) = scale_complex 2 v.
 Proof.
   intros [[a b c] [d e f]].
-  cbn [decode_odd_num decode_odd3 encode_odd encode_odd3
+  cbv beta iota zeta delta [decode_odd_num decode_odd3 encode_odd encode_odd3
        scale_complex add3 scale3 fst snd c0 c1 c2].
   coordinate_ring.
 Qed.
@@ -272,7 +272,7 @@ Definition qstate_eq (a : small) (d : positive) (b : small) (e : positive) : Pro
 Lemma normalized_scalar : forall (a : Z) (d : positive),
   Qeq (Qmake (2*a) (Pos.mul 2 d)) (Qmake a d).
 Proof.
-  intros a d; unfold Qeq; simpl Qnum; simpl Qden.
+  intros a d; unfold Qeq; change ((2*a)*Z.pos d = a*Z.pos (Pos.mul 2 d))%Z.
   rewrite Pos2Z.inj_mul.
   change ((2*a)*Z.pos d = a*(2*Z.pos d))%Z; ring.
 Qed.
@@ -281,7 +281,7 @@ Lemma normalized_scale2 : forall v d,
 Proof.
   intros [[a b c] [e f g]] d.
   unfold qstate_eq, qtriple_eq.
-  cbn [scale_complex scale3 fst snd c0 c1 c2].
+  cbv beta iota zeta delta [scale_complex scale3 fst snd c0 c1 c2].
   repeat split; apply normalized_scalar.
 Qed.
 Theorem normalized_even_recovery : forall n v,
@@ -300,13 +300,13 @@ Qed.
 Lemma scale_complex_one : forall v, scale_complex 1 v = v.
 Proof.
   intros [[a b c] [d e f]].
-  cbn [scale_complex scale3 fst snd c0 c1 c2]; coordinate_ring.
+  cbv beta iota zeta delta [scale_complex scale3 fst snd c0 c1 c2]; coordinate_ring.
 Qed.
 Lemma scale_complex_assoc : forall k l v,
   scale_complex k (scale_complex l v) = scale_complex (k*l) v.
 Proof.
   intros k l [[a b c] [d e f]].
-  cbn [scale_complex scale3 fst snd c0 c1 c2]; coordinate_ring.
+  cbv beta iota zeta delta [scale_complex scale3 fst snd c0 c1 c2]; coordinate_ring.
 Qed.
 Theorem odd_numerator_stationary : forall n v,
   walk_iter odd_num_step n v = scale_complex (Z.pos (step_den n)) v.
@@ -327,7 +327,7 @@ Theorem odd_sector_stationary : forall n v,
 Proof.
   intros n [[a b c] [d e f]]; rewrite odd_numerator_stationary.
   unfold qstate_eq, qtriple_eq.
-  cbn [scale_complex scale3 fst snd c0 c1 c2].
+  cbv beta iota zeta delta [scale_complex scale3 fst snd c0 c1 c2].
   repeat split; apply stationary_scalar.
 Qed.
 
