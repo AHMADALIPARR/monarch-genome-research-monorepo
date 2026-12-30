@@ -10,7 +10,7 @@
 
 | Agda source modules | Packages | Finite lattice edges | Quantum-mind RDF triples |
 | ---: | ---: | ---: | ---: |
-| 31 | 26 | 144 | 198 |
+| 31 | 27 | 144 | 198 |
 
 The research stack combines safe Agda models, native array computation, independently checked references and queryable provenance. GQC (Geometric Quantum Cognition), CWP (Cognitive Warp Pockets), and TRC (total resonance sum of a photon) are research concepts; the formal results concern specified abstract systems, not demonstrated biological or gravitational mechanisms.
 
@@ -81,6 +81,15 @@ make bench-eht-reconstruction
 ```sh
 make check-quantum-walk-symmetry
 make bench-quantum-walk-symmetry
+```
+
+## Factorization and replica preparation
+
+[Factorization benchmarks](packages/monarch-factorization/README.md) distinguish independent tensors, classical shared-sector averages, and entanglement. The exact SWAP variance identity and replica-preparation collision extend the reconstruction calculus.
+
+```sh
+make check-factorization
+make bench-factorization
 ```
 
 ## Lattice geometry / quantum substrates

@@ -187,3 +187,10 @@ check-quantum-walk-symmetry:
 
 bench-quantum-walk-symmetry:
 	sh packages/monarch-quantum-walk-symmetry/bench.sh
+
+.PHONY: check-factorization bench-factorization
+check-factorization:
+	sh packages/monarch-factorization/check.sh
+
+bench-factorization:
+	sh packages/monarch-factorization/bench.sh
