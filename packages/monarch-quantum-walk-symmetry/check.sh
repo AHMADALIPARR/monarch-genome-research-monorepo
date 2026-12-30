@@ -22,7 +22,7 @@ trap 'rm -rf "$work"' 0
 export LC_ALL=C
 cd "$work"
 "$coqc" --version
-for module in ParityInvolution JohnsonReduction; do
+for module in ParityInvolution JohnsonReduction CayleyDynamics; do
     cp "$root/coq/$module.v" .
     if grep -En '(^|[[:space:]])(Admitted|admit|Axiom|Axioms)([[:space:].]|$)' "$module.v"; then exit 1; fi
     "$coqc" -q "$module.v" > "$module.assumptions"
