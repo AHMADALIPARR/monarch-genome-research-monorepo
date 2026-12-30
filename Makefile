@@ -180,3 +180,10 @@ bench-eht-reconstruction:
 .PHONY: check-symbolic-proofs
 check-symbolic-proofs:
 	sh packages/monarch-symbolic-geometry/proofs/check.sh
+
+.PHONY: check-quantum-walk-symmetry bench-quantum-walk-symmetry
+check-quantum-walk-symmetry:
+	sh packages/monarch-quantum-walk-symmetry/check.sh
+
+bench-quantum-walk-symmetry:
+	sh packages/monarch-quantum-walk-symmetry/bench.sh

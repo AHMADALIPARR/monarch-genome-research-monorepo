@@ -10,7 +10,7 @@
 
 | Agda source modules | Packages | Finite lattice edges | Quantum-mind RDF triples |
 | ---: | ---: | ---: | ---: |
-| 31 | 25 | 144 | 198 |
+| 31 | 26 | 144 | 198 |
 
 The research stack combines safe Agda models, native array computation, independently checked references and queryable provenance. GQC (Geometric Quantum Cognition), CWP (Cognitive Warp Pockets), and TRC (total resonance sum of a photon) are research concepts; the formal results concern specified abstract systems, not demonstrated biological or gravitational mechanisms.
 
@@ -72,6 +72,15 @@ make bench-symbolic-geometry
 ```sh
 make check-eht-reconstruction
 make bench-eht-reconstruction
+```
+
+## Quantum walk symmetry
+
+[Parity and Johnson graph invariants](packages/monarch-quantum-walk-symmetry/README.md) distinguish full permutation spectral multiplicity from restricted orbit intertwiners. Coq verifies a rational unitary step on J(4,2); CBQN and C replay exact graph matrices.
+
+```sh
+make check-quantum-walk-symmetry
+make bench-quantum-walk-symmetry
 ```
 
 ## Lattice geometry / quantum substrates
