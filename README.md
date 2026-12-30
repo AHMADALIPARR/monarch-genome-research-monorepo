@@ -192,7 +192,7 @@ For finite real symmetric rational sector matrices and normalized nonnegative we
 
 $$S_{\mathrm{shared}}-S_{\mathrm{independent}}=\frac{1}{2}\sum_{i,j}p_ip_j\|\rho_i-\rho_j\|_{\mathrm{HS}}^2.$$
 
-The gap vanishes exactly when all positive-weight sector matrices agree on the specified index set. For every positive replica order $n$, cyclic contraction satisfies $\Tr}(P_n A^{\otimes n})=\{Tr}(A^n)$.
+The gap vanishes exactly when all positive-weight sector matrices agree on the specified index set. For every positive replica order $n$, cyclic contraction satisfies $\mathrm{Tr}(P_n A^{\otimes n})=\mathrm{Tr}(A^n)$.
 
 | Observation | Bell state | Independent mixture | Shared-label mixture |
 | --- | ---: | ---: | ---: |
