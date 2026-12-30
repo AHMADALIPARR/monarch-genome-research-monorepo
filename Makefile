@@ -170,6 +170,13 @@ check-symbolic-alphabet:
 	  "$(GUILE)" -s discover-alphabet.scm > "$$tmp"; \
 	  diff -u alphabet.expected.sexp "$$tmp"; cat "$$tmp"
 
+.PHONY: check-eht-reconstruction bench-eht-reconstruction
+check-eht-reconstruction:
+	sh packages/monarch-eht-reconstruction/check.sh
+
+bench-eht-reconstruction:
+	sh packages/monarch-eht-reconstruction/bench.sh
+
 .PHONY: check-symbolic-proofs
 check-symbolic-proofs:
 	sh packages/monarch-symbolic-geometry/proofs/check.sh

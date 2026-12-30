@@ -10,7 +10,7 @@
 
 | Agda source modules | Packages | Finite lattice edges | Quantum-mind RDF triples |
 | ---: | ---: | ---: | ---: |
-| 31 | 24 | 144 | 198 |
+| 31 | 25 | 144 | 198 |
 
 The research stack combines safe Agda models, native array computation, independently checked references and queryable provenance. GQC (Geometric Quantum Cognition), CWP (Cognitive Warp Pockets), and TRC (total resonance sum of a photon) are research concepts; the formal results concern specified abstract systems, not demonstrated biological or gravitational mechanisms.
 
@@ -63,6 +63,15 @@ On the 16,764,928-update periodic array fixture, median wall time was 15.447 ms 
 ```sh
 make check-symbolic-geometry
 make bench-symbolic-geometry
+```
+
+## Astronomical reconstruction
+
+[Finite CLEAN benchmark](packages/monarch-eht-reconstruction/README.md) pairs exact rational residual conservation with a Ramanujan null-mode counterexample, and cross-checks four synthetic images in CBQN and Fortran.
+
+```sh
+make check-eht-reconstruction
+make bench-eht-reconstruction
 ```
 
 ## Lattice geometry / quantum substrates

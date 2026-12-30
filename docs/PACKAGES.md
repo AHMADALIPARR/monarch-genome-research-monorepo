@@ -11,6 +11,7 @@ queries or validators; those checks do not validate the underlying claims.
 | `torus-chronology` | Runnable | [README](../packages/torus-chronology/README_monarch_torus_v4.md) | Synthetic trace and entropy calculations; not observations. |
 | `monarch-toroidal-cognition` | Runnable | [README](../packages/monarch-toroidal-cognition/README.md) | Pinned grid-cell replay, persistent features, and held-out path-lifting benchmark. |
 | `monarch-symbolic-geometry` | Runnable | [README](../packages/monarch-symbolic-geometry/README.md) | Symbolic operators, coordinate constructions, spatial VM, array kernels, synthetic tests, and Coq invariants. |
+| `monarch-eht-reconstruction` | Runnable | [README](../packages/monarch-eht-reconstruction/README.md) | Exact synthetic astronomical CLEAN residual replay, Ramanujan null-mode witness, Coq and CBQN/Fortran parity. |
 | `monarch-binary-invariant-demo` | Runnable | [README](../packages/monarch-binary-invariant-demo/README.md) | XOR proof, checked ELF bytes, and native instruction trace. |
 | `monarch-comparative-geometry` | Runnable | [README](../packages/monarch-comparative-geometry/README.md) | Diagonal metric algebra, Alloy fixtures, native encoding, and CBQN replay. |
 | `monarch-orch-or` | Runnable | [README](../packages/monarch-orch-or/README.md) | Agda mass-branch invariants and CBQN collapse-rate benchmark. |
