@@ -129,14 +129,18 @@ wormhole.
 | ReplicaSwap.v | 3 |
 | SharedAlpha.v | 7 |
 | NonIdentifiability.v | 6 |
-| Total | 56 |
+| FiniteEnsemble.v | 11 |
+| CyclicReplica.v | 9 |
+| AllOrderNonIdentifiability.v | 12 |
+| Total | 88 |
 
 ```sh
 make check-factorization
 make bench-factorization
+make bench-replica-calculus
 ```
 
-Coq 8.20.1 / OCaml 5.3.0: all 56 named assumption checks closed under the
+Coq 8.20.1 / OCaml 5.3.0: all 88 named assumption checks closed under the
 global context. No new axioms or admits. CBQN c7604dc implements tensor
 products, traces, reduced states, partial transpose, SWAP and both replica
 preparations using bounded integer numerators. C11 independently evaluates
@@ -168,6 +172,89 @@ compilation is excluded.
 All 28 measured batches matched. The CBQN kernel asserts additional
 identities; these are end-to-end runtime measurements, not an equal
 instruction-count comparison or ARM64 benchmark.
+
+## General finite ensembles and higher-order replicas
+
+For a finite probability distribution with real symmetric rational sector
+matrices ρᵢ and normalized nonnegative weights pᵢ:
+
+    ρ̄ = Σᵢ pᵢ ρᵢ
+    S_shared - S_independent
+      = (1/2) Σᵢ Σⱼ pᵢ pⱼ ||ρᵢ - ρⱼ||²_HS.
+
+FiniteEnsemble.v proves the scalar pairwise variance identity by finite
+sums, then lifts each matrix entry into the Hilbert–Schmidt squared norm.
+It proves nonnegativity and the exact equality condition: the gap is zero
+if and only if all positive-weight sector matrices agree entrywise on the
+specified finite index set. Zero-weight labels impose no equality condition.
+
+For an arbitrary finite matrix A and positive replica order n,
+
+    Tr(P_n A^⊗n) = Tr(A^n)
+
+is defined and proved in CyclicReplica.v via the actual tensor entries.
+It enumerates all length-n index tuples and multiplies the entries joining
+each index to the next cyclically. The trace of the resulting contraction
+is equal to the trace of the matrix power by induction on the length of
+the open chain. The theorem covers arbitrary finite index lists and
+positive orders over rational entries, not just the six tested orders.
+The zero-replica contraction has the scalar convention 1; it is not
+identified with the trace of the ordinary identity matrix.
+
+The independent-label tensor theorem also directly enumerates all length-n
+sector label words and weights each by the product of its probabilities.
+The result is the tensor entry of the averaged single-copy state raised
+to the tensor power, for index tuples of equal length n. Thus the
+independent preparation is distinguished from the shared-label mixture
+rather than silently imposing the product structure.
+
+For the Bell state and the equal mixture of |00> and |11>:
+
+| Replica order n | Bell | Independent mixture | Shared-label mixture |
+|---:|---:|---:|---:|
+| 1 | 1 | 1 | 1 |
+| 2 | 1 | 1/2 | 1 |
+| 3 | 1 | 1/4 | 1 |
+| 4 | 1 | 1/8 | 1 |
+| 5 | 1 | 1/16 | 1 |
+| 6 | 1 | 1/32 | 1 |
+| All positive n | 1 | 2^(1−n) | 1 |
+
+AllOrderNonIdentifiability.v proves the last row for every positive n
+using the idempotent or scaled-idempotent property of the actual matrices.
+The two ambiguous preparations also share the single-copy Z record.
+For any finite list of positive orders, canonical rational records are
+literally equal; no deterministic decoder of that finite record can recover
+their different X coherence. For all orders simultaneously, the
+observation functions are pointwise equal. No decoder respecting that
+observational equality can recover both coherence values. That
+extensionality requirement is explicit in the theorem; no functional
+extensionality axiom is used. These are not claims about arbitrary
+entangling replica measurement operators outside the stated record.
+
+### Native higher-order verification
+
+The separate [replica benchmark](replica-benchmark.csv) preserves the
+original binary benchmark unchanged. CBQN and C enumerate all 164
+three-sector weight tuples with integer denominator 1..8, directly
+checking the doubled pairwise-variance numerator. They also independently
+contract the cyclic diagonal and compute matrix-power traces for orders
+1..6 on four density matrices and two signed rational-matrix numerator
+fixtures. The additional output has 1,354 bit-exact integer records,
+including the denominator and shared/independent numerators. Seven
+invalid input cases are rejected. The existing check gate includes
+the additional proof and native replay.
+
+| Workload | CBQN median ms | C median ms | CBQN max RSS KiB | C max RSS KiB |
+|---|---:|---:|---:|---:|
+| Startup | 16.882 | 2.330 | 5008 | 384 |
+| Replica replay | 97.543 | 2.695 | 5008 | 512 |
+
+Seven fresh-process batches per workload/backend, 28/28 exact matches,
+startup and serialization included, on the same toolchain family and CPU
+model (2026-12-30 UTC). The original benchmark remains separately
+recorded. These are bounded native replays; the arbitrary-order identities
+are the Coq results.
 
 ## Literature and scope
 
