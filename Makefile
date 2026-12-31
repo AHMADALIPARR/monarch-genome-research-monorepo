@@ -210,6 +210,13 @@ check-holographic-reconstruction:
 bench-holographic-reconstruction:
 	sh packages/monarch-holographic-reconstruction/bench.sh
 
+.PHONY: check-binary-dyadic bench-binary-dyadic
+check-binary-dyadic:
+	sh packages/monarch-binary-dyadic/check.sh
+
+bench-binary-dyadic:
+	@sh packages/monarch-binary-dyadic/check.sh bench
+
 .PHONY: check-hydride-identifiability check-isospectral-identifiability check-mechanism-identifiability
 check-hydride-identifiability:
 	sh packages/monarch-hydride-identifiability/check.sh
