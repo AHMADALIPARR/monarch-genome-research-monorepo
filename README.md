@@ -10,7 +10,7 @@
 
 | Agda source modules | Packages | Finite lattice edges | Quantum-mind RDF triples |
 | ---: | ---: | ---: | ---: |
-| 31 | 27 | 144 | 198 |
+| 39 | 28 | 144 | 198 |
 
 The research stack combines safe Agda models, native array computation, independently checked references and queryable provenance. GQC (Geometric Quantum Cognition), CWP (Cognitive Warp Pockets), and TRC (total resonance sum of a photon) are research concepts; the formal results concern specified abstract systems, not demonstrated biological or gravitational mechanisms.
 
@@ -282,3 +282,5 @@ The strict release gate checks layout, Agda, native execution, RDF and the integ
 ### Historical rewriting
 
 [Historical confluence](packages/monarch-historical-confluence/README.md) — generic Agda normalization metatheory and synthetic fixtures.
+
+The historical lane now includes the [indexed numeral grammar and sound-law calculus](packages/monarch-historical-confluence/README.md): exact lexical evidence, stage-indexed traces, native finite witnesses and a bridge to constructive confluence. An identity analogy edge formally obstructs termination of the unrestricted sound-step relation. Run `make check-historical-confluence`.

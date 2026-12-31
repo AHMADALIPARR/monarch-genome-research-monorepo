@@ -34,4 +34,4 @@ queries or validators; those checks do not validate the underlying claims.
 | `monarch-topological-vortex` | Research | [README](../packages/monarch-topological-vortex/README.md) | Winding, elimination, dynamic response, observability, and calibration. |
 | `monarch-stack-integration` | Research | [README](../packages/monarch-stack-integration/README.md) | Pinned Agda module inventory, CBQN finite witnesses, lattice OWL and SPARQL integration. |
 | `monarch-quantum-mind` | Research | [README](../packages/monarch-quantum-mind/README.md) | Three abstract substrate interfaces, coherence and label non-identifiability, finite spin and lattice replay, OWL/SPARQL. |
-| `monarch-historical-confluence` | Research | [README](../packages/monarch-historical-confluence/README.md) | Generic Agda rewriting, Newman's lemma, and synthetic diamond/fork fixtures. |
+| `monarch-historical-confluence` | Research | [README](../packages/monarch-historical-confluence/README.md) | Indexed numeral grammars, stage-indexed sound rewrites and provenance, constructive Newman lemma and finite controls. |

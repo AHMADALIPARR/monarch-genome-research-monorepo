@@ -296,7 +296,70 @@
       "theorem": "newmansLemma",
       "scope": "synthetic terminating diamond and nonconfluent fork; generic Newman lemma in Agda",
       "kernel": "packages/monarch-historical-confluence/cbqn/replay.bqn",
-      "kernelBlob": "bc031687bc2792e6e097c52de1c51b20027d15b0"
+      "kernelBlob": "836329a9aedef46c965a349caf22977594aaac91"
+    },
+    {
+      "id": "HistoricalNumeralGrammar",
+      "path": "packages/monarch-historical-confluence/agda/Historical/Numeral/Grammar.agda",
+      "blob": "ab889bbfd6d0c2c26d12e558d648b0ee55aa8639",
+      "theorem": "eval-correct",
+      "scope": "finite unit-index and arithmetic record examples; generic evaluator correctness in Agda",
+      "kernel": "packages/monarch-historical-confluence/cbqn/language.bqn",
+      "kernelBlob": "4da80fbc4efb72a94e8c30b9758e3b8f11f3593d"
+    },
+    {
+      "id": "HistoricalLexicalLabel",
+      "path": "packages/monarch-historical-confluence/agda/Historical/Numeral/LexicalLabel.agda",
+      "blob": "446eeba264cdf98001a398351bee8b1870797ca7",
+      "theorem": "reconstructed-tag",
+      "scope": "finite lexical record category discrimination",
+      "kernel": "packages/monarch-historical-confluence/cbqn/language.bqn",
+      "kernelBlob": "4da80fbc4efb72a94e8c30b9758e3b8f11f3593d"
+    },
+    {
+      "id": "HistoricalNumeralIE",
+      "path": "packages/monarch-historical-confluence/agda/Historical/Numeral/IE.agda",
+      "blob": "001da047800ddadab4e4b2125518483c9d1a6fb4",
+      "theorem": "pieHundred",
+      "scope": "finite supplied PIE arithmetic and Proto-Germanic lexical examples",
+      "kernel": "packages/monarch-historical-confluence/cbqn/language.bqn",
+      "kernelBlob": "4da80fbc4efb72a94e8c30b9758e3b8f11f3593d"
+    },
+    {
+      "id": "HistoricalNumeralSumerian",
+      "path": "packages/monarch-historical-confluence/agda/Historical/Numeral/Sumerian.agda",
+      "blob": "d204dfd03096e0b0ea89b77cc638172f54abd130",
+      "theorem": "sumerianSixty",
+      "scope": "finite supplied sexagesimal labels and explicit missing entries",
+      "kernel": "packages/monarch-historical-confluence/cbqn/language.bqn",
+      "kernelBlob": "4da80fbc4efb72a94e8c30b9758e3b8f11f3593d"
+    },
+    {
+      "id": "HistoricalNumeralTests",
+      "path": "packages/monarch-historical-confluence/agda/Historical/Numeral/Tests.agda",
+      "blob": "71137c0286eec1741ea0e4860f2e2f7c6d17a9d8",
+      "theorem": "pie-hundred-value",
+      "scope": "finite numeral arithmetic, boundaries and collision checks",
+      "kernel": "packages/monarch-historical-confluence/cbqn/language.bqn",
+      "kernelBlob": "4da80fbc4efb72a94e8c30b9758e3b8f11f3593d"
+    },
+    {
+      "id": "HistoricalSoundLaw",
+      "path": "packages/monarch-historical-confluence/agda/Historical/SoundLaw.agda",
+      "blob": "69b8067bc9641df248f6c7ef30f38cc803a79c4c",
+      "theorem": "trace-gloss-preserved",
+      "scope": "selected token replacement fixtures; abstract phase and trace proofs in Agda",
+      "kernel": "packages/monarch-historical-confluence/cbqn/language.bqn",
+      "kernelBlob": "4da80fbc4efb72a94e8c30b9758e3b8f11f3593d"
+    },
+    {
+      "id": "HistoricalSoundLawTests",
+      "path": "packages/monarch-historical-confluence/agda/Historical/SoundLawTests.agda",
+      "blob": "131161ad36ad0fb0e45752d45ba8ee594480339c",
+      "theorem": "father-trace-exact",
+      "scope": "three selected token rewrites and exact rule sequence",
+      "kernel": "packages/monarch-historical-confluence/cbqn/language.bqn",
+      "kernelBlob": "4da80fbc4efb72a94e8c30b9758e3b8f11f3593d"
     }
   ],
   "lattices": [
