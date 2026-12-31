@@ -1164,3 +1164,83 @@
 <https://example.org/monarch-stack-integration#shell1> <https://example.org/monarch-stack-integration#hasFormalModule> <https://example.org/monarch-stack-integration#GraphLaplacian> .
 <https://example.org/monarch-stack-integration#shell2> <https://example.org/monarch-stack-integration#hasFormalModule> <https://example.org/monarch-stack-integration#GraphLaplacian> .
 <https://example.org/monarch-stack-integration#shell3> <https://example.org/monarch-stack-integration#hasFormalModule> <https://example.org/monarch-stack-integration#GraphLaplacian> .
+<https://example.org/monarch-stack-integration#HistoricalConfluence> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/monarch-stack-integration#FormalModule> .
+<https://example.org/monarch-stack-integration#HistoricalConfluence> <https://example.org/monarch-stack-integration#sourcePath> "packages/monarch-historical-confluence/agda/Historical/Meta/Confluence.agda" .
+<https://example.org/monarch-stack-integration#HistoricalConfluence> <https://example.org/monarch-stack-integration#gitBlob> "ee34ef2f61bcbd2ba8711d1ade53b1ff580e75a9" .
+<https://example.org/monarch-stack-integration#HistoricalConfluence> <https://example.org/monarch-stack-integration#hasWitness> <https://example.org/monarch-stack-integration#HistoricalConfluence-finite> .
+<https://example.org/monarch-stack-integration#HistoricalConfluence-finite> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/monarch-stack-integration#FiniteWitness> .
+<https://example.org/monarch-stack-integration#HistoricalConfluence-finite> <https://example.org/monarch-stack-integration#witnessScope> "synthetic terminating diamond and nonconfluent fork; generic Newman lemma in Agda" .
+<https://example.org/monarch-stack-integration#HistoricalConfluence-finite> <https://example.org/monarch-stack-integration#theoremAnchor> "newmansLemma" .
+<https://example.org/monarch-stack-integration#HistoricalConfluence-finite> <https://example.org/monarch-stack-integration#executionStatus> "executed_finite_fixture" .
+<https://example.org/monarch-stack-integration#HistoricalConfluence-finite> <https://example.org/monarch-stack-integration#kernelPath> "packages/monarch-historical-confluence/cbqn/replay.bqn" .
+<https://example.org/monarch-stack-integration#HistoricalConfluence-finite> <https://example.org/monarch-stack-integration#kernelBlob> "836329a9aedef46c965a349caf22977594aaac91" .
+<https://example.org/monarch-stack-integration#HistoricalNumeralGrammar> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/monarch-stack-integration#FormalModule> .
+<https://example.org/monarch-stack-integration#HistoricalNumeralGrammar> <https://example.org/monarch-stack-integration#sourcePath> "packages/monarch-historical-confluence/agda/Historical/Numeral/Grammar.agda" .
+<https://example.org/monarch-stack-integration#HistoricalNumeralGrammar> <https://example.org/monarch-stack-integration#gitBlob> "ab889bbfd6d0c2c26d12e558d648b0ee55aa8639" .
+<https://example.org/monarch-stack-integration#HistoricalNumeralGrammar> <https://example.org/monarch-stack-integration#hasWitness> <https://example.org/monarch-stack-integration#HistoricalNumeralGrammar-finite> .
+<https://example.org/monarch-stack-integration#HistoricalNumeralGrammar-finite> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/monarch-stack-integration#FiniteWitness> .
+<https://example.org/monarch-stack-integration#HistoricalNumeralGrammar-finite> <https://example.org/monarch-stack-integration#witnessScope> "finite unit-index and arithmetic record examples; generic evaluator correctness in Agda" .
+<https://example.org/monarch-stack-integration#HistoricalNumeralGrammar-finite> <https://example.org/monarch-stack-integration#theoremAnchor> "eval-correct" .
+<https://example.org/monarch-stack-integration#HistoricalNumeralGrammar-finite> <https://example.org/monarch-stack-integration#executionStatus> "executed_finite_fixture" .
+<https://example.org/monarch-stack-integration#HistoricalNumeralGrammar-finite> <https://example.org/monarch-stack-integration#kernelPath> "packages/monarch-historical-confluence/cbqn/language.bqn" .
+<https://example.org/monarch-stack-integration#HistoricalNumeralGrammar-finite> <https://example.org/monarch-stack-integration#kernelBlob> "4da80fbc4efb72a94e8c30b9758e3b8f11f3593d" .
+<https://example.org/monarch-stack-integration#HistoricalLexicalLabel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/monarch-stack-integration#FormalModule> .
+<https://example.org/monarch-stack-integration#HistoricalLexicalLabel> <https://example.org/monarch-stack-integration#sourcePath> "packages/monarch-historical-confluence/agda/Historical/Numeral/LexicalLabel.agda" .
+<https://example.org/monarch-stack-integration#HistoricalLexicalLabel> <https://example.org/monarch-stack-integration#gitBlob> "446eeba264cdf98001a398351bee8b1870797ca7" .
+<https://example.org/monarch-stack-integration#HistoricalLexicalLabel> <https://example.org/monarch-stack-integration#hasWitness> <https://example.org/monarch-stack-integration#HistoricalLexicalLabel-finite> .
+<https://example.org/monarch-stack-integration#HistoricalLexicalLabel-finite> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/monarch-stack-integration#FiniteWitness> .
+<https://example.org/monarch-stack-integration#HistoricalLexicalLabel-finite> <https://example.org/monarch-stack-integration#witnessScope> "finite lexical record category discrimination" .
+<https://example.org/monarch-stack-integration#HistoricalLexicalLabel-finite> <https://example.org/monarch-stack-integration#theoremAnchor> "reconstructed-tag" .
+<https://example.org/monarch-stack-integration#HistoricalLexicalLabel-finite> <https://example.org/monarch-stack-integration#executionStatus> "executed_finite_fixture" .
+<https://example.org/monarch-stack-integration#HistoricalLexicalLabel-finite> <https://example.org/monarch-stack-integration#kernelPath> "packages/monarch-historical-confluence/cbqn/language.bqn" .
+<https://example.org/monarch-stack-integration#HistoricalLexicalLabel-finite> <https://example.org/monarch-stack-integration#kernelBlob> "4da80fbc4efb72a94e8c30b9758e3b8f11f3593d" .
+<https://example.org/monarch-stack-integration#HistoricalNumeralIE> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/monarch-stack-integration#FormalModule> .
+<https://example.org/monarch-stack-integration#HistoricalNumeralIE> <https://example.org/monarch-stack-integration#sourcePath> "packages/monarch-historical-confluence/agda/Historical/Numeral/IE.agda" .
+<https://example.org/monarch-stack-integration#HistoricalNumeralIE> <https://example.org/monarch-stack-integration#gitBlob> "001da047800ddadab4e4b2125518483c9d1a6fb4" .
+<https://example.org/monarch-stack-integration#HistoricalNumeralIE> <https://example.org/monarch-stack-integration#hasWitness> <https://example.org/monarch-stack-integration#HistoricalNumeralIE-finite> .
+<https://example.org/monarch-stack-integration#HistoricalNumeralIE-finite> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/monarch-stack-integration#FiniteWitness> .
+<https://example.org/monarch-stack-integration#HistoricalNumeralIE-finite> <https://example.org/monarch-stack-integration#witnessScope> "finite supplied PIE arithmetic and Proto-Germanic lexical examples" .
+<https://example.org/monarch-stack-integration#HistoricalNumeralIE-finite> <https://example.org/monarch-stack-integration#theoremAnchor> "pieHundred" .
+<https://example.org/monarch-stack-integration#HistoricalNumeralIE-finite> <https://example.org/monarch-stack-integration#executionStatus> "executed_finite_fixture" .
+<https://example.org/monarch-stack-integration#HistoricalNumeralIE-finite> <https://example.org/monarch-stack-integration#kernelPath> "packages/monarch-historical-confluence/cbqn/language.bqn" .
+<https://example.org/monarch-stack-integration#HistoricalNumeralIE-finite> <https://example.org/monarch-stack-integration#kernelBlob> "4da80fbc4efb72a94e8c30b9758e3b8f11f3593d" .
+<https://example.org/monarch-stack-integration#HistoricalNumeralSumerian> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/monarch-stack-integration#FormalModule> .
+<https://example.org/monarch-stack-integration#HistoricalNumeralSumerian> <https://example.org/monarch-stack-integration#sourcePath> "packages/monarch-historical-confluence/agda/Historical/Numeral/Sumerian.agda" .
+<https://example.org/monarch-stack-integration#HistoricalNumeralSumerian> <https://example.org/monarch-stack-integration#gitBlob> "d204dfd03096e0b0ea89b77cc638172f54abd130" .
+<https://example.org/monarch-stack-integration#HistoricalNumeralSumerian> <https://example.org/monarch-stack-integration#hasWitness> <https://example.org/monarch-stack-integration#HistoricalNumeralSumerian-finite> .
+<https://example.org/monarch-stack-integration#HistoricalNumeralSumerian-finite> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/monarch-stack-integration#FiniteWitness> .
+<https://example.org/monarch-stack-integration#HistoricalNumeralSumerian-finite> <https://example.org/monarch-stack-integration#witnessScope> "finite supplied sexagesimal labels and explicit missing entries" .
+<https://example.org/monarch-stack-integration#HistoricalNumeralSumerian-finite> <https://example.org/monarch-stack-integration#theoremAnchor> "sumerianSixty" .
+<https://example.org/monarch-stack-integration#HistoricalNumeralSumerian-finite> <https://example.org/monarch-stack-integration#executionStatus> "executed_finite_fixture" .
+<https://example.org/monarch-stack-integration#HistoricalNumeralSumerian-finite> <https://example.org/monarch-stack-integration#kernelPath> "packages/monarch-historical-confluence/cbqn/language.bqn" .
+<https://example.org/monarch-stack-integration#HistoricalNumeralSumerian-finite> <https://example.org/monarch-stack-integration#kernelBlob> "4da80fbc4efb72a94e8c30b9758e3b8f11f3593d" .
+<https://example.org/monarch-stack-integration#HistoricalNumeralTests> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/monarch-stack-integration#FormalModule> .
+<https://example.org/monarch-stack-integration#HistoricalNumeralTests> <https://example.org/monarch-stack-integration#sourcePath> "packages/monarch-historical-confluence/agda/Historical/Numeral/Tests.agda" .
+<https://example.org/monarch-stack-integration#HistoricalNumeralTests> <https://example.org/monarch-stack-integration#gitBlob> "71137c0286eec1741ea0e4860f2e2f7c6d17a9d8" .
+<https://example.org/monarch-stack-integration#HistoricalNumeralTests> <https://example.org/monarch-stack-integration#hasWitness> <https://example.org/monarch-stack-integration#HistoricalNumeralTests-finite> .
+<https://example.org/monarch-stack-integration#HistoricalNumeralTests-finite> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/monarch-stack-integration#FiniteWitness> .
+<https://example.org/monarch-stack-integration#HistoricalNumeralTests-finite> <https://example.org/monarch-stack-integration#witnessScope> "finite numeral arithmetic, boundaries and collision checks" .
+<https://example.org/monarch-stack-integration#HistoricalNumeralTests-finite> <https://example.org/monarch-stack-integration#theoremAnchor> "pie-hundred-value" .
+<https://example.org/monarch-stack-integration#HistoricalNumeralTests-finite> <https://example.org/monarch-stack-integration#executionStatus> "executed_finite_fixture" .
+<https://example.org/monarch-stack-integration#HistoricalNumeralTests-finite> <https://example.org/monarch-stack-integration#kernelPath> "packages/monarch-historical-confluence/cbqn/language.bqn" .
+<https://example.org/monarch-stack-integration#HistoricalNumeralTests-finite> <https://example.org/monarch-stack-integration#kernelBlob> "4da80fbc4efb72a94e8c30b9758e3b8f11f3593d" .
+<https://example.org/monarch-stack-integration#HistoricalSoundLaw> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/monarch-stack-integration#FormalModule> .
+<https://example.org/monarch-stack-integration#HistoricalSoundLaw> <https://example.org/monarch-stack-integration#sourcePath> "packages/monarch-historical-confluence/agda/Historical/SoundLaw.agda" .
+<https://example.org/monarch-stack-integration#HistoricalSoundLaw> <https://example.org/monarch-stack-integration#gitBlob> "69b8067bc9641df248f6c7ef30f38cc803a79c4c" .
+<https://example.org/monarch-stack-integration#HistoricalSoundLaw> <https://example.org/monarch-stack-integration#hasWitness> <https://example.org/monarch-stack-integration#HistoricalSoundLaw-finite> .
+<https://example.org/monarch-stack-integration#HistoricalSoundLaw-finite> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/monarch-stack-integration#FiniteWitness> .
+<https://example.org/monarch-stack-integration#HistoricalSoundLaw-finite> <https://example.org/monarch-stack-integration#witnessScope> "selected token replacement fixtures; abstract phase and trace proofs in Agda" .
+<https://example.org/monarch-stack-integration#HistoricalSoundLaw-finite> <https://example.org/monarch-stack-integration#theoremAnchor> "trace-gloss-preserved" .
+<https://example.org/monarch-stack-integration#HistoricalSoundLaw-finite> <https://example.org/monarch-stack-integration#executionStatus> "executed_finite_fixture" .
+<https://example.org/monarch-stack-integration#HistoricalSoundLaw-finite> <https://example.org/monarch-stack-integration#kernelPath> "packages/monarch-historical-confluence/cbqn/language.bqn" .
+<https://example.org/monarch-stack-integration#HistoricalSoundLaw-finite> <https://example.org/monarch-stack-integration#kernelBlob> "4da80fbc4efb72a94e8c30b9758e3b8f11f3593d" .
+<https://example.org/monarch-stack-integration#HistoricalSoundLawTests> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/monarch-stack-integration#FormalModule> .
+<https://example.org/monarch-stack-integration#HistoricalSoundLawTests> <https://example.org/monarch-stack-integration#sourcePath> "packages/monarch-historical-confluence/agda/Historical/SoundLawTests.agda" .
+<https://example.org/monarch-stack-integration#HistoricalSoundLawTests> <https://example.org/monarch-stack-integration#gitBlob> "131161ad36ad0fb0e45752d45ba8ee594480339c" .
+<https://example.org/monarch-stack-integration#HistoricalSoundLawTests> <https://example.org/monarch-stack-integration#hasWitness> <https://example.org/monarch-stack-integration#HistoricalSoundLawTests-finite> .
+<https://example.org/monarch-stack-integration#HistoricalSoundLawTests-finite> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://example.org/monarch-stack-integration#FiniteWitness> .
+<https://example.org/monarch-stack-integration#HistoricalSoundLawTests-finite> <https://example.org/monarch-stack-integration#witnessScope> "three selected token rewrites and exact rule sequence" .
+<https://example.org/monarch-stack-integration#HistoricalSoundLawTests-finite> <https://example.org/monarch-stack-integration#theoremAnchor> "father-trace-exact" .
+<https://example.org/monarch-stack-integration#HistoricalSoundLawTests-finite> <https://example.org/monarch-stack-integration#executionStatus> "executed_finite_fixture" .
+<https://example.org/monarch-stack-integration#HistoricalSoundLawTests-finite> <https://example.org/monarch-stack-integration#kernelPath> "packages/monarch-historical-confluence/cbqn/language.bqn" .
+<https://example.org/monarch-stack-integration#HistoricalSoundLawTests-finite> <https://example.org/monarch-stack-integration#kernelBlob> "4da80fbc4efb72a94e8c30b9758e3b8f11f3593d" .
