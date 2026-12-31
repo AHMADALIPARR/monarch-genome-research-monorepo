@@ -202,3 +202,10 @@ bench-replica-calculus:
 .PHONY: check-historical-confluence
 check-historical-confluence:
 	sh packages/monarch-historical-confluence/check.sh
+
+.PHONY: check-holographic-reconstruction bench-holographic-reconstruction
+check-holographic-reconstruction:
+	sh packages/monarch-holographic-reconstruction/check.sh
+
+bench-holographic-reconstruction:
+	sh packages/monarch-holographic-reconstruction/bench.sh

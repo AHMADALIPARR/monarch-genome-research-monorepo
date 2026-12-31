@@ -10,7 +10,7 @@
 
 | Agda source modules | Packages | Finite lattice edges | Quantum-mind RDF triples |
 | ---: | ---: | ---: | ---: |
-| 39 | 28 | 144 | 198 |
+| 39 | 29 | 144 | 198 |
 
 The research stack combines safe Agda models, native array computation, independently checked references and queryable provenance. GQC (Geometric Quantum Cognition), CWP (Cognitive Warp Pockets), and TRC (total resonance sum of a photon) are research concepts; the formal results concern specified abstract systems, not demonstrated biological or gravitational mechanisms.
 
@@ -284,3 +284,12 @@ The strict release gate checks layout, Agda, native execution, RDF and the integ
 [Historical confluence](packages/monarch-historical-confluence/README.md) — generic Agda normalization metatheory and synthetic fixtures.
 
 The historical lane now includes the [indexed numeral grammar and sound-law calculus](packages/monarch-historical-confluence/README.md): exact lexical evidence, stage-indexed traces, native finite witnesses and a bridge to constructive confluence. An identity analogy edge formally obstructs termination of the unrestricted sound-step relation. Run `make check-historical-confluence`.
+
+## Holographic reconstruction
+
+[Three-qutrit code](packages/monarch-holographic-reconstruction/README.md): distinct authorized pairs reconstruct the same logical density matrix, including off-diagonal coherence. A non-isometric projection only permits logical operators that respect its information-loss fibers to descend to the encoded image. Exact Coq identities and native CBQN/C fixtures are separate from black-hole spacetime claims.
+
+```sh
+make check-holographic-reconstruction
+make bench-holographic-reconstruction
+```

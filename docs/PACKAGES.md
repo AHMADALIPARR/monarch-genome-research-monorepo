@@ -35,3 +35,4 @@ queries or validators; those checks do not validate the underlying claims.
 | `monarch-stack-integration` | Research | [README](../packages/monarch-stack-integration/README.md) | Pinned Agda module inventory, CBQN finite witnesses, lattice OWL and SPARQL integration. |
 | `monarch-quantum-mind` | Research | [README](../packages/monarch-quantum-mind/README.md) | Three abstract substrate interfaces, coherence and label non-identifiability, finite spin and lattice replay, OWL/SPARQL. |
 | `monarch-historical-confluence` | Research | [README](../packages/monarch-historical-confluence/README.md) | Indexed numeral grammars, stage-indexed sound rewrites and provenance, constructive Newman lemma and finite controls. |
+| `monarch-holographic-reconstruction` | Runnable | [README](../packages/monarch-holographic-reconstruction/README.md) | Exact three-qutrit erasure recovery, logical operator equivalence, kernel-descent obstruction, CBQN/C replay. |
