@@ -209,3 +209,16 @@ check-holographic-reconstruction:
 
 bench-holographic-reconstruction:
 	sh packages/monarch-holographic-reconstruction/bench.sh
+
+.PHONY: check-hydride-identifiability check-isospectral-identifiability check-mechanism-identifiability
+check-hydride-identifiability:
+	sh packages/monarch-hydride-identifiability/check.sh
+
+check-isospectral-identifiability:
+	sh packages/monarch-isospectral-identifiability/check.sh
+
+check-mechanism-identifiability: check-hydride-identifiability check-isospectral-identifiability
+
+.PHONY: bench-mechanism-identifiability
+bench-mechanism-identifiability:
+	@sh scripts/bench_mechanism_identifiability.sh

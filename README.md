@@ -10,7 +10,7 @@
 
 | Agda source modules | Packages | Finite lattice edges | Quantum-mind RDF triples |
 | ---: | ---: | ---: | ---: |
-| 39 | 29 | 144 | 198 |
+| 39 | 31 | 144 | 198 |
 
 The research stack combines safe Agda models, native array computation, independently checked references and queryable provenance. GQC (Geometric Quantum Cognition), CWP (Cognitive Warp Pockets), and TRC (total resonance sum of a photon) are research concepts; the formal results concern specified abstract systems, not demonstrated biological or gravitational mechanisms.
 
@@ -293,3 +293,18 @@ The historical lane now includes the [indexed numeral grammar and sound-law calc
 make check-holographic-reconstruction
 make bench-holographic-reconstruction
 ```
+
+## Mechanism identifiability
+
+| Research lane | Ambiguity | Additional observation |
+| --- | --- | --- |
+| [Hydride transition model](packages/monarch-hydride-identifiability/README.md) | A steady symmetric ramp pair determines the transition midpoint and lag–rate product, not the two parameters separately. | Independently calibrated ramp rates and repeat sweeps. |
+| [Isospectral dynamics](packages/monarch-isospectral-identifiability/README.md) | Equal energy spectra and partition traces do not determine a Hamiltonian relative to a fixed observation basis. | A basis-sensitive observable distinguishes the exact two-model witness. |
+
+Reported La–Sc–H transition temperatures are not fitted thermal parameters. The quantum model is finite-dimensional and does not establish black-hole microphysics; the separate mock modular arithmetic results remain arithmetic identities.
+
+```sh
+make check-mechanism-identifiability
+```
+
+[Native replay benchmarks](docs/MECHANISM-BENCHMARKS.md) — 28/28 timed outputs matched; quantitative results are synthetic.
