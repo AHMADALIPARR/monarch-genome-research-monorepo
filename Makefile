@@ -222,3 +222,13 @@ check-mechanism-identifiability: check-hydride-identifiability check-isospectral
 .PHONY: bench-mechanism-identifiability
 bench-mechanism-identifiability:
 	@sh scripts/bench_mechanism_identifiability.sh
+
+.PHONY: check-fortran77 bench-fortran77 inspect-fortran77
+check-fortran77:
+	sh scripts/check_fortran77.sh
+
+bench-fortran77:
+	@sh scripts/check_fortran77.sh bench
+
+inspect-fortran77:
+	@sh scripts/check_fortran77.sh asm
