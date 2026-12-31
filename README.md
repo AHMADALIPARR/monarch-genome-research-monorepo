@@ -10,7 +10,7 @@
 
 | Agda source modules | Packages | Finite lattice edges | Quantum-mind RDF triples |
 | ---: | ---: | ---: | ---: |
-| 39 | 31 | 144 | 198 |
+| 39 | 32 | 144 | 198 |
 
 The research stack combines safe Agda models, native array computation, independently checked references and queryable provenance. GQC (Geometric Quantum Cognition), CWP (Cognitive Warp Pockets), and TRC (total resonance sum of a photon) are research concepts; the formal results concern specified abstract systems, not demonstrated biological or gravitational mechanisms.
 
@@ -293,6 +293,17 @@ The historical lane now includes the [indexed numeral grammar and sound-law calc
 make check-holographic-reconstruction
 make bench-holographic-reconstruction
 ```
+
+## Binary fixed-point arithmetic
+
+[Binary dyadic kernels](packages/monarch-binary-dyadic/README.md) retain the
+midpoint and lag as integer numerators at scale 2⁻¹. Coq bounds the signed
+32-bit domain and proves carry/borrow conservation; independent Fortran,
+scalar C, AVX2 and prepacked bitplane implementations are checked against
+identical records. The compute-only timing separately records transposition
+costs.
+
+`make check-binary-dyadic` · `make bench-binary-dyadic`
 
 ## Mechanism identifiability
 
