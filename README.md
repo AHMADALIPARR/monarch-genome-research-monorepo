@@ -308,3 +308,8 @@ make check-mechanism-identifiability
 ```
 
 [Native replay benchmarks](docs/MECHANISM-BENCHMARKS.md) — 28/28 timed outputs matched; quantitative results are synthetic.
+
+[Fixed-form FORTRAN 77 replay](docs/FORTRAN77-REPLAY.md) — the existing
+hydride and isospectral integer outputs reproduce exactly; literal
+power-of-two division and corrected shifts are compared with native
+disassembly and timed batches.

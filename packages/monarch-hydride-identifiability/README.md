@@ -40,3 +40,6 @@ If the gap errors satisfy `|δD_i|≤ε_i` and rates are known exactly, the lag 
 ## Verification
 
 The target compiles the 20 Coq theorems and requires `Print Assumptions` to report each closed. The two native implementations each assert eight fixed conditions and replay every combination of `h=0..3`, `τ=0..8`, `r₁,r₂=1..9`, including both rate orders and equal rates, and the four error corners `e₁=±3,e₂=±4`. The 11,664 cases produce six signed decimal scalars each: lag numerator/denominator, intrinsic separation numerator/denominator, and the two scaled error residuals. The target compares all 70,007 output lines and checks the recorded digest. Equal-rate rows are singular; their zero denominators are preserved and never divided. No experimental curves or fitted temperatures are used.
+
+[Fixed-form native replay and division/shift comparison](../../docs/FORTRAN77-REPLAY.md):
+`make check-fortran77`, `make bench-fortran77`.

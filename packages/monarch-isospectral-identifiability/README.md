@@ -73,3 +73,6 @@ weights. The trace records use the scaled matrix or weights appropriate
 to each row; off-diagonal separation is checked on the same scale.
 Both runs compare 6,603 integer output lines byte for byte and verify
 the recorded digest. All fixtures are synthetic.
+
+[Fixed-form native replay and division/shift comparison](../../docs/FORTRAN77-REPLAY.md):
+`make check-fortran77`, `make bench-fortran77`.
